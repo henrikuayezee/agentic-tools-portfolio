@@ -17,3 +17,13 @@ __pycache__/
 
 # Secrets
 .env
+
+# Build artifacts & large binaries
+*.exe
+*.pkg
+*.zip
+dist/
+build/
+*.db
+*.spec
+node_modules/
