@@ -1,0 +1,133 @@
+{
+    "purchaseOrderNumber": "KCM-000-0380",
+    "purchaseOrderDate": "18 de septiembre de 2025",
+
+    "totalValue": {
+        "amount": "7184.14",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": "BEIJING SOONERCLEANING TECHNOLOGY CO., LTD.",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Kimberly-Clark de México, S.A.B. de C.V.",
+        "address": {
+            "street": str,
+            "city": "Tlaxcala",
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": "Roberto Pineda",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "Nonwoven, Composition Woodpulp + viscose flushable fabric Pattern: Diamond, Basis weight: 60gsm, Width: 168mm, Diameter: 45', Color: White 10 rolls",
+            "individualQuantity": "5006",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "m2",
+            "totalValue": {
+                "amount": "3373.04",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.6738",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "Nonwove, Composition: Woodpulp + viscose flushable fabric Pattern: Diamond Basis weight: 60 gsm Width: 200mm Diameter: 45' Color: White 7 rolls",
+            "individualQuantity": "4172",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "m2",
+            "totalValue": {
+                "amount": "2811.09",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.6738",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "Gastos aduanales y entrega en planta",
+            "individualQuantity": "1",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "Servicio",
+            "totalValue": {
+                "amount": "1000.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "1000.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": str
+}

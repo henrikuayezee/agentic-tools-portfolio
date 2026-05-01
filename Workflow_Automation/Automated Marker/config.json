@@ -1,0 +1,29 @@
+{
+  "google_sheets": {
+    "enabled": true,
+    "sheet_url": "https://docs.google.com/spreadsheets/d/1pxE9BYo-etAqAqPzzGrQ9xvm7Dvm7rupc_POCue-gXM/edit",
+    "credentials_path": "credentials/service-account-key.json",
+    "tab_names": {
+      "Segmentation": {
+        "summary": "Segmentation_Summary",
+        "aggregate": "Segmentation_Aggregate"
+      },
+      "BoundingBox": {
+        "summary": "BBox_Summary",
+        "aggregate": "BBox_Aggregate"
+      },
+      "Polygon": {
+        "summary": "Polygon_Summary",
+        "aggregate": "Polygon_Aggregate"
+      },
+      "Keypoint": {
+        "summary": "Keypoint_Summary",
+        "aggregate": "Keypoint_Aggregate"
+      },
+      "Polyline": {
+        "summary": "Polyline_Summary",
+        "aggregate": "Polyline_Aggregate"
+      }
+    }
+  }
+}

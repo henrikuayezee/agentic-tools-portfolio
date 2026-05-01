@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Moderation Error Counter — User Guide</title>
+  <style>
+    /* ── Fonts ── */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    /* ── Reset ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Page Setup ── */
+    @page {
+      size: A4;
+      margin: 20mm 18mm 20mm 18mm;
+    }
+
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 10.5pt;
+      color: #1a1a2e;
+      background: #fff;
+      line-height: 1.65;
+    }
+
+    /* ── Page breaks ── */
+    .page-break { page-break-after: always; break-after: page; }
+    .no-break   { page-break-inside: avoid; break-inside: avoid; }
+
+    /* ══════════════════════════════════
+       COVER PAGE
+    ══════════════════════════════════ */
+    .cover {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 0 0 40px 0;
+    }
+
+    .cover-badge {
+      background: #e94560;
+      color: white;
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+
+    .cover h1 {
+      font-size: 32pt;
+      font-weight: 800;
+      color: #0f3460;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .cover h1 span { color: #e94560; }
+
+    .cover .subtitle {
+      font-size: 13pt;
+      color: #555;
+      font-weight: 400;
+      margin-bottom: 36px;
+      max-width: 480px;
+    }
+
+    .cover-divider {
+      width: 60px;
+      height: 4px;
+      background: #e94560;
+      border-radius: 2px;
+      margin-bottom: 28px;
+    }
+
+    .cover-meta {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .cover-meta div {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .cover-meta .meta-label {
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #999;
+    }
+
+    .cover-meta .meta-value {
+      font-size: 10pt;
+      font-weight: 600;
+      color: #1a1a2e;
+    }
+
+    /* ══════════════════════════════════
+       TABLE OF CONTENTS
+    ══════════════════════════════════ */
+    .toc {
+      padding: 30px 0;
+    }
+
+    .toc h2 {
+      font-size: 14pt;
+      font-weight: 700;
+      color: #0f3460;
+      border-bottom: 2px solid #e94560;
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+
+    .toc ol {
+      padding-left: 0;
+      list-style: none;
+      counter-reset: toc-counter;
+    }
+
+    .toc ol li {
+      counter-increment: toc-counter;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      padding: 5px 0;
+      font-size: 10.5pt;
+      border-bottom: 1px dotted #e0e0e0;
+    }
+
+    .toc ol li::before {
+      content: counter(toc-counter) ".";
+      font-weight: 700;
+      color: #e94560;
+      min-width: 22px;
+    }
+
+    .toc ol li .dots {
+      flex: 1;
+      border-bottom: 1px dotted #ccc;
+      margin: 0 6px;
+      margin-bottom: 3px;
+    }
+
+    .toc ol li .page-num {
+      font-weight: 600;
+      color: #0f3460;
+      min-width: 16px;
+      text-align: right;
+    }
+
+    /* ══════════════════════════════════
+       SECTION HEADERS
+    ══════════════════════════════════ */
+    .section-header {
+      background: linear-gradient(135deg, #0f3460, #16213e);
+      color: white;
+      padding: 10px 16px;
+      border-radius: 6px;
+      margin: 28px 0 18px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-header .sec-num {
+      background: #e94560;
+      color: white;
+      font-size: 8.5pt;
+      font-weight: 800;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-header h2 {
+      font-size: 13pt;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    h3 {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #0f3460;
+      margin: 20px 0 10px 0;
+      padding-left: 10px;
+      border-left: 3px solid #e94560;
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    /* ══════════════════════════════════
+       CALLOUT BOXES
+    ══════════════════════════════════ */
+    .callout {
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin: 14px 0;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .callout .icon { font-size: 14pt; flex-shrink: 0; margin-top: 1px; }
+    .callout .text { font-size: 10pt; line-height: 1.55; }
+    .callout .text strong { display: block; margin-bottom: 2px; font-size: 10.5pt; }
+
+    .callout-tip  { background: #f0f8f0; border-left: 4px solid #3fb950; }
+    .callout-info { background: #eef4ff; border-left: 4px solid #58a6ff; }
+    .callout-warn { background: #fff8e6; border-left: 4px solid #f0a500; }
+    .callout-danger { background: #fff0f0; border-left: 4px solid #e94560; }
+
+    /* ══════════════════════════════════
+       TABLES
+    ══════════════════════════════════ */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 10pt;
+    }
+
+    thead tr {
+      background: #0f3460;
+      color: white;
+    }
+
+    thead th {
+      padding: 8px 10px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 9.5pt;
+    }
+
+    tbody tr:nth-child(even) { background: #f5f7fa; }
+    tbody tr:nth-child(odd)  { background: #ffffff; }
+
+    tbody td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #e8e8e8;
+      vertical-align: top;
+    }
+
+    /* ══════════════════════════════════
+       STEP-BY-STEP WORKFLOW
+    ══════════════════════════════════ */
+    .steps { list-style: none; padding: 0; margin: 14px 0; }
+
+    .steps li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .step-num {
+      background: #e94560;
+      color: white;
+      font-weight: 800;
+      font-size: 10pt;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .step-content { flex: 1; }
+    .step-content strong { font-weight: 700; color: #0f3460; display: block; margin-bottom: 2px; font-size: 10.5pt; }
+    .step-content p { margin: 0; color: #555; font-size: 10pt; }
+
+    /* ══════════════════════════════════
+       BUTTON LABELS
+    ══════════════════════════════════ */
+    .btn-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #0f3460;
+      color: white;
+      font-size: 9pt;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .btn-label.red   { background: #e94560; }
+    .btn-label.green { background: #1b4332; color: #52b788; }
+    .btn-label.grey  { background: #444; }
+
+    /* ══════════════════════════════════
+       FIELD CARDS
+    ══════════════════════════════════ */
+    .field-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .field-card {
+      border: 1px solid #d0d7e0;
+      border-radius: 8px;
+      padding: 12px;
+      background: #f9fafb;
+    }
+
+    .field-card .field-name {
+      font-weight: 700;
+      color: #0f3460;
+      font-size: 10pt;
+      margin-bottom: 4px;
+    }
+
+    .field-card .field-desc {
+      font-size: 9pt;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .field-card .field-ex {
+      font-size: 8.5pt;
+      color: #888;
+      margin-top: 5px;
+      font-style: italic;
+    }
+
+    /* ══════════════════════════════════
+       ERROR CATEGORY CARDS
+    ══════════════════════════════════ */
+    .error-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .error-card {
+      border: 1px solid #d0d7e0;
+      border-radius: 8px;
+      padding: 12px 14px;
+      background: #f9fafb;
+      page-break-inside: avoid;
+    }
+
+    .error-card .ec-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .error-card .ec-num {
+      background: #0f3460;
+      color: white;
+      font-size: 8pt;
+      font-weight: 700;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .error-card .ec-name {
+      font-weight: 700;
+      font-size: 10pt;
+      color: #0f3460;
+    }
+
+    .error-card .ec-alias {
+      font-size: 8pt;
+      color: #e94560;
+      font-weight: 600;
+      background: #fff0f3;
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+
+    .error-card .ec-desc {
+      font-size: 9.5pt;
+      color: #444;
+      line-height: 1.55;
+    }
+
+    .error-card .ec-example {
+      font-size: 8.5pt;
+      color: #888;
+      margin-top: 6px;
+      font-style: italic;
+      border-top: 1px dashed #ddd;
+      padding-top: 5px;
+    }
+
+    /* ══════════════════════════════════
+       THEME SWATCHES
+    ══════════════════════════════════ */
+    .theme-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .theme-card {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #ccc;
+    }
+
+    .theme-preview {
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9pt;
+      font-weight: 700;
+      color: white;
+      padding: 0 10px;
+    }
+
+    .theme-details {
+      padding: 8px 10px;
+      background: #f9fafb;
+      font-size: 9pt;
+      color: #444;
+    }
+
+    /* ══════════════════════════════════
+       CSV BLOCK
+    ══════════════════════════════════ */
+    .csv-block {
+      background: #f5f7fa;
+      border: 1px solid #d0d7e0;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-family: 'Courier New', monospace;
+      font-size: 8pt;
+      line-height: 1.7;
+      color: #333;
+      overflow-wrap: break-word;
+      word-break: break-all;
+      margin: 12px 0;
+    }
+
+    /* ══════════════════════════════════
+       QUICK REFERENCE BOX
+    ══════════════════════════════════ */
+    .quick-ref {
+      background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+      color: white;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+
+    .quick-ref h3 {
+      color: #fff;
+      border-left-color: #e94560;
+      margin-top: 0;
+      font-size: 11pt;
+    }
+
+    .quick-ref table { background: transparent; }
+    .quick-ref thead tr { background: rgba(255,255,255,0.1); }
+    .quick-ref thead th { color: white; font-size: 9pt; }
+    .quick-ref tbody tr:nth-child(even) { background: rgba(255,255,255,0.05); }
+    .quick-ref tbody tr:nth-child(odd)  { background: transparent; }
+    .quick-ref tbody td { color: #ddd; border-color: rgba(255,255,255,0.1); font-size: 9.5pt; }
+
+    /* ══════════════════════════════════
+       FOOTER
+    ══════════════════════════════════ */
+    @media print {
+      @page { margin: 18mm 16mm; }
+      body  { font-size: 10pt; }
+
+      /* Running footer */
+      .cover, .toc, section { position: relative; }
+
+      .print-footer {
+        position: running(footer);
+        text-align: center;
+        font-size: 8pt;
+        color: #999;
+      }
+
+      @page { @bottom-center { content: element(footer); } }
+    }
+
+    .footer-bar {
+      margin-top: 30px;
+      padding-top: 12px;
+      border-top: 2px solid #e8e8e8;
+      text-align: center;
+      font-size: 8.5pt;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════
+     COVER PAGE
+════════════════════════════════════════════════════ -->
+<div class="cover">
+  <span class="cover-badge">User Guide</span>
+  <h1>Moderation Error<br><span>Counter</span></h1>
+  <p class="subtitle">A step-by-step guide for QA moderators on how to use the error counting tool during annotation review sessions.</p>
+  <div class="cover-divider"></div>
+  <div class="cover-meta">
+    <div>
+      <span class="meta-label">Document Type</span>
+      <span class="meta-value">End-User Guide</span>
+    </div>
+    <div>
+      <span class="meta-label">Audience</span>
+      <span class="meta-value">QA Moderators</span>
+    </div>
+    <div>
+      <span class="meta-label">Version</span>
+      <span class="meta-value">1.0</span>
+    </div>
+    <div>
+      <span class="meta-label">Date</span>
+      <span class="meta-value">March 2026</span>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ════════════════════════════════════════════════════
+     TABLE OF CONTENTS
+════════════════════════════════════════════════════ -->
+<div class="toc no-break">
+  <h2>Contents</h2>
+  <ol>
+    <li><span>What Is This Tool?</span><span class="dots"></span><span class="page-num">3</span></li>
+    <li><span>Getting Started</span><span class="dots"></span><span class="page-num">3</span></li>
+    <li><span>Step-by-Step Workflow</span><span class="dots"></span><span class="page-num">4</span></li>
+    <li><span>Understanding the Error Categories</span><span class="dots"></span><span class="page-num">5</span></li>
+    <li><span>The Session Summary Window</span><span class="dots"></span><span class="page-num">6</span></li>
+    <li><span>Where Your Data Is Saved</span><span class="dots"></span><span class="page-num">7</span></li>
+    <li><span>Adjusting the App (Settings)</span><span class="dots"></span><span class="page-num">7</span></li>
+    <li><span>Tips for an Efficient Review Session</span><span class="dots"></span><span class="page-num">8</span></li>
+    <li><span>Frequently Asked Questions</span><span class="dots"></span><span class="page-num">8</span></li>
+  </ol>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 1 — WHAT IS THIS TOOL
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">1</div>
+    <h2>What Is This Tool?</h2>
+  </div>
+
+  <p>
+    The <strong>Moderation Error Counter</strong> is a small desktop application designed to help QA moderators quickly
+    and accurately count annotation errors while reviewing video tasks. Instead of keeping a manual tally in a notebook
+    or a separate spreadsheet, this tool gives you a clean, always-visible panel on your screen where you can record
+    errors with a single click.
+  </p>
+
+  <p>At the end of each review session, the app:</p>
+
+  <table class="no-break">
+    <thead><tr><th>Action</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td>📄 <strong>Auto-saves</strong></td><td>Writes the session results to a log file on your computer automatically</td></tr>
+      <tr><td>📋 <strong>Copies to clipboard</strong></td><td>Lets you paste the results directly into Google Sheets with one click</td></tr>
+      <tr><td>🕒 <strong>Timestamps</strong></td><td>Records exactly when you started and finished each review</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-info no-break">
+    <span class="icon">ℹ️</span>
+    <div class="text">
+      <strong>Who should use this?</strong>
+      This tool is intended for QA moderators who review annotated video tasks (e.g., vehicle damage annotation projects) and need to log error counts per vehicle/task in a structured, consistent way.
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 2 — GETTING STARTED
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">2</div>
+    <h2>Getting Started</h2>
+  </div>
+
+  <h3>Opening the App</h3>
+  <p>Locate the file called <strong>ModerationCounter.exe</strong> in the <code>dist</code> folder of the project and double-click it. No installation is required — it opens immediately.</p>
+
+  <div class="callout callout-tip no-break">
+    <span class="icon">💡</span>
+    <div class="text">
+      <strong>Tip: Create a Desktop Shortcut</strong>
+      Right-click on <strong>ModerationCounter.exe</strong>, select <em>Send to → Desktop (create shortcut)</em>. This way you can open it every morning with a double-click from your desktop.
+    </div>
+  </div>
+
+  <h3>App Layout at a Glance</h3>
+  <p>When the app opens, it positions itself in the <strong>top-right corner</strong> of your screen. It is designed to sit alongside your annotation review tool without getting in the way.</p>
+
+  <table class="no-break">
+    <thead><tr><th>Area</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Title bar</strong></td><td>Drag to move the window; access pin (📌) and settings (⚙) buttons</td></tr>
+      <tr><td><strong>Details panel</strong></td><td>Enter vehicle and session information before starting a review</td></tr>
+      <tr><td><strong>Error buttons</strong></td><td>Click <span class="btn-label">+</span> to count an error; click <span class="btn-label grey">↩</span> to undo</td></tr>
+      <tr><td><strong>Done button</strong></td><td>Finish the session and see the summary</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="page-break"></div>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 3 — STEP-BY-STEP WORKFLOW
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">3</div>
+    <h2>Step-by-Step Workflow</h2>
+  </div>
+
+  <p>Follow these steps for every vehicle review session:</p>
+
+  <ul class="steps">
+    <li>
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <strong>Open the app</strong>
+        <p>Double-click <strong>ModerationCounter.exe</strong>. The Details Panel appears waiting for your input.</p>
+      </div>
+    </li>
+    <li>
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <strong>Fill in the session details</strong>
+        <p>Enter the vehicle's <strong>License Plate</strong>, the <strong>Total Frame Count</strong>, and the number of <strong>Frames with Damages</strong>. You can press <kbd>Tab</kbd> to move between fields.</p>
+      </div>
+    </li>
+    <li>
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <strong>Start the review</strong>
+        <p>Click <span class="btn-label red">▶ Start Review</span> or press <kbd>Enter</kbd> on the last field. The app records your start time and switches to the error counting view.</p>
+      </div>
+    </li>
+    <li>
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <strong>Count errors as you review</strong>
+        <p>For each error you spot, click the <span class="btn-label">+</span> button next to the matching category. The counter updates instantly and flashes to confirm. If you clicked by mistake, press <span class="btn-label grey">↩</span> to subtract one.</p>
+      </div>
+    </li>
+    <li>
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <strong>Finish the review</strong>
+        <p>When done, click <span class="btn-label green">✔ Done — View Summary</span>. The app records your end time and opens the Summary window.</p>
+      </div>
+    </li>
+    <li>
+      <div class="step-num">6</div>
+      <div class="step-content">
+        <strong>Export your results</strong>
+        <p>In the Summary window, click <span class="btn-label">📋 Copy</span> to copy the results to your clipboard — then paste them straight into Google Sheets. The data is also <strong>auto-saved</strong> to a log file on your computer.</p>
+      </div>
+    </li>
+    <li>
+      <div class="step-num">7</div>
+      <div class="step-content">
+        <strong>Start the next review</strong>
+        <p>Click <span class="btn-label red">🔄 New Review</span> to clear everything and go back to Step 2 for the next vehicle.</p>
+      </div>
+    </li>
+  </ul>
+
+  <div class="callout callout-warn no-break">
+    <span class="icon">⚠️</span>
+    <div class="text">
+      <strong>Important:</strong> Do not close the app mid-review. Error counts are only saved when you click <strong>✔ Done — View Summary</strong>. Closing the window before this step will lose the session.
+    </div>
+  </div>
+
+  <h3>The Three Input Fields</h3>
+
+  <div class="field-cards no-break">
+    <div class="field-card">
+      <div class="field-name">🚗 License Plate Number</div>
+      <div class="field-desc">The unique identifier for the vehicle task you are reviewing.</div>
+      <div class="field-ex">e.g. GR-1234-24 or ABC-9876</div>
+    </div>
+    <div class="field-card">
+      <div class="field-name">🎞 Total Frame Count</div>
+      <div class="field-desc">The total number of frames in the video task. Must be a whole number.</div>
+      <div class="field-ex">e.g. 240</div>
+    </div>
+    <div class="field-card">
+      <div class="field-name">⚠ Frames w/ Damages</div>
+      <div class="field-desc">The number of frames that contain damage annotations. Must be a whole number.</div>
+      <div class="field-ex">e.g. 87</div>
+    </div>
+  </div>
+</section>
+
+<div class="page-break"></div>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 4 — ERROR CATEGORIES
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">4</div>
+    <h2>Understanding the Error Categories</h2>
+  </div>
+
+  <p>The app provides six error categories. Each time you find an error of a given type, click the <strong>+</strong> button next to that category. You can count multiple errors per category within a single vehicle review.</p>
+
+  <div class="error-cards">
+    <div class="error-card no-break">
+      <div class="ec-header">
+        <div class="ec-num">1</div>
+        <span class="ec-name">Missing Annotations</span>
+        <span class="ec-alias">Omissions</span>
+      </div>
+      <div class="ec-desc">The annotator did not label an object that should have been annotated. The object is clearly visible in the frame but has no bounding box or label.</div>
+      <div class="ec-example">Example: A dent on the bumper is visible but was not marked.</div>
+    </div>
+
+    <div class="error-card no-break">
+      <div class="ec-header">
+        <div class="ec-num">2</div>
+        <span class="ec-name">Wrong Labels</span>
+      </div>
+      <div class="ec-desc">The annotation exists, but the category or class label assigned to it is incorrect for what is shown in the frame.</div>
+      <div class="ec-example">Example: A scratch is labelled as a "dent", or a door panel is labelled as a "bumper".</div>
+    </div>
+
+    <div class="error-card no-break">
+      <div class="ec-header">
+        <div class="ec-num">3</div>
+        <span class="ec-name">Consistency Errors</span>
+      </div>
+      <div class="ec-desc">The same object is annotated differently across multiple frames — for example, the label changes between frames, or the annotation appears in some frames but not others for the same object.</div>
+      <div class="ec-example">Example: A crack is labelled "scratch" in frame 10 and "crack" in frame 20 for the same damage area.</div>
+    </div>
+
+    <div class="error-card no-break">
+      <div class="ec-header">
+        <div class="ec-num">4</div>
+        <span class="ec-name">Extra Annotations</span>
+        <span class="ec-alias">Duplicates</span>
+      </div>
+      <div class="ec-desc">The same object has been annotated more than once in the same frame, resulting in overlapping or redundant bounding boxes.</div>
+      <div class="ec-example">Example: A single dent has two separate bounding boxes placed on top of each other.</div>
+    </div>
+
+    <div class="error-card no-break">
+      <div class="ec-header">
+        <div class="ec-num">5</div>
+        <span class="ec-name">Inaccurate Bounding Box</span>
+        <span class="ec-alias">Loose / Tight</span>
+      </div>
+      <div class="ec-desc">The bounding box does not fit the object accurately — it is either too large (loose), cutting into surrounding areas, or too small (tight), cutting off part of the object.</div>
+      <div class="ec-example">Example: The box covers only half of a dent, or extends well beyond the scratch into the surrounding panel.</div>
+    </div>
+
+    <div class="error-card no-break">
+      <div class="ec-header">
+        <div class="ec-num">6</div>
+        <span class="ec-name">Other</span>
+      </div>
+      <div class="ec-desc">Any error that does not clearly fit into the five categories above. Use this sparingly and document the specific issue in your review notes separately if needed.</div>
+      <div class="ec-example">Example: Annotation placed on a reflection instead of an actual damage.</div>
+    </div>
+  </div>
+</section>
+
+<div class="page-break"></div>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 5 — SESSION SUMMARY WINDOW
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">5</div>
+    <h2>The Session Summary Window</h2>
+  </div>
+
+  <p>After clicking <span class="btn-label green">✔ Done — View Summary</span>, a summary pop-up appears showing all your results for the session.</p>
+
+  <h3>What You'll See</h3>
+  <table class="no-break">
+    <thead><tr><th>Area</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Header bar</strong></td><td>Shows the license plate, total frames, damaged frames, and the start &amp; end timestamps for the session</td></tr>
+      <tr><td><strong>Error table</strong></td><td>One column per error category, plus a final <strong>Total Errors</strong> column. Non-zero counts are highlighted in colour; zero counts are dimmed</td></tr>
+      <tr><td><strong>Status bar</strong></td><td>Confirms whether your session was auto-saved successfully, or shows an error message if it failed</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Buttons in the Summary Window</h3>
+  <table class="no-break">
+    <thead><tr><th>Button</th><th>What it does</th><th>When to use</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="btn-label">📋 Copy</span></td>
+        <td>Copies the full result row (with column headers) to your clipboard in tab-separated format</td>
+        <td>Every time — paste immediately into Google Sheets</td>
+      </tr>
+      <tr>
+        <td><span class="btn-label green">💾 Re-save</span></td>
+        <td>Manually saves the session to the log file again</td>
+        <td>Only if the status bar shows that auto-save failed</td>
+      </tr>
+      <tr>
+        <td><span class="btn-label red">🔄 New Review</span></td>
+        <td>Closes the summary and resets the app for the next vehicle</td>
+        <td>After copying results — to begin the next session</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-tip no-break">
+    <span class="icon">💡</span>
+    <div class="text">
+      <strong>Pasting into Google Sheets:</strong>
+      After clicking <strong>📋 Copy</strong>, open your Google Sheet and click on an empty cell (e.g. A1 if the sheet is empty, or the next blank row). Press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste. The header row will appear on the first row and your data on the second.
+      <br/><br/>
+      If you are adding more sessions over time, only paste the <em>data row</em> (not the header row again) into subsequent rows.
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 6 — WHERE DATA IS SAVED
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">6</div>
+    <h2>Where Your Data Is Saved</h2>
+  </div>
+
+  <p>Every completed session is automatically appended to a file called <strong>moderation_log.csv</strong>, which is saved in the same folder as <code>ModerationCounter.exe</code>.</p>
+
+  <div class="callout callout-info no-break">
+    <span class="icon">📁</span>
+    <div class="text">
+      <strong>Default file location:</strong><br/>
+      <code>...\Moderation Error Counter\dist\moderation_log.csv</code><br/><br/>
+      The file is created automatically the first time you complete a session. All future sessions are appended to the same file — it is never overwritten or deleted by the app.
+    </div>
+  </div>
+
+  <h3>CSV Column Reference</h3>
+  <table class="no-break">
+    <thead><tr><th>Column Name</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td>Start Timestamp</td><td>2026-03-19 08:10:00</td></tr>
+      <tr><td>End Timestamp</td><td>2026-03-19 08:24:33</td></tr>
+      <tr><td>License Plate</td><td>GR-1234-24</td></tr>
+      <tr><td>Total Frames</td><td>240</td></tr>
+      <tr><td>Frames w/ Damages</td><td>87</td></tr>
+      <tr><td>Missing Annotations (Omissions)</td><td>3</td></tr>
+      <tr><td>Wrong Labels</td><td>1</td></tr>
+      <tr><td>Consistency Errors</td><td>0</td></tr>
+      <tr><td>Extra Annotations (Duplicates)</td><td>2</td></tr>
+      <tr><td>Inaccurate BB (Loose/Tight)</td><td>5</td></tr>
+      <tr><td>Other</td><td>0</td></tr>
+      <tr><td>Total Errors</td><td>11</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-danger no-break">
+    <span class="icon">🚨</span>
+    <div class="text">
+      <strong>Caution:</strong> Do not delete <strong>moderation_log.csv</strong> unless you intend to permanently erase all session history. Back this file up regularly to a shared drive or upload its contents into your team's tracking sheet.
+    </div>
+  </div>
+</section>
+
+<div class="page-break"></div>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 7 — SETTINGS
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">7</div>
+    <h2>Adjusting the App (Settings)</h2>
+  </div>
+
+  <p>Click the <strong>⚙</strong> button in the title bar to open the Settings panel, which appears next to the main window.</p>
+
+  <h3>Window Opacity</h3>
+  <p>Use the slider to make the window more or less transparent. This is useful if you want the app to float over your review tool without fully blocking the view beneath it. The <strong>Reset Opacity to 100%</strong> button makes it fully opaque again.</p>
+
+  <h3>Pin / Always-on-Top</h3>
+  <p>Click the <strong>📌</strong> icon in the title bar to keep the app on top of all other windows at all times. The pin icon turns coloured when active, and grey when off. This prevents your annotation review tool from accidentally hiding the counter.</p>
+
+  <h3>Colour Themes</h3>
+  <p>Three themes are available. Click a theme button in the Settings panel to apply it instantly — no restart required, and your current session data is preserved.</p>
+
+  <div class="theme-cards no-break">
+    <div class="theme-card">
+      <div class="theme-preview" style="background: linear-gradient(135deg, #1a1a2e, #0f3460);">
+        🌙 Dark Navy
+      </div>
+      <div class="theme-details">
+        <strong>Default.</strong> Deep navy blue tones with coral-red accents. Works well in most lighting environments.
+      </div>
+    </div>
+    <div class="theme-card">
+      <div class="theme-preview" style="background: linear-gradient(135deg, #0d1117, #21262d);">
+        🪨 Slate Dark
+      </div>
+      <div class="theme-details">
+        <strong>Easy on the eyes.</strong> Neutral dark grey with blue accents. Ideal for long review shifts or low-light conditions.
+      </div>
+    </div>
+    <div class="theme-card">
+      <div class="theme-preview" style="background: linear-gradient(135deg, #1c1410, #3d2408);">
+        🔥 Dark Ember
+      </div>
+      <div class="theme-details">
+        <strong>Warm tones.</strong> Dark brown base with orange-amber accents. A comfortable alternative for those who prefer warmer colours.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 8 — TIPS FOR EFFICIENCY
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">8</div>
+    <h2>Tips for an Efficient Review Session</h2>
+  </div>
+
+  <div class="quick-ref no-break">
+    <h3>Keyboard Shortcuts</h3>
+    <table>
+      <thead><tr><th>Key / Action</th><th>Effect</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>Tab</kbd></td><td>Move between the three input fields in the Details Panel</td></tr>
+        <tr><td><kbd>Enter</kbd> (on last field)</td><td>Start the review — same as clicking ▶ Start Review</td></tr>
+        <tr><td>Drag the title bar</td><td>Move the window anywhere on screen</td></tr>
+        <tr><td>Drag window edge/corner</td><td>Resize the window (minimum size: 290 × 560 px)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <table class="no-break">
+    <thead><tr><th>Tip</th><th>Detail</th></tr></thead>
+    <tbody>
+      <tr><td>📍 <strong>Pin the window</strong></td><td>Enable the 📌 pin so the app stays on top while you work in your review tool</td></tr>
+      <tr><td>🔍 <strong>Make it semi-transparent</strong></td><td>Reduce opacity to ~70% so the app can overlay your review tool without blocking content</td></tr>
+      <tr><td>🖱️ <strong>Position wisely</strong></td><td>Place it in a screen corner where the + buttons are easy to reach without moving your mouse far</td></tr>
+      <tr><td>🔄 <strong>Click ↩ quickly</strong></td><td>If you mis-click a + button, immediately press ↩ on the same row to subtract the count</td></tr>
+      <tr><td>📋 <strong>Copy before New Review</strong></td><td>Always click 📋 Copy in the Summary window before clicking 🔄 New Review if you need to paste into Sheets</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="page-break"></div>
+
+<!-- ════════════════════════════════════════════════════
+     SECTION 9 — FAQ
+════════════════════════════════════════════════════ -->
+<section>
+  <div class="section-header">
+    <div class="sec-num">9</div>
+    <h2>Frequently Asked Questions</h2>
+  </div>
+
+  <h3>The app doesn't open — what do I do?</h3>
+  <p>Make sure you are running <strong>ModerationCounter.exe</strong> from the <code>dist\</code> folder, not the <code>moderation_counter.py</code> file (which requires Python to be installed). If Windows shows a security warning, click <em>More info → Run anyway</em>.</p>
+
+  <h3>I accidentally closed the app mid-review. Is my data lost?</h3>
+  <p>Yes — error counts are only saved once you complete the session by clicking <span class="btn-label green">✔ Done — View Summary</span>. If you closed the window before that step, you will need to re-do the review for that vehicle. The <strong>start time</strong> for the original session will, of course, not be recoverable.</p>
+
+  <h3>I don't see the moderation_log.csv file. Where is it?</h3>
+  <p>The file is created the first time you complete a review session (i.e., click ✔ Done). Check the <code>dist\</code> folder — the same folder where <strong>ModerationCounter.exe</strong> lives. If you have not finished a session yet, the file will not exist.</p>
+
+  <h3>Can I run multiple sessions for different vehicles in a row?</h3>
+  <p>Yes. After viewing the summary, click <span class="btn-label red">🔄 New Review</span>. All fields are cleared and you are taken back to the Details Panel, ready for the next vehicle. All previous sessions remain saved in the log file.</p>
+
+  <h3>Can I edit the log file manually?</h3>
+  <p>Yes — <code>moderation_log.csv</code> is a standard comma-separated file. You can open it in Excel or Google Sheets and edit, sort, or filter it as needed. Just avoid changing the column headers, as the app uses them for appending new rows.</p>
+
+  <h3>What happens if I click 📋 Copy multiple times?</h3>
+  <p>Each copy replaces the previous clipboard content. Only one row is ever in your clipboard at a time. This is harmless — just make sure to paste before clicking Copy again for a different session.</p>
+
+  <h3>Can I change the theme mid-review?</h3>
+  <p>Yes. Click ⚙, choose a theme, and the app rebuilds its appearance instantly. Your current error counts, input values, and start timestamp are all preserved. Nothing is lost.</p>
+
+  <h3>I see "✖ Auto-save failed" in the Summary. What do I do?</h3>
+  <p>This usually means the app cannot write to the <code>dist\</code> folder (e.g., it is on a read-only network drive, or another program has the CSV file open). Click <span class="btn-label green">💾 Re-save</span> after closing any program that may have the file open. Alternatively, use <span class="btn-label">📋 Copy</span> to paste the results into Google Sheets immediately so you don't lose the data.</p>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer-bar">
+  Moderation Error Counter — User Guide &nbsp;|&nbsp; Version 1.0 &nbsp;|&nbsp; March 2026
+</div>
+
+</body>
+</html>

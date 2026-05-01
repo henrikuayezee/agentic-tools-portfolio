@@ -1,0 +1,77 @@
+{
+    "purchaseOrderNumber": "OC03387302",
+    "purchaseOrderDate": "August 28, 2025",
+
+    "totalValue": {
+        "amount": "1020800.00",
+        "currency": "MXN"
+    },
+
+    "seller": {
+        "name": "CellMark Paper SA de CV",
+        "address": {
+            "street": "Insurgentes Sur #2375, Piso 6",
+            "city": "Ciudad de Mexico",
+            "country": "MEXICO",
+            "state": "Col. San Angel Alc. Alvaro Obregon",
+            "postalCode": "01000",
+            "rawAddress": "Insurgentes Sur #2375, Piso 6 Col. San Angel Alc. Alvaro Obregon Ciudad de Mexico, Ciudad de Mexico 01000 MEXICO"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "Jorge Chapela",
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Kimberly Clark De Mexico S.A.B. De C.V.",
+        "address": {
+            "street": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 940 Col. Los Morales Polanco",
+            "city": "Ciudad de Mexico",
+            "country": "MEXICO",
+            "state": "Miguel Hidalgo",
+            "postalCode": "11510",
+            "rawAddress": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 940 Col. Los Morales Polanco Miguel Hidalgo, Ciudad de Mexico, 11510 MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "SBS mixto / TMP",
+            "individualQuantity": "176",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": "880000.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "5000.00",
+                "currency": "MXN"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": "30 Days Net",
+    "incoterm": "DAP BAJIO (SAN JUAN DEL RIO)"
+}

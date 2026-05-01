@@ -1,0 +1,161 @@
+{
+    "purchaseOrderNumber": "KCM-00-0380",
+    "purchaseOrderDate": "06 de octubre de 2025",
+
+    "totalValue": {
+        "amount": "2104.60",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Kimberly-Clark de México",
+        "address": {
+            "street": str,
+            "city": "Tlaxcala",
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": "Ing. Gabriela Bautista",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "POISE PADS ULTRA THIN WITH WINGS 4 DROPS",
+            "individualQuantity": "630",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "pzas.",
+            "totalValue": {
+                "amount": "315.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.50",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "POISE PADS ULTRA THIN WITH WINGS 5 DROPS",
+            "individualQuantity": "616",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "pzas.",
+            "totalValue": {
+                "amount": "369.60",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.60",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "POISE PADS ULTRA THIN WITH WINGS 8 DROPS",
+            "individualQuantity": "600",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "pzas.",
+            "totalValue": {
+                "amount": "420.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.70",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "Gastos aduanales",
+            "individualQuantity": "1",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "1000.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "1000.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": str
+}

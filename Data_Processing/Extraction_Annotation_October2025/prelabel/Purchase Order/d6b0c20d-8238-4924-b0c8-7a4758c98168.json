@@ -1,0 +1,156 @@
+{
+    "purchaseOrderNumber": "N179513",
+    "purchaseOrderDate": "2025-10-03 00:00:00",
+    "totalValue": {
+        "amount": "2419175.94",
+        "currency": "MXN"
+    },
+    "seller": {
+        "name": "FIBERS MEXICO HOLDINGS S DE RL DE CV",
+        "address": {
+            "street": "BOULEVARD DIAZ ORDAZKM 333 66210 PEDRO DE LOS GARZA GARCIA",
+            "city": "SAN PEDRO GARZA GARCIA",
+            "country": "MX",
+            "state": "NUEVO LEON",
+            "postalCode": "str",
+            "rawAddress": "BOULEVARD DIAZ ORDAZKM 333 66210 PEDRO DE LOS GARZA GARCIA NUEVO LEON"
+        },
+        "taxId": "str",
+        "contact": {
+            "name": "LAURA VARGAS RODRIGUEZ",
+            "email": "str"
+        }
+    },
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO, S.A.B. DE C.V.",
+        "address": {
+            "street": "Jaime Balmes 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Del. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8, Col. LOS MORALES POLANCO, Del. MIGUEL HIDALGO, Ciudad de México C.P. 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "SALINAS PEREZ KARLA MARIA",
+            "email": "str"
+        }
+    },
+    "items": [
+        {
+            "description": "LICRA XR-620 P/FLAPS NACIONAL",
+            "individualQuantity": "11000.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "1490390.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "135.49",
+                "currency": "MXN"
+            },
+            "po_number": "3401055",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        },
+        {
+            "description": "LYCRA 800 DTEX",
+            "individualQuantity": "3000.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "406470.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "135.49",
+                "currency": "MXN"
+            },
+            "po_number": "3401065",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        },
+        {
+            "description": "LYCRAHYFIT XR-470 P-MAYA BAY",
+            "individualQuantity": "975.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "132102.75",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "135.49",
+                "currency": "MXN"
+            },
+            "po_number": "3401081",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        },
+        {
+            "description": "LYCRA HYFIT FIBER AZUL 800 DTEX",
+            "individualQuantity": "325.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "56533.75",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "173.95",
+                "currency": "MXN"
+            },
+            "po_number": "3401082",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        }
+    ],
+    "paymentTerms": "120 DIAS NETOS PRESENTACION FACTURA",
+    "incoterm": "ENTREGA EN PLANTA KCM"
+}

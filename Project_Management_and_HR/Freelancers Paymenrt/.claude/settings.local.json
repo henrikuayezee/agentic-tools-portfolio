@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python verify_totals.py)",
+      "Bash(python payment_summarizer_app.py)",
+      "Bash(dir:*)",
+      "Bash(python generate_summary.py:*)",
+      "Bash(python:*)",
+      "Bash(echo:*)",
+      "Bash(cmd /c \"cd /d c:\\Users\\Henry\\Desktop\\Freelancers\" Paymenrt\" && python create_summary.py 2>&1\")",
+      "Bash(cmd /c \"cd /d \"\"c:\\Users\\Henry\\Desktop\\Freelancers Paymenrt\"\" && python create_summary.py\")",
+      "Bash(output.txt)",
+      "Bash(powershell -Command \"cd ''c:\\Users\\Henry\\Desktop\\Freelancers Paymenrt''; python simple_summary.py\")",
+      "Bash(where:*)",
+      "Bash(py:*)",
+      "Bash(node --version:*)",
+      "Bash(powershell -Command \"Get-Content ''c:\\Users\\Henry\\Desktop\\Freelancers Paymenrt\\Payment_Summary.csv'' | Measure-Object -Line\")",
+      "Bash(\"c:\\Users\\Henry\\Desktop\\Freelancers Paymenrt\\output.txt\")",
+      "Bash(run_verification.bat)",
+      "Bash(wmic process where \"name=''python.exe''\" get commandline 2)",
+      "Bash(nul)",
+      "Bash(cmd /c \"cd /d c:\\Users\\Henry\\Desktop\\Freelancers Paymenrt && python full_verification.py\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

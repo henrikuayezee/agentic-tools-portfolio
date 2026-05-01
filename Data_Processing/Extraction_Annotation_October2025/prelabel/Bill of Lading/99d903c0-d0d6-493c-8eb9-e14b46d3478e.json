@@ -1,0 +1,97 @@
+{
+    "billOfLadingNumber": "247778",
+    "billOfLadingDate": "2025-10-06 00:00:00",
+
+    "origin": {
+        "name": "Texas Recycling",
+        "address": {
+            "street": "1420 S. Barry Avenue",
+            "city": "Dallas",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "75223",
+            "rawAddress": "1420 S. Barry Avenue, Dallas, TX 75223"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "receiver": {
+        "name": "Georgia Pacific (Harmon Assoc.)",
+        "address": {
+            "street": "PO BOX 281570",
+            "city": "Atlanta",
+            "country": "US",
+            "state": "GA",
+            "postalCode": "30384-1570",
+            "rawAddress": "PO BOX 281570, Atlanta, GA 30384-1570"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierName": "OM CARRIERS",
+    "scac": str,
+    "proNumber": str,
+    "freightChargesTerms": "Collect",
+
+    "customerOrderInformation": [
+        {
+            "customerOrderNumber": "0",
+            "numberOfPkgs": "21",
+            "weight": "42368",
+            "weightUnitOfMeasure": "lbs",
+            "cube": str,
+            "palletOrSlip": str,
+            "additionalShipperInfo": "SOP"
+        }
+    ],
+
+    "customerOrderInformationTotal": {
+        "numberOfPkgs": "21",
+        "weight": "42368",
+        "weightUnitOfMeasure": "lbs",
+        "cube": str
+    },
+
+    "carrierInformation": [
+        {
+            "handlingUnitQuantity": str,
+            "handlingUnitType": str,
+            "packageQuantity": "21",
+            "packageType": "Bale",
+            "weight": "42368",
+            "weightUnitOfMeasure": "lbs",
+            "hazardousMaterial": str,
+            "commodityDescription": "SOP",
+            "nmfcNumber": str,
+            "freightClass": str
+        }
+    ],
+
+    "carrierInformationTotal": {
+        "handlingUnitQuantity": str,
+        "handlingUnitType": str,
+        "packageQuantity": "21",
+        "packageType": "Bale",
+        "weight": "42368",
+        "weightUnitOfMeasure": "lbs",
+        "hazardousMaterial": str
+    },
+
+    "shipperDate": "2025-10-06 00:00:00",
+    "trailerLoaded": str,
+    "freightCounted": str,
+    "pickupDate": str,
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

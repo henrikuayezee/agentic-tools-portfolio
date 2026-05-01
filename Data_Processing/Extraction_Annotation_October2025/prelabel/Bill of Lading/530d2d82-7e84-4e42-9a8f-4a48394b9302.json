@@ -1,0 +1,121 @@
+{
+    "folioFiscal": str,
+    "cartaPorteId": "100262",
+    "dateOfIssue": str,
+
+    "sender": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrier": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierAddress": {
+        "street": str,
+        "city": str,
+        "country": str,
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "originAddress": {
+        "street": str,
+        "city": str,
+        "country": str,
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "receiver": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "destinationAddress": {
+        "street": str,
+        "city": str,
+        "country": str,
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "vehicleLicensePlate": str,
+    "trailerLicensePlates": list[str],
+    "trailerNumbers": list[str],
+    "dateOfExit": str,
+    "dateOfArrival": str,
+    "mexicanPedimentoNumber": str,
+    "containerNumbers": list[str],
+    "purchaseOrderNumber": str,
+    "otherReferences": ["LRS", "UNC: 14101501", "MTC: 4703210301"],
+
+    "items": [
+        {
+            "description": "WOODPULP",
+            "individualQuantity": str,
+            "packagedQuantity": "285",
+            "packageType": str,
+            "unitKey": str,
+            "unitType": str,
+            "weight": "151678",
+            "weightUnitOfMeasure": "L",
+            "customsKey": str,
+            "isHazardousMaterial": bool,
+            "mexicanPedimentoNumber": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            }
+        }
+    ],
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

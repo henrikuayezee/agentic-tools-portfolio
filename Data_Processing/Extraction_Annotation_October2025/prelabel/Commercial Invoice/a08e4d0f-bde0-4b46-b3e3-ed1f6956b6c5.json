@@ -1,0 +1,90 @@
+{
+    "invoiceNumber": "VFF-5472",
+    "invoiceDate": "2025-10-06 18:47:14",
+    "purchaseOrderNumbers": ["OC03433880"],
+
+    "seller": {
+        "name": "VITA FIBRAS",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": "02300",
+            "rawAddress": str
+        },
+        "taxId": "VFI841210BY0",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": str
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "LEDGER POST CONSUMER COLORES NACIONALES MIXTO CLAVE: 0989906 OC: OC03433880 PROVEEDOR: 35149 PLANTA: ECATEPEC",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "27060",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": false,
+            "categoryDescription": "11141604",
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGM",
+            "totalValue": {
+                "amount": "110946",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "4.10",
+                "currency": "MXN"
+            },
+            "poNumber": "OC03433880",
+            "invoice_number": "VFF-5472",
+            "identificationNumbers": {
+                "claveProducto": "11141604",
+                "proveedor": "35149",
+                "remision": "24232"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "110946",
+        "currency": "MXN"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": []
+    }
+}

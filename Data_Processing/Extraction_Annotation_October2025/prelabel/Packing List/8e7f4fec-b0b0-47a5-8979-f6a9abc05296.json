@@ -1,0 +1,104 @@
+{
+    "packingListNumber": "2873987",
+    "packingListDate": "2025-10-07 00:00:00",
+
+    "seller": {
+        "name": "STANDRIDGE COLOR CORP",
+        "address": {
+            "street": "111 STEWART PARKWAY",
+            "city": "GREENSBORO",
+            "country": "US",
+            "state": "GA",
+            "postalCode": "30642",
+            "rawAddress": "111 STEWART PARKWAY, GREENSBORO, GA 30642"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY-CLARK DE MEXICO S.A.B. DE C.V.",
+        "address": {
+            "street": "C/O BORDER TRANSFER SERVICES, 13512 N UNITEC DRIVE",
+            "city": "EAGLE PASS",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "58946",
+            "rawAddress": "C/O BORDER TRANSFER SERVICES, 13512 N UNITEC DRIVE, EAGLE PASS TX 58946 UNITED STATES"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": "KIMBERLY-CLARK DE MEXICO S.A.B. DE C.V.",
+        "address": {
+            "street": "C/O BORDER TRANSFER SERVICES, 13512 N UNITEC DRIVE",
+            "city": "EAGLE PASS",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "58946",
+            "rawAddress": "C/O BORDER TRANSFER SERVICES, 13512 N UNITEC DRIVE, EAGLE PASS TX 58946 UNITED STATES"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "CAC03 CONCENTRATE",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "190000",
+            "packagedNetWeight": "86182.48",
+            "containerNumber": "SCBX 124063",
+            "isHazardousMaterial": false,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "LB",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X175237",
+            "invoiceNumber": str,
+            "identificationNumbers": {
+                "code": "21382",
+                "customerCode": "3407000",
+                "lot": "07251679",
+                "sccOrder": "1751477",
+                "sccLine": "2109395",
+                "railCar": "SCBX 124063",
+                "sealNumber": "12345"
+            }
+        }
+    ],
+
+    "totalGrossWeight": "190000",
+    "totalNetWeight": "86182.48",
+    "weightUnitOfMeasure": "LB",
+    "sealNumbers": ["12345"],
+    "billOfLadingNumber": str,
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": "CSX"
+}

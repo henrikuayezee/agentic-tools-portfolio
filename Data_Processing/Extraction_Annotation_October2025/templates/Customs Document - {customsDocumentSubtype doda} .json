@@ -1,0 +1,15 @@
+{
+    "integrationNumber": str,
+    "patente": str,
+    "dateOfEmission": str,
+    "customsSection": str,
+    "originalChain": str,
+    "fiscalFolioCFDI": str,
+
+    "cargoUnits": [
+        {
+            "cargoUnitIdentifier": str,
+            "lockNumbers": str
+        }
+    ]
+}

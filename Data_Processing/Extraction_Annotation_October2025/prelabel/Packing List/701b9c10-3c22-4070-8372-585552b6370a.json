@@ -1,0 +1,128 @@
+{
+    "packingListNumber": str,
+    "packingListDate": "2025-10-07 00:00:00",
+
+    "seller": {
+        "name": "CellMark, Inc.",
+        "address": {
+            "street": "88 Rowland Way, Suite 300",
+            "city": "Novato",
+            "country": "US",
+            "state": "California",
+            "postalCode": "94945",
+            "rawAddress": "88 Rowland Way, Suite 300, Novato, California 94945, USA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Kimberly-Clark de Mexico, S.A.B. de C.V.",
+        "address": {
+            "street": "Av. Jaime Balmes #8 Piso 9 Int 901 a 904, Col. Los Morales Polanco Del Miguel Hidalgo",
+            "city": "Ciudad de Mexico",
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "Av. Jaime Balmes #8 Piso 9 Int 901 a 904, Col. Los Morales Polanco Del Miguel Hidalgo, Ciudad de Mexico CP 11510 Mexico"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": "CORPORATIVO ENCISO, S.C. TUXPAN",
+        "address": {
+            "street": "AV. 5 DE MAYO NO. 967, COL. CENTRO",
+            "city": "VERACRUZ",
+            "country": "MX",
+            "state": "VER",
+            "postalCode": "91700",
+            "rawAddress": "A.A. MANUEL ALEXIS ENCISO HERNANDEZ PATENTE 1805, AV. 5 DE MAYO NO. 967, COL. CENTRO C.P. 91700, VERACRUZ, VER."
+        },
+        "taxId": "CEN9812024W6",
+        "contact": {
+            "name": "A.A. MANUEL ALEXIS ENCISO HERNANDEZ",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "Coated Book Stock Bales",
+            "individualQuantity": str,
+            "packagedQuantity": "21",
+            "packageType": "Bales",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "22.707",
+            "packagedNetWeight": "22.707",
+            "containerNumber": "WDSU4004467",
+            "isHazardousMaterial": false,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": "669061-1",
+            "identificationNumbers": {
+                "sealNumber": "4390387"
+            }
+        },
+        {
+            "description": "Coated Book Stock Bales",
+            "individualQuantity": str,
+            "packagedQuantity": "21",
+            "packageType": "Bales",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "23.632",
+            "packagedNetWeight": "23.632",
+            "containerNumber": "WDSU4007912",
+            "isHazardousMaterial": false,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": "669061-1",
+            "identificationNumbers": {
+                "sealNumber": "4390394"
+            }
+        }
+    ],
+
+    "totalGrossWeight": "46.339",
+    "totalNetWeight": "46.339",
+    "weightUnitOfMeasure": "MT",
+    "sealNumbers": ["4390387", "4390394"],
+    "billOfLadingNumber": str,
+    "portOfLoading": "PORT MANATEE, US",
+    "portOfDischarge": str,
+    "vesselName": "QUEEN B III 358S",
+    "oceanOperator": str
+}

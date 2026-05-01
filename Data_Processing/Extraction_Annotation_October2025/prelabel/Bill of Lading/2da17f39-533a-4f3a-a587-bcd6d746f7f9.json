@@ -1,0 +1,84 @@
+{
+    "billOfLadingNumber": "251007F1",
+    "billOfLadingDate": "2025-10-07 00:00:00",
+    "scheduledDate": "2025-10-07 00:00:00",
+
+    "shipper": {
+        "name": "TOHO RECYCLING LLC",
+        "address": {
+            "street": "8925 San Mateo Drive Suite B",
+            "city": "Laredo",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "78045",
+            "rawAddress": "8925 San Mateo Drive Suite B, Laredo TX 78045"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str,
+            "phone": "956-415-7884"
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY CLARK",
+        "address": {
+            "street": str,
+            "city": "HEMPSTEAD",
+            "country": "US",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "KIMBERLY CLARK, HEMPSTEAD"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierName": "UP",
+    "railcarNumber": "MP267701",
+    "sealNumbers": ["1323903", "1323904"],
+    "loadType": "LIVE LOAD",
+
+    "items": [
+        {
+            "description": "CBS",
+            "individualQuantity": str,
+            "packagedQuantity": "77",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "124503",
+            "packagedNetWeight": str,
+            "containerNumber": "MP267701",
+            "isHazardousMaterial": bool,
+            "categoryDescription": "CBS",
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "lb",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": {}
+        }
+    ],
+
+    "totalWeight": "124503",
+    "weightUnitOfMeasure": "lb",
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "invoiceNumber": "B-01444272",
+    "invoiceDate": "2025-10-07 07:29:37",
+    "purchaseOrderNumbers": [],
+
+    "seller": {
+        "name": "TRANSPORTADORA EGOBA",
+        "address": {
+            "street": "AVENIDA 5 DE FEBRERO 1730 ZONA INDUSTRIAL BENITO JUAREZ",
+            "city": "QUERETARO",
+            "country": "MX",
+            "state": "Querétaro",
+            "postalCode": "76120",
+            "rawAddress": "AVENIDA 5 DE FEBRERO 1730 ZONA INDUSTRIAL BENITO JUAREZ, QUERETARO Querétaro México 76120"
+        },
+        "taxId": "TEG9404229N3",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "AUTO EXPRESS FRONTERA NORTE",
+        "address": {
+            "street": "A NOBEL L 2 3 4 ZONA INDUSTRIAL TOLUCA",
+            "city": "TOLUCA",
+            "country": "MX",
+            "state": "Estado de México",
+            "postalCode": "50071",
+            "rawAddress": "A NOBEL L 2 3 4 ZONA INDUSTRIAL TOLUCA Estado de México, México 50071"
+        },
+        "taxId": "AEF740819566",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "CRUCE LAREDO",
+            "individualQuantity": str,
+            "packagedQuantity": "1",
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": false,
+            "categoryDescription": "78101800",
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "168",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "150",
+                "currency": "USD"
+            },
+            "poNumber": str,
+            "invoice_number": "B-01444272",
+            "identificationNumbers": {
+                "claveProducto": "78101800",
+                "noIdentificacion": "000000000003000278",
+                "cartaPorteId": "CCCced0c-4c3a-43d6-bc8b-c30dca460939",
+                "clienteId": "101376"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "168",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": "168",
+        "currency": "USD"
+    },
+
+    "shippingInformation": {
+        "carrier": "TRANSPORTADORA EGOBA",
+        "billOfLadingNumber": str,
+        "containerNumbers": []
+    }
+}

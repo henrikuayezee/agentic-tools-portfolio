@@ -1,0 +1,13 @@
+# Bulk Email Tool - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# No external dependencies required for basic functionality!
+# Python's built-in libraries are used:
+# - tkinter (GUI)
+# - smtplib (Email sending)
+# - email (Email formatting)
+# - csv (CSV file handling)
+# - json (Settings persistence)
+
+# Optional: For better HTML preview (install if you want rendered HTML preview)
+# tkinterweb==3.19.0

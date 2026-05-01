@@ -1,0 +1,15 @@
+{
+    "integrationNumber": "135039690",
+    "patente": "3191",
+    "dateOfEmission": "2025-09-25 15:25:06",
+    "customsSection": "370",
+    "originalChain": "||370|3191|1|5004087-COVE257R4I6O2|135039690|C300BLX|MTF010|2025-09-25 15:21:17||",
+    "fiscalFolioCFDI": "",
+
+    "cargoUnits": [
+        {
+            "cargoUnitIdentifier": "MTF010",
+            "lockNumbers": ""
+        }
+    ]
+}

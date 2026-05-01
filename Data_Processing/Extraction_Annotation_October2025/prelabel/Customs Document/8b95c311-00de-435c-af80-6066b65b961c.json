@@ -1,0 +1,93 @@
+{
+    "reference": "EXXIM2502372",
+    "pedimentoNumber": "25 47 3426 5002372",
+    "operationType": "EXP",
+    "pedimentoKey": "A1",
+    "regime": "EXD",
+    "originDestination": 3,
+    "exchangeRate": "18.65220",
+    "grossWeight": "480.000",
+    "customsSection": "470",
+
+    "modeOfTransport": {
+        "entryOrExit": 4,
+        "customsArrival": 7,
+        "customsExit": 4
+    },
+
+    "valueInDollars": "32,550.00",
+    "valueForCustoms": "",
+    "pricePaid": "607,129",
+
+    "importerOrExporter": {
+        "rfc": "FOR911108534",
+        "curp": "",
+        "name": "FORZAFORM S.A DE C.V",
+        "address": {
+            "street": "ANAHUAC No. Ext. 150 ANTES No. Int. 170 S/N",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MX",
+            "state": "EL MIRADOR",
+            "postalCode": "04950",
+            "rawAddress": "ANAHUAC No. Ext. 150 ANTES No. Int. 170 S/N EL MIRADOR C.P. 04950 CIUDAD DE MEXICO MEXICO (ESTADOS UNIDOS MEXICANOS)"
+        }
+    },
+
+    "acceptanceCodeNumber": "",
+
+    "supplierOrBuyer": {
+        "fiscalId": "50743333",
+        "name": "BANCO AZTECA DE GUATEMALA S.A.",
+        "address": {
+            "street": "AV. DE LA REFORMA 9-00 ZONA 9 No. Ext. SN",
+            "city": "GUATEMALA",
+            "country": "GT",
+            "state": "",
+            "postalCode": "01009",
+            "rawAddress": "AV. DE LA REFORMA 9-00 ZONA 9 No. Ext. SN EDIFICIO PLAZA PANAMERICANA, GUATEMALA C.P. 01009 GUATEMALA (REPUBLICA DE)"
+        },
+        "vinculation": "NO",
+        "invoices": [
+            {
+                "invoiceId": "56D0B7AB-62F7-4FBB-859C-59BB16DF9503",
+                "date": "2025-08-29 00:00:00",
+                "incoterm": "EXW",
+                "currency": "USD",
+                "valueOfInvoice": "32,550.00",
+                "exchangeRate": "1.00000000",
+                "valueInUsd": "32,550.00"
+            }
+        ]
+    },
+
+    "oceanTransport": {
+        "idNumbers": ["621-02394206", "YMX00102115"],
+        "sealNumbers": [],
+        "containerNumbers": []
+    },
+
+    "roadTransport": {
+        "identificationNumber": "",
+        "country": "",
+        "sealNumber": ""
+    },
+
+    "items": [
+        {
+            "section": "001",
+            "tariffFraction": "85235203",
+            "subnumber": "01",
+            "connections": 0,
+            "evaluationMethodMode": 0,
+            "unitOfMeasure": 6,
+            "quantity": "15,000.000",
+            "price": "",
+            "producerCountryCode": "GTM",
+            "description": "TARJETAS INTELIGENTES",
+            "valueForCustoms": "32,550.00",
+            "commercialValue": "607129",
+            "unitPrice": "40.47527",
+            "otherObservations": "NO APLICA PERMISO C6 POR SER DE CARACTERISTICAS DIFERENTES DE LAS QUE SI LO REQUIEREN"
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+{
+    "purchaseOrderNumber": " SO70022M2.",
+    "purchaseOrderDate": str,
+
+    "totalValue": {
+        "amount": "83,808.00",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": "Juegos de Video Latinoamérica GmbH",
+        "address": {
+            "street": " DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17",
+            "city": str,
+            "country": "GUATEMALA",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17 GUATEMALA GUATEMALA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Elektra de Guatemala S.A.",
+        "address": {
+            "street": " DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17",
+            "city": str,
+            "country": "GUATEMALA",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17 GUATEMALA GUATEMALA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "HW SWITCH OLED WHITE WITH MK8",
+            "individualQuantity": "170",
+            "packagedQuantity": "180",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "271.60",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": "48,888.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"045496885045"
+        }
+    ],
+
+
+      "items": [
+        {
+            "description": "HW SWITCH 11 BUNDLE SMWONDER",
+            "individualQuantity": "150",
+            "packagedQuantity": "150",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "232.80",
+            "totalValue": {
+                "amount": "34,920.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"045496885663"
+        }
+    ],
+
+
+    "paymentTerms": "060",
+    "incoterm": str
+}

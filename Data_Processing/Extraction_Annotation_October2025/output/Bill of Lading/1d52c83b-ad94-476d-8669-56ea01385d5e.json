@@ -1,0 +1,121 @@
+{
+    "folioFiscal": str,
+    "cartaPorteId": str,
+    "dateOfIssue": "2025-10-07 00:00:00",
+
+    "sender": {
+        "name": "KIMBERLY-CLARK DE M",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,  
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": "KCM610226DI",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrier": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,     # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierAddress": {
+        "street": str,
+        "city": str,
+        "country": str,       # ISO 3166-1 Alpha-2
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "originAddress": {
+        "street": str,
+        "city": str,
+        "country": str,       # ISO 3166-1 Alpha-2
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "receiver": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "destinationAddress": {
+        "street": str,
+        "city": str,
+        "country": str,       # ISO 3166-1 Alpha-2
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "vehicleLicensePlate": "530717",
+    "trailerLicensePlates": list[str],
+    "trailerNumbers": list[str],
+    "dateOfExit": str,
+    "dateOfArrival": str,
+    "mexicanPedimentoNumber": "252417155011762",
+    "containerNumbers": list[str],
+    "purchaseOrderNumber": str,
+    "otherReferences": ["2528495000"],
+
+    "items": [
+        {
+            "description": "DESPERDICIO DE PAPEL",
+            "individualQuantity": "18.6475",
+            "packagedQuantity": str,
+            "packageType": str,
+            "unitKey": "TNE",
+            "unitType": "TONELADA",
+            "weight": "18648",
+            "weightUnitOfMeasure": "KGM",
+            "customsKey": "4707209100",
+            "isHazardousMaterial": "false",
+            "mexicanPedimentoNumber": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            }
+        }
+    ],
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

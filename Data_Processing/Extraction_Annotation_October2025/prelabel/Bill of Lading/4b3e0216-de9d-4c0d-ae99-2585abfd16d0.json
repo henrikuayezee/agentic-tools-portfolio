@@ -1,0 +1,97 @@
+{
+    "billOfLadingNumber": str,
+    "billOfLadingDate": "2025-10-06 00:00:00",
+
+    "origin": {
+        "name": "Iron Mountain",
+        "address": {
+            "street": "12121 N. Stemmons Freeway Suite#150",
+            "city": "Dallas",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "75234",
+            "rawAddress": "12121 N. Stemmons Freeway Suite#150 Dallas, Tx 75234"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "receiver": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": "Laredo",
+            "country": "US",
+            "state": "TX",
+            "postalCode": str,
+            "rawAddress": "Laredo, TX"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierName": "TI&S",
+    "scac": str,
+    "proNumber": str,
+    "freightChargesTerms": str,
+
+    "customerOrderInformation": [
+        {
+            "customerOrderNumber": "Kim-19523",
+            "numberOfPkgs": "18",
+            "weight": "42950",
+            "weightUnitOfMeasure": "lb",
+            "cube": str,
+            "palletOrSlip": str,
+            "additionalShipperInfo": "Release Number: Kim-19523"
+        }
+    ],
+
+    "customerOrderInformationTotal": {
+        "numberOfPkgs": "18",
+        "weight": "42950",
+        "weightUnitOfMeasure": "lb",
+        "cube": str
+    },
+
+    "carrierInformation": [
+        {
+            "handlingUnitQuantity": "18",
+            "handlingUnitType": "BALES",
+            "packageQuantity": "18",
+            "packageType": "BALES",
+            "weight": "42950",
+            "weightUnitOfMeasure": "lb",
+            "hazardousMaterial": str,
+            "commodityDescription": "SOP Grade Bales",
+            "nmfcNumber": str,
+            "freightClass": str
+        }
+    ],
+
+    "carrierInformationTotal": {
+        "handlingUnitQuantity": "18",
+        "handlingUnitType": "BALES",
+        "packageQuantity": "18",
+        "packageType": "BALES",
+        "weight": "42950",
+        "weightUnitOfMeasure": "lb",
+        "hazardousMaterial": str
+    },
+
+    "shipperDate": "2025-10-06 00:00:00",
+    "trailerLoaded": str,
+    "freightCounted": str,
+    "pickupDate": str,
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

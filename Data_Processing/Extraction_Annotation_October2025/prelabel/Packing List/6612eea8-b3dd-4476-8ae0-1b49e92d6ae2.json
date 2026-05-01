@@ -1,0 +1,152 @@
+{
+    "packingListNumber": str,
+    "packingListDate": str,
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": "ORIZABA / ECATEPEC",
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "DESPERDICIO DE PAPEL",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "18960",
+            "packagedNetWeight": str,
+            "containerNumber": "CAAU6852620",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": {"BL": "ZIMUSAV9072516", "Pedimento": "4011650", "Placas": "96FA4K", "Operador": "OP. ALEXIS VILLALOBOS MARQUEZ"}
+        },
+        {
+            "description": "DESPERDICIO DE PAPEL",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "19115",
+            "packagedNetWeight": str,
+            "containerNumber": "TCNU4954851",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": {"BL": "ZIMUSAV9072516", "Pedimento": "4011650", "Placas": "74FA8P", "Operador": "ALFREDO VELASCO HERNANDEZ"}
+        },
+        {
+            "description": "DESPERDICIO DE PAPEL",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "19750",
+            "packagedNetWeight": str,
+            "containerNumber": "TCNU6909846",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": {"BL": "ZIMUSAV9072516", "Pedimento": "4011650", "Placas": "74FA8P", "Operador": "ALFREDO VELASCO HERNANDEZ"}
+        }
+    ],
+
+    "totalGrossWeight": "135436",
+    "totalNetWeight": str,
+    "weightUnitOfMeasure": "KG",
+    "sealNumbers": list[str],
+    "billOfLadingNumber": "ZIMUSAV9072516 / ONEYRICELT185800",
+    "portOfLoading": "VERACRUZ / MANZANILLO",
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": "GLIZIM / TRANSMARINE / AVALOS"
+}

@@ -1,0 +1,133 @@
+{
+  "$defs": {
+    "DODACargoUnits": {
+      "description": "Line items for DODA documents representing individual containers, railcars,\ntrailers, or other cargo units.",
+      "properties": {
+        "cargoUnitIdentifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "is_id": true
+          },
+          "title": "Cargounitidentifier"
+        },
+        "lockNumbers": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Locknumbers"
+        }
+      },
+      "title": "DODACargoUnits",
+      "type": "object"
+    }
+  },
+  "description": "Schema for DODA (Documento de Operaci\u00f3n para Despacho Aduanero) documents",
+  "properties": {
+    "integrationNumber": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "is_id": true
+      },
+      "title": "Integrationnumber"
+    },
+    "patente": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Patente"
+    },
+    "dateOfEmission": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Dateofemission"
+    },
+    "customsSection": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Customssection"
+    },
+    "originalChain": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Originalchain"
+    },
+    "fiscalFolioCFDI": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Fiscalfoliocfdi"
+    },
+    "cargoUnits": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/DODACargoUnits"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Cargounits"
+    }
+  },
+  "title": "DODASchema",
+  "type": "object"
+}

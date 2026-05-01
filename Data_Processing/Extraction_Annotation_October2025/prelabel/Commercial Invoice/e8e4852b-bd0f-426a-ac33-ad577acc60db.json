@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": str,
+    "invoiceDate": str,
+    "purchaseOrderNumbers": list[str],
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,     # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,     # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": str,
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "totalValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str]
+    }
+}

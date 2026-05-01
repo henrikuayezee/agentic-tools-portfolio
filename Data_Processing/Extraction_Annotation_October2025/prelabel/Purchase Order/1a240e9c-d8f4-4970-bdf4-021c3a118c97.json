@@ -1,0 +1,189 @@
+{
+    "purchaseOrderNumber": str,
+    "purchaseOrderDate": str,
+
+    "totalValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "EKT de Guatemala, SA",
+        "address": {
+            "street": "Diagonal 29 Calzada La Paz, 00-22",
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "Diagonal 29 Calzada La Paz, 00-22 Zona 17"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "DUO PACK ALMOHADA FIORI BLANCA",
+            "individualQuantity": "250",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": "EEM000590948",
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "DUO PACK ALMOHADA FIORI BLANCA",
+            "individualQuantity": "250",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": "EEM000590949",
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "EDREDON FIORI KING",
+            "individualQuantity": "100",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": "EEM000590952",
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "EDREDON FIORI QUEEN",
+            "individualQuantity": "100",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": "EEM000590952",
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "SET DE SABANAS FIORI KING",
+            "individualQuantity": "100",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": "EEM000590952",
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": str
+}

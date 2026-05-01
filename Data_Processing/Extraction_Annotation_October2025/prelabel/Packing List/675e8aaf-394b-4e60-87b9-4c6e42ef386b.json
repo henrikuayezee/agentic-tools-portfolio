@@ -1,0 +1,124 @@
+{
+    "packingListNumber": "160229",
+    "packingListDate": "2025-10-07 00:00:00",
+
+    "seller": {
+        "name": "Omnisphere Corporation",
+        "address": {
+            "street": "9950 SW 107th Avenue, Suite 100",
+            "city": "Miami",
+            "country": "US",
+            "state": "FL",
+            "postalCode": "33176",
+            "rawAddress": "9950 SW 107th Avenue, Suite 100, Miami FL 33176 USA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY-CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "AV JAIME BALMES, #8 PISO 9, INT 901-904",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "AV JAIME BALMES, #8 PISO 9, INT 901-904 COL. LOS MORALES POLANCO DEL MIGUEL HIDALGO, CIUDAD DE MEXICO, 11510, MEXICO"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": "ECATEPEC",
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "Bales",
+            "individualQuantity": str,
+            "packagedQuantity": "37",
+            "packageType": "Bales",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "24.022",
+            "packagedNetWeight": str,
+            "containerNumber": "WDSU4002799",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": "160229",
+            "identificationNumbers": {"SalesOrder": "13790", "RefNo": "F000015891", "BookingNo": "12853", "SealNo": "3868520"}
+        },
+        {
+            "description": "Bales",
+            "individualQuantity": str,
+            "packagedQuantity": "37",
+            "packageType": "Bales",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "24.168",
+            "packagedNetWeight": str,
+            "containerNumber": "WDSU4007527",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": "160229",
+            "identificationNumbers": {"SalesOrder": "13790", "RefNo": "F000015891", "BookingNo": "12853", "SealNo": "3868514"}
+        }
+    ],
+
+    "totalGrossWeight": "48.190",
+    "totalNetWeight": str,
+    "weightUnitOfMeasure": "MT",
+    "sealNumbers": ["3868520", "3868514"],
+    "billOfLadingNumber": "WDSB2510112853",
+    "portOfLoading": "PORT MANATEE, FL USA",
+    "portOfDischarge": "TUXPAN, MEXICO",
+    "vesselName": "WORLD DIRECT SHIPPING QUEEN B III 358S",
+    "oceanOperator": "WORLD DIRECT SHIPPING"
+}

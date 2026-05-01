@@ -1,0 +1,41 @@
+# label:color_rgb:parts:actions
+2 Wheeled Vehicle:6,232,167::
+4 Wheeled Vehicle:207,193,70::
+Bicycle:0,64,64::
+Bird:255,53,94::
+Boat:64,64,192::
+Bottle:160,0,0::
+Car:32,128,192::
+Dotted White Line:30,218,163::
+Land:204,153,51::
+Left Ankle:93,121,27::
+Left Ear:140,85,242::
+Left Elbow:164,82,205::
+Left Eye:254,77,242::
+Left Hand:174,242,97::
+Left Hip:86,11,0::
+Left Knee:195,139,72::
+Left Shoulder:13,21,196::
+Left Wrist:26,206,90::
+Motorcycle:128,160,160::
+Nose:77,200,252::
+Other:81,185,10::
+Others:255,53,94::
+Person:192,96,96::
+Right Ankle:236,143,160::
+Right Ear:44,71,6::
+Right Elbow:98,59,63::
+Right Eye:23,177,131::
+Right Hand:64,28,97::
+Right Hip:139,184,206::
+Right Knee:202,105,71::
+Right Shoulder:77,194,166::
+Right Wrist:217,89,12::
+Sea:250,250,55::
+Sky:51,221,255::
+Solid White Line:237,116,27::
+Solid Yellow Line:94,41,21::
+Stop Line:134,214,123::
+Vegetation:36,179,83::
+Zebra Crossing:188,67,9::
+background:0,0,0::

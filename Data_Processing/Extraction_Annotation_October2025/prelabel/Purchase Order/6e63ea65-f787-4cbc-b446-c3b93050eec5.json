@@ -1,0 +1,1080 @@
+{
+  "purchaseOrderNumber": "174286388",
+  "purchaseOrderDate": "07/25/2025 00:00:00",
+  "totalValue": {
+    "amount": null,
+    "currency": null
+  },
+  "seller": {
+    "name": null,
+    "address": {
+      "street": null,
+      "city": null,
+      "country": null,
+      "state": null,
+      "postalCode": null,
+      "rawAddress": null
+    },
+    "taxId": null,
+    "contact": {
+      "name": null,
+      "email": null
+    }
+  },
+  "buyer": {
+    "name": "INDENT JULIO 1",
+    "address": {
+      "street": null,
+      "city": null,
+      "country": null,
+      "state": null,
+      "postalCode": null,
+      "rawAddress": null
+    },
+    "taxId": null,
+    "contact": {
+      "name": null,
+      "email": null
+    }
+  },
+  "items": [
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "100",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "45",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "75",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "75",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "30",
+      "individualQuantity": "75",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "73",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "73",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "30",
+      "individualQuantity": "73",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "30",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "30",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "0",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "10",
+      "individualQuantity": "102",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    },
+    {
+      "description": "20",
+      "individualQuantity": "102",
+      "packagedQuantity": null,
+      "packageType": null,
+      "packageLength": null,
+      "packageWidth": null,
+      "packageHeight": null,
+      "packagedGrossWeight": null,
+      "packagedNetWeight": null,
+      "container_number": null,
+      "isHazardousMaterial": null,
+      "categoryDescription": null,
+      "htsCode": null,
+      "hsCode": null,
+      "weightUnitOfMeasure": null,
+      "totalValue": {
+        "amount": null,
+        "currency": null
+      },
+      "unitValue": {
+        "amount": null,
+        "currency": null
+      },
+      "po_number": "174286388",
+      "invoice_number": null,
+      "identificationNumbers": null
+    }
+  ],
+  "paymentTerms": null,
+  "incoterm": null
+}

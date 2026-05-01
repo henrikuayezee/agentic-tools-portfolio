@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": "160236",
+    "invoiceDate": "2025-10-06 00:00:00",
+    "purchaseOrderNumbers": ["F000015906"],
+
+    "seller": {
+        "name": "Konnect LLC",
+        "address": {
+            "street": "9950 SW 107th Ave, Ste 100",
+            "city": "Miami",
+            "country": "US",
+            "state": "FL",
+            "postalCode": "33176",
+            "rawAddress": "9950 SW 107th Ave, Ste 100, Miami, FL 33176, USA"
+        },
+        "taxId": "45-0901481",
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***"
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "AV JAIME BALMES, #8 PISO 9, INT 901-904",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "AV JAIME BALMES, #8 PISO 9, INT 901-904 COL. LOS MORALES POLANCO DEL MIGUEL HIDALGO, CIUDAD DE MEXICO 11510, MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "SORTED OFFICE WASTE DESPERDICIO DE PAPEL EN PACAS EQUIPMENT NO. 491",
+            "individualQuantity": str,
+            "packagedQuantity": "22",
+            "packageType": "Bales",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "19322",
+            "packagedNetWeight": str,
+            "containerNumber": "491",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": "6666.09",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "345.00",
+                "currency": "USD"
+            },
+            "poNumber": "F000015906",
+            "invoice_number": "160236",
+            "identificationNumbers": {"ReleaseNo": "247773"}
+        }
+    ],
+
+    "totalValue": {
+        "amount": "6666.09",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": "TRUCK",
+        "billOfLadingNumber": str,
+        "containerNumbers": ["491"]
+    }
+}

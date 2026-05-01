@@ -1,0 +1,90 @@
+{
+    "invoiceNumber": "2103389 RI",
+    "invoiceDate": "2025-10-06 00:00:00",
+    "purchaseOrderNumbers": ["X179214"],
+
+    "seller": {
+        "name": "Central National Gottesman Inc.",
+        "address": {
+            "street": "Three Manhattanville Road",
+            "city": "Purchase",
+            "country": "US",
+            "state": "New York",
+            "postalCode": "10577-2123",
+            "rawAddress": "Three Manhattanville Road, Purchase, New York 10577-2123"
+        },
+        "taxId": "13-0425246",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO S.A.B. DE C.V.",
+        "address": {
+            "street": "AV. JAIME BALMES # 8 PISO 9 INT. 901-904, COL. LOS MORALES POLANCO",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MX",
+            "state": "MIGUEL HIDALGO D.F.",
+            "postalCode": "11510",
+            "rawAddress": "AV. JAIME BALMES # 8 PISO 9 INT. 901-904, COL. LOS MORALES POLANCO, DELEG. MIGUEL HIDALGO D.F. 11510, CIUDAD DE MEXICO, MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "WESTROCK SOFTWOOD KRAFT PULP FSC CONTROLLED WOOD",
+            "individualQuantity": str,
+            "packagedQuantity": "285",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "69.783",
+            "packagedNetWeight": "66.8377",
+            "containerNumber": "LRS100306",
+            "isHazardousMaterial": false,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": "50796.65",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "760.00",
+                "currency": "USD"
+            },
+            "poNumber": "X179214",
+            "invoice_number": "2103389 RI",
+            "identificationNumbers": {
+                "orderNumber": "1606222-SD-00010",
+                "bolNumber": "GS037694",
+                "vehicleNumber": "LRS100306"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "50796.65",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": "AGR Railroad",
+        "billOfLadingNumber": "GS037694",
+        "containerNumbers": ["LRS100306"]
+    }
+}

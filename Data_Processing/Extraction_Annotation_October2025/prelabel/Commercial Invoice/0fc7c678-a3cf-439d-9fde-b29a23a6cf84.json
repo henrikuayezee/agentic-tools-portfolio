@@ -1,0 +1,104 @@
+{
+    "invoiceNumber": "FA 3864",
+    "invoiceDate": "2025-10-07 11:40:24",
+    "purchaseOrderNumbers": ["OC03385864"],
+
+    "seller": {
+        "name": "ERIKVON",
+        "address": {
+            "street": "CALLE AGUJAS No. 88, COL. EL VERGEL",
+            "city": "CIUDAD DE MÉXICO",
+            "country": "MX",
+            "state": "IZTAPALAPA",
+            "postalCode": "09880",
+            "rawAddress": "CALLE AGUJAS No. 88, COL. EL VERGEL, C.P. 09880, IZTAPALAPA, CIUDAD DE MÉXICO, MÉXICO"
+        },
+        "taxId": "BER901116V18",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO",
+        "address": {
+            "street": "AV JAIME BALMES No. 8, Col. LOS MORALES POLANCO",
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "Calle: AV JAIME BALMES No. 8, Col. LOS MORALES POLANCO, CP: 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "CLAVE: 0989923 REMISIÓN 10425 (25)",
+            "individualQuantity": str,
+            "packagedQuantity": "20410.00",
+            "packageType": "KGM",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "20410.00",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": "69394.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "3.40",
+                "currency": "MXN"
+            },
+            "poNumber": "OC03385864",
+            "invoice_number": "FA 3864",
+            "identificationNumbers": {
+                "claveSAT": "11141604",
+                "remision": "10425"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "69394.00",
+        "currency": "MXN"
+    },
+
+    "subtotal": {
+        "amount": "69394.00",
+        "currency": "MXN"
+    },
+
+    "taxes": {
+        "iva": "11103.04",
+        "ivaRetenido": "-11103.04",
+        "isrRetenido": "0.00"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str]
+    },
+
+    "paymentTerms": "PPD - Pago en parcialidades o diferido",
+    "paymentMethod": "Por definir",
+    "folioFiscal": "A2C1CFF4-25AF-42CE-8CEA-3591166CFBD9"
+}

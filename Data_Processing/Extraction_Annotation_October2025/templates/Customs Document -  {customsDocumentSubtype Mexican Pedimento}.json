@@ -1,0 +1,93 @@
+{
+    "reference": str,
+    "pedimentoNumber": str,
+    "operationType": str,
+    "pedimentoKey": str,
+    "regime": str,
+    "originDestination": int,
+    "exchangeRate": str,
+    "grossWeight": str,
+    "customsSection": str,
+
+    "modeOfTransport": {
+        "entryOrExit": int,
+        "customsArrival": int,
+        "customsExit": int
+    },
+
+    "valueInDollars": str,
+    "valueForCustoms": str,
+    "pricePaid": str,
+
+    "importerOrExporter": {
+        "rfc": str,
+        "curp": str,
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        }
+    },
+
+    "acceptanceCodeNumber": str,
+
+    "supplierOrBuyer": {
+        "fiscalId": str,
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "vinculation": str,
+        "invoices": [
+            {
+                "invoiceId": str,
+                "date": str,
+                "incoterm": str,
+                "currency": str,
+                "valueOfInvoice": str,
+                "exchangeRate": str,
+                "valueInUsd": str
+            }
+        ]
+    },
+
+    "oceanTransport": {
+        "idNumbers": list[str],
+        "sealNumbers": list[str],
+        "containerNumbers": list[str]
+    },
+
+    "roadTransport": {
+        "identificationNumber": str,
+        "country": str,
+        "sealNumber": str
+    },
+
+    "items": [
+        {
+            "section": str,
+            "tariffFraction": str,
+            "subnumber": str,
+            "connections": int,
+            "evaluationMethodMode": int,
+            "unitOfMeasure": int,
+            "quantity": str,
+            "price": str,
+            "producerCountryCode": str,
+            "description": str,
+            "valueForCustoms": str,
+            "commercialValue": str,
+            "unitPrice": str,
+            "otherObservations": str
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": "108774",
+    "invoiceDate": "2025-10-07 10:43:00",
+    "purchaseOrderNumbers": ["179468"],
+
+    "seller": {
+        "name": "VELCRO DE MEXICO",
+        "address": {
+            "street": "BLVD. Industria Automotriz 202 A",
+            "city": "León",
+            "country": "MX",
+            "state": "San José de Cementos",
+            "postalCode": "37555",
+            "rawAddress": "BLVD. Industria Automotriz 202 A, San José de Cementos, León, C.P. 37555"
+        },
+        "taxId": "VME950210761",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO",
+        "address": {
+            "street": "AV. JAIME BALMES # 8 PISO 9 OFICINA 901 A 904",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MX",
+            "state": "DELEG. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "AV. JAIME BALMES # 8 PISO 9 OFICINA 901 A 904 COL. LOS MORALES POLANCO DELEG. MIGUEL HIDALGO CIUDAD DE MEXICO 11510 MX"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "121531 HOOK HTH-877 2 X 25 MM VELCRO NACIONAL",
+            "individualQuantity": str,
+            "packagedQuantity": "70513.39",
+            "packageType": "MTK",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "955456.43",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "13.55",
+                "currency": "MXN"
+            },
+            "poNumber": "179468",
+            "invoice_number": "108774",
+            "identificationNumbers": {"NoIdentificacion": "121531", "CveProdServ": "11162114", "SalesOrder": "90042909", "PackingSlipNumber": "32182597", "CustomerNumber": "175968", "LocationNumber": "B002-PC MXN IVA 16%"}
+        }
+    ],
+
+    "totalValue": {
+        "amount": "1108329.46",
+        "currency": "MXN"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": []
+    }
+}

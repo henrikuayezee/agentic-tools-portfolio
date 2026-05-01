@@ -1,0 +1,96 @@
+{
+    "packingListNumber": "08930905",
+    "packingListDate": "2025-10-06 00:00:00",
+
+    "seller": {
+        "name": "BONLAM S.A. DE C.V.",
+        "address": {
+            "street": "ZONA INDUSTRIAL 2A SECCION",
+            "city": "SAN LUIS POTOSI",
+            "country": "MX",
+            "state": "SL",
+            "postalCode": "78395",
+            "rawAddress": "ZONA INDUSTRIAL 2A SECCION, SAN LUIS POTOSI, SL 78395"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO, S.A. B DE C.V.",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": "KIMBERLY CLARK PLANTA TLAXCALA",
+        "address": {
+            "street": "CARR MENA KM 3.5 CD INDUSTRIAL",
+            "city": "XICOTENCATL",
+            "country": "MX",
+            "state": "TLAXCO TLA",
+            "postalCode": "90430",
+            "rawAddress": "CARR MENA KM 3.5 CD INDUSTRIAL, XICOTENCATL, TLAXCO TLA 90430, Mexico"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "SM20120UN0150;WHITE;675",
+            "individualQuantity": "1190358",
+            "packagedQuantity": "430",
+            "packageType": "RL",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "15023",
+            "packagedNetWeight": "14593",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "N176639",
+            "invoiceNumber": str,
+            "identificationNumbers": {"Orden": "9762635", "Articulo": "1556107", "PartNumber": "3445782", "Caja": "ZAVALA 111", "Sello": "037864", "Carga": "08339204"}
+        }
+    ],
+
+    "totalGrossWeight": "15023",
+    "totalNetWeight": "14593",
+    "weightUnitOfMeasure": "KG",
+    "sealNumbers": ["037864"],
+    "billOfLadingNumber": "08930905",
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": str
+}

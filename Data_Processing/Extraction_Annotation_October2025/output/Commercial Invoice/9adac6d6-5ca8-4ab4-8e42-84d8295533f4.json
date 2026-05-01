@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": "XZ10000761-04",
+    "invoiceDate": "2025-10-07 00:00:00,
+    "purchaseOrderNumbers": ["XZ10000761"],
+
+    "seller": {
+        "name": "CellMark Inc.",
+        "address": {
+            "street": "80 Washington Street",
+            "city": "Norwalk",
+            "country": "UNITED STATES",
+            "state": "CT",
+            "postalCode": "06854",
+            "rawAddress": "80 Washington Street Norwalk CT 06854 UNITED STATES"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***"
+        }
+    },
+
+    "consignee": {
+        "name": "Kimberly-Clark De Mexico S.A.B. De C.V.",
+        "address": {
+            "street": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 904",
+            "city": "Ciudad de Mexico",
+            "country": "MEXICO"
+            "state": "Miguel Hidalgo",
+            "postalCode": "11510",
+            "rawAddress": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 904 Col. Los Morales Polanco Miguel Hidalgo Ciudad de Mexico, 11510 MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "FSC/CONTROLLED WOOD NIPPON PRIME SOFTWOOD PULP- FSC #SAI-CW-002386 / CELLMARK DNV-CW-001902",
+            "individualQuantity": "85.673 86.570",
+            "packagedQuantity": str",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "86.570",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": "47032100",
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "66,053.88",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "771.00",
+                "currency": "USD"
+            },
+            "poNumber": "XZ10000761",
+            "invoice_number": "XZ10000761-04",
+            "identificationNumbers": "LP056038",
+        }
+    ],
+
+    "totalValue": {
+        "amount": "66,053.88",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str]
+    }
+}

@@ -1,0 +1,85 @@
+ACCOUNT OPENING FORM FOR RESIDENT INDIVIDUAL (PART -I)
+(Must be accompanied with Terms and Conditions)
+CUSTOMER INFORMATION SHEET (CIF Creation/Amendment)
+
+Date: 30-01-2026
+Branch Name: Pune Main Branch        Branch Code: 62505
+
+Fields marked asterisk (*) are mandatory.
+Customer ID: 236887504
+Account No: 60098205358
+Application Type: [X] New  [ ] Update
+Account Type: [X] Normal  [ ] Small  [ ] Minor
+CKYC No: 26874971439254
+Staff: [ ]  PF NO: _________
+
+A. Personal Details
+1. Name*: VIVAAN JAIN
+2. Date of Birth*: 23-01-1973
+3. Gender*: [X] Male [ ] Female [ ] Third Gender
+4. Marital Status: [X] Married [ ] Unmarried [ ] Others
+5. No. of Dependents: 0
+6. Name of Father/Mother/Spouse*: ARJUN JAIN  (Relationship: Father)
+7. Name of Guardian: ____________________ (Relationship: ________)
+8. Nationality: [X] In-Indian [ ] Others
+9. Citizenship: Indian
+10. Occupation Type: [X] Pvt. Sector
+Employee ID: IZ4CEX
+Place of Posting: Pune
+11. Organization's Name: ESG CORP PVT LTD
+Designation / Profession: Software Engineer
+Nature of Business: IT Services
+12. Annual Income* Rs.: 1000000
+13. Net Worth (approx value) Rs.: 4200000
+14. Source of Funds: [X] Salary [ ] Business Income [ ] Annual
+15. Religion: [X] Hindu [ ] Muslim [ ] Christian [ ] Sikh [ ] Others
+16. Category: [X] General [ ] OBC [ ] SC [ ] ST
+17. Person with Disability: [ ] Yes [X] No
+18. Educational Qualification: [X] Graduate (Gen.)
+19. Please Tick the Applicable box*: [ ] Politically Exposed Person [ ] Related to Politically Exposed Person [X] None
+20. Country of Tax Residence in India only and not in any other country or territory outside India*: [X] Yes
+21. PAN*: VJZOF9550Q
+
+B. Contact Details
+Mobile No.: 9530320664
+Email ID: ***REDACTED_EMAIL***
+STD Tel. (Off): 014-15232663
+Tel. (Res): _________________
+
+C. Proof of Identity/Address (Officially Valid Documents)
+[X] A-Passport  [X] E-KVC
+Document No.: X7184701 (Passport)
+Issued By: Govt of India
+Issue Date: 29-10-2017
+Expiry Date: 09-04-2031  (Future date)
+
+D. Address Details (Current)
+Address type*: [X] Residential / Business
+Address*: Flat 841, Nehru Nagar
+Near School
+City/Village*: Pune
+District*: Pune
+State*: Maharashtra
+Pin*: 456122
+Country Name*: India
+
+E. Address Details (Correspondence)
+[X] Same as Current/Overseas Address
+
+F. If the Officially Valid Document (OVD) does not contain current address
+(Not applicable)
+
+G. DECLARATION CUM UNDERTAKING CUM SELF-CERTIFICATION
+I have read the copy of Terms and Conditions...
+YES [X] NO [ ]
+
+Signature/Thumb impression of the Applicant:
+(Signed by Vivaan Jain)
+Place: Pune
+Date: 30-01-2026
+
+H. FOR OFFICE USE
+Documents received: [X] Self-certified [X] True Copies
+Risk Category: [ ] High [X] Medium [ ] Low
+Date: 30-01-2026
+Signature of Bank Official: (Verified)

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(py \"c:/Users/Henry/Desktop/Bulk Email Tool/clean_csv.py\")",
+      "Bash(cd:*)",
+      "Bash(py clean_csv.py:*)",
+      "Bash(py --version)",
+      "Bash(py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

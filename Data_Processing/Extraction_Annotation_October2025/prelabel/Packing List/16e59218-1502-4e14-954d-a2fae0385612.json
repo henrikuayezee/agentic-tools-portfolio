@@ -1,0 +1,140 @@
+{
+    "packingListNumber": "204800",
+    "packingListDate": "2025-10-07 00:00:00",
+
+    "seller": {
+        "name": "Harmon Recycling",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": "NEW YORK",
+            "country": "US",
+            "state": "New York",
+            "postalCode": str,
+            "rawAddress": "NEW YORK, New York, USA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "Plastic Windowed Envelopes - Desperdicios y Desechos de Papel o Carton",
+            "individualQuantity": str,
+            "packagedQuantity": "23",
+            "packageType": "BALE",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "24.812",
+            "packagedNetWeight": "24.812",
+            "containerNumber": "MRKU2329534",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": "4707.20",
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "F000015986",
+            "invoiceNumber": str,
+            "identificationNumbers": {
+                "customerGrade": "470236",
+                "sealNumber": "470236",
+                "gprSO": "96754"
+            }
+        },
+        {
+            "description": "Plastic Windowed Envelopes - Desperdicios y Desechos de Papel o Carton",
+            "individualQuantity": str,
+            "packagedQuantity": "24",
+            "packageType": "BALE",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "25.574",
+            "packagedNetWeight": "25.574",
+            "containerNumber": "TRHU8314706",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": "4707.20",
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "F000015986",
+            "invoiceNumber": str,
+            "identificationNumbers": {
+                "customerGrade": "470244",
+                "sealNumber": "470244",
+                "gprSO": "96754"
+            }
+        }
+    ],
+
+    "totalGrossWeight": "50.386",
+    "totalNetWeight": "50.386",
+    "weightUnitOfMeasure": "MT",
+    "sealNumbers": ["470236", "470244"],
+    "billOfLadingNumber": "MAEU258209744",
+    "portOfLoading": "NEW YORK, New York, USA",
+    "portOfDischarge": "VERACRUZ, MEXICO",
+    "placeOfReceipt": "NEW YORK, New York, USA",
+    "placeOfDelivery": str,
+    "vesselName": "BSG BAHAMAS",
+    "voyageNumber": "540S",
+    "etd": "2025-10-05 00:00:00",
+    "eta": "2025-10-24 00:00:00",
+    "oceanOperator": str,
+    "itnNumber": "X20250926095603",
+    "steamshipBookNumber": "258209744",
+    "numberOfContainers": "2"
+}

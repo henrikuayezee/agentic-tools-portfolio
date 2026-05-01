@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Read(/C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing/**)",
+      "Bash(move:*)",
+      "Bash(chmod:*)",
+      "Bash(python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

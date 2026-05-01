@@ -1,0 +1,131 @@
+{
+    "invoiceNumber": "A 19381",
+    "invoiceDate": "2025-10-07 09:57:44",
+    "purchaseOrderNumbers": list[str],
+
+    "seller": {
+        "name": "CRUCE INTERNACIONAL ZACO",
+        "address": {
+            "street": "LAGUNA DEL CHAIREL 718 LOS AZTECAS",
+            "city": "NUEVO LAREDO",
+            "country": "MX",
+            "state": "TAMAULIPAS",
+            "postalCode": "88290",
+            "rawAddress": "LAGUNA DEL CHAIREL 718 LOS AZTECAS, NUEVO LAREDO, TAMAULIPAS, MÉXICO, C.P. 88290"
+        },
+        "taxId": "CIZ18022294A",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "C.H. ROBINSON WORLDWIDE",
+        "address": {
+            "street": "CHARLSON ROAD 14701",
+            "city": "HENNEPIN COUNTY",
+            "country": "US",
+            "state": "MINNESOTA",
+            "postalCode": "55347",
+            "rawAddress": "CHARLSON ROAD 14701, HENNEPIN COUNTY, MINNESOTA, ESTADOS UNIDOS, C.P. 55347"
+        },
+        "taxId": "XEXX010101000",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "originAddress": {
+        "name": "TRANSPORTES FEMA",
+        "taxId": "TCF000810DZ0",
+        "address": {
+            "street": "CARRETERA AEROPUERTO A PIEDRAS NEGRAS KILÓMETRO 0.440 S/N",
+            "city": "NUEVO LAREDO",
+            "country": "MX",
+            "state": "TAMAULIPAS",
+            "postalCode": "88294",
+            "rawAddress": "CARRETERA AEROPUERTO A PIEDRAS NEGRAS KILÓMETRO 0.440 S/N, LA CONCORDIA, NUEVO LAREDO TAMAULIPAS C.P. 88294, MEX"
+        },
+        "dateOfExit": "2025-10-07 09:52:00"
+    },
+
+    "destinationAddress": {
+        "name": "AR BROKERS LLC.",
+        "taxId": "XEXX010101000",
+        "address": {
+            "street": "CROSSROADS LOOP 10220",
+            "city": "LAREDO",
+            "country": "US",
+            "state": "TEXAS",
+            "postalCode": "78045",
+            "rawAddress": "CROSSROADS LOOP 10220, LAREDO TEXAS C.P. 78045, USA"
+        },
+        "dateOfArrival": "2025-10-07 10:01:00"
+    },
+
+    "items": [
+        {
+            "description": "CRUCE 2",
+            "individualQuantity": "1",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "120.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "120.00",
+                "currency": "USD"
+            },
+            "poNumber": str,
+            "invoice_number": "A 19381",
+            "identificationNumbers": {"ClaveProducto": "78101806", "ClaveMedidaSAT": "E48"}
+        }
+    ],
+
+    "totalValue": {
+        "amount": "120.00",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": "120.00",
+        "currency": "USD"
+    },
+
+    "shippingInformation": {
+        "carrier": "TRANSPORTES FEMA",
+        "carrierTaxId": "TCF000810DZ0",
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str],
+        "truckPlate": "91ES3E",
+        "trailerPlate": "83UT7S",
+        "trailerEconomic": "52516",
+        "vehicleConfiguration": "T3S2",
+        "operatorName": "DAVILA HERNANDEZ LUIS EDUARDO",
+        "operatorLicense": "TAMP241436",
+        "sctPermit": "2858CIZ22012019133901010",
+        "insuranceCompany": "AXXA SEGUROS",
+        "insurancePolicyNumber": "608487",
+        "totalDistanceKm": "5"
+    },
+
+    "paymentTerms": "PPD - Pago en parcialidades o diferido",
+    "paymentMethod": "POR DEFINIR",
+    "creditDays": "20",
+    "folioFiscal": "A4853772-914E-4AF5-82BE-1E7F1CEA0717",
+    "cartaPorteId": "CCC79044-B825-4A5F-AAC0-0C42FD66199F"
+}

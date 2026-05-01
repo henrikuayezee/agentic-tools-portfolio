@@ -1,0 +1,18 @@
+# CVAT Benchmark Tool - Unified
+# Required packages for all annotation types
+
+# Core dependencies
+numpy>=1.24.0
+opencv-python>=4.8.0
+pandas>=2.0.0
+
+# For geometric operations (Polygon, Polyline)
+shapely>=2.0.0
+scipy>=1.11.0
+
+# For Google Sheets integration (optional)
+gspread>=5.12.0
+google-auth>=2.0.0
+
+# For building executable
+pyinstaller>=5.13.0

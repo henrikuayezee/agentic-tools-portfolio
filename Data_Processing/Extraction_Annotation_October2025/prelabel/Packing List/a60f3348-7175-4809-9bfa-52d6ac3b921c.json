@@ -1,0 +1,96 @@
+{
+    "packingListNumber": "176047A",
+    "packingListDate": "2025-10-06 00:00:00",
+
+    "seller": {
+        "name": "ALLEN WEST PAPER CORP.",
+        "address": {
+            "street": "1215 TEXHOMA AVE, CITY: HYDEN NECK, STATE: NY",
+            "city": "HYDEN NECK",
+            "country": "US",
+            "state": "NY",
+            "postalCode": "11021",
+            "rawAddress": "1215 TEXHOMA AVE, CITY: HYDEN NECK, STATE: NY ZIP: 11021"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "TOWER STANDARD FCS RECYCLED CREDIT OSSH8HCO-300002",
+            "individualQuantity": str,
+            "packagedQuantity": "10",
+            "packageType": "RO",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "42646.790",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "POUNDS",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": {"RollNo": "E381", "CMS": "248.820", "Inches": "98.000", "DiameterInches": "55.000", "GrossWeight": "1917.000", "NetWeight": "1804.000"}
+        }
+    ],
+
+    "totalGrossWeight": "42646.790",
+    "totalNetWeight": "19435.00",
+    "weightUnitOfMeasure": "POUNDS",
+    "sealNumbers": list[str],
+    "billOfLadingNumber": str,
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": str
+}

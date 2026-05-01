@@ -1,0 +1,776 @@
+{
+  "$defs": {
+    "Actor": {
+      "properties": {
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "address": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Address"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "taxId": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Taxid"
+        },
+        "contact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Contact"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "Actor",
+      "type": "object"
+    },
+    "Address": {
+      "properties": {
+        "street": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Street"
+        },
+        "city": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "City"
+        },
+        "country": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "ISO 3166-1 Alpha-2 code.",
+          "extra": {
+            "field_type": "Country Code"
+          },
+          "title": "Country"
+        },
+        "state": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "State"
+        },
+        "postalCode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Postalcode"
+        },
+        "rawAddress": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rawaddress"
+        }
+      },
+      "title": "Address",
+      "type": "object"
+    },
+    "Contact": {
+      "properties": {
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "email": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Email"
+        }
+      },
+      "title": "Contact",
+      "type": "object"
+    },
+    "LineItem": {
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "individualQuantity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Individualquantity"
+        },
+        "packagedQuantity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Packagedquantity"
+        },
+        "packageType": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Packagetype"
+        },
+        "packageLength": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Packagelength"
+        },
+        "packageWidth": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Packagewidth"
+        },
+        "packageHeight": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Packageheight"
+        },
+        "packagedGrossWeight": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Packagedgrossweight"
+        },
+        "packagedNetWeight": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Packagednetweight"
+        },
+        "containerNumber": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Container Number",
+            "is_id": true
+          },
+          "title": "Containernumber"
+        },
+        "isHazardousMaterial": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ishazardousmaterial"
+        },
+        "categoryDescription": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Categorydescription"
+        },
+        "htsCode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Htscode"
+        },
+        "hsCode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hscode"
+        },
+        "weightUnitOfMeasure": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weightunitofmeasure"
+        },
+        "totalValue": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MonetaryValue"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "unitValue": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MonetaryValue"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "poNumber": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Purchase Order",
+            "is_id": true
+          },
+          "title": "Ponumber"
+        },
+        "invoiceNumber": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Invoice Number",
+            "is_id": true
+          },
+          "title": "Invoicenumber"
+        },
+        "identificationNumbers": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "items": {},
+                    "type": "array"
+                  }
+                ]
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Identificationnumbers"
+        }
+      },
+      "title": "LineItem",
+      "type": "object"
+    },
+    "MonetaryValue": {
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Currency Field"
+          },
+          "title": "Amount"
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Currency"
+        }
+      },
+      "title": "MonetaryValue",
+      "type": "object"
+    },
+    "OceanOperators": {
+      "enum": [
+        "ACL",
+        "ADMIRAL LINE",
+        "AKKON LINES",
+        "ALIANCA",
+        "ANL",
+        "APL",
+        "ARKAS LINE",
+        "AVANA LOGISTEK ( BALAJI )",
+        "BAL LINE",
+        "BLPL SINGAPORE",
+        "BLUE WATER LINES",
+        "BMC LINES",
+        "CK LINE",
+        "CMA CGM",
+        "CNC LINE",
+        "CONTAINERSHIPS (CONTAZ)",
+        "CORDELIA SHIPPING LINE",
+        "COSCO",
+        "COSIARMA",
+        "CROWLEY",
+        "CU LINES",
+        "DONG YOUNG SHIPPING",
+        "DONGJIN SHIPPING",
+        "ECON SHIPPING",
+        "ECU WORLDWIDE",
+        "EMIRATES LINE",
+        "EMKAY LINE",
+        "EVERGREEN",
+        "FESCO",
+        "GOLD STAR LINE",
+        "GRIMALDI",
+        "HAMBURG SUD",
+        "HAPAG LLOYD",
+        "HEUNG A",
+        "HOEGH AUTOLINERS",
+        "HS LINE (HANSUNG)",
+        "HYUNDAI MM",
+        "INTERASIA",
+        "JJ SHIPPING",
+        "K LINE (RO-RO)",
+        "KALYPSO",
+        "KAMBARA KISEN",
+        "KMTC",
+        "LESCHACO",
+        "MACS",
+        "MAERSK LINE",
+        "MARFRET LINES",
+        "MARGUISA",
+        "MARIANA EXPRESS LINES (MELL)",
+        "MATSON",
+        "MAXICON",
+        "MEDKON",
+        "MELFI MARINE",
+        "MERCOSUL LINE",
+        "MESSINA LINE",
+        "MSC",
+        "NAMSUNG SHIPPING",
+        "NAUKA LINES",
+        "NIRINT SHIPPING",
+        "ONE LINE",
+        "OOCL",
+        "PAN OCEAN",
+        "PASHA HAWAII",
+        "PIL",
+        "PSL NAVEGACAO",
+        "RCL",
+        "SAFETRANS LINE",
+        "SAMUDERA",
+        "SARJAK CONTAINER LINE",
+        "SAVANA LINE",
+        "SCI",
+        "SEA LEAD SHIPPING",
+        "SEALAND",
+        "SEATRADE",
+        "SIDRA LINE",
+        "SINOKOR",
+        "SINOTRANS",
+        "SITC LINE",
+        "SM LINE",
+        "STOLT TANK CONTAINERS",
+        "SUNMARINE LINE",
+        "SWIRE SHIPPING",
+        "TAILWIND",
+        "TARROS",
+        "TOTE MARITIME",
+        "TRANS ASIA LINE",
+        "TRANSFAR SHIPPING",
+        "TRANSIT FRUITS EAGLE",
+        "TRANSVISION SHIPPING",
+        "TROY CONTAINER LINE",
+        "TS LINES",
+        "TURKON LINE",
+        "VOLTA SHIPPING",
+        "WALLENIUS LINES",
+        "WAN HAI LINES",
+        "WEC LINES",
+        "WORLD DIRECT SHIPPING",
+        "YANG MING",
+        "ZIM LINE",
+        "unsupported",
+        "pending"
+      ],
+      "title": "OceanOperators",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "packingListNumber": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "A Packing list id, generated by us",
+      "extra": {
+        "is_id": true
+      },
+      "title": "Packinglistnumber"
+    },
+    "packingListDate": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Packinglistdate"
+    },
+    "seller": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Actor"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "buyer": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Actor"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "shipTo": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Actor"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "items": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/LineItem"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Items"
+    },
+    "totalGrossWeight": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Totalgrossweight"
+    },
+    "totalNetWeight": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Totalnetweight"
+    },
+    "weightUnitOfMeasure": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Weightunitofmeasure"
+    },
+    "sealNumbers": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "field_type": "Seal Number",
+        "is_id": true
+      },
+      "title": "Sealnumbers"
+    },
+    "billOfLadingNumber": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "field_type": "B/Waybill Number",
+        "is_id": true
+      },
+      "title": "Billofladingnumber"
+    },
+    "portOfLoading": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Portofloading"
+    },
+    "portOfDischarge": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Portofdischarge"
+    },
+    "vesselName": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Vesselname"
+    },
+    "oceanOperator": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/OceanOperators"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "field_type": "Ocean Operator"
+      }
+    }
+  },
+  "title": "PackingListSchema",
+  "type": "object"
+}

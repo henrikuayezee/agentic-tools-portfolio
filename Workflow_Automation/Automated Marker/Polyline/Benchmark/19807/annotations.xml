@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>19807</id>
+      <size>5</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2025-10-10 08:18:15.299846+00:00</created>
+      <updated>2025-10-29 07:53:44.676651+00:00</updated>
+      <subset>default</subset>
+      <start_frame>495</start_frame>
+      <stop_frame>499</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>19808</id>
+          <start>495</start>
+          <stop>499</stop>
+          <url>https://cvat.ayadata.ai/api/jobs/19807</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>kevin.a</username>
+        <email>kevin.a@ayadata.ai</email>
+      </owner>
+      <assignee>
+        <username>kevin.a</username>
+        <email>kevin.a@ayadata.ai</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>Person</name>
+          <color>#c06060</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Car</name>
+          <color>#2080c0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bicycle</name>
+          <color>#004040</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Motorcycle</name>
+          <color>#80a0a0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Other</name>
+          <color>#51b90a</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bird</name>
+          <color>#ff355e</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>4 Wheeled Vehicle</name>
+          <color>#cfc146</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>2 Wheeled Vehicle</name>
+          <color>#06e8a7</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bottle</name>
+          <color>#a00000</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Boat</name>
+          <color>#4040c0</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sky</name>
+          <color>#33ddff</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sea</name>
+          <color>#fafa37</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Vegetation</name>
+          <color>#24b353</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Land</name>
+          <color>#cc9933</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Others</name>
+          <color>#ff355e</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid Yellow Line</name>
+          <color>#5e2915</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Stop Line</name>
+          <color>#86d67b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid White Line</name>
+          <color>#ed741b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Dotted White Line</name>
+          <color>#1edaa3</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Zebra Crossing</name>
+          <color>#bc4309</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Eye</name>
+          <color>#fe4df2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Eye</name>
+          <color>#17b183</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ear</name>
+          <color>#8c55f2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ear</name>
+          <color>#2c4706</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Nose</name>
+          <color>#4dc8fc</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Shoulder</name>
+          <color>#0d15c4</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Shoulder</name>
+          <color>#4dc2a6</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Elbow</name>
+          <color>#a452cd</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Elbow</name>
+          <color>#623b3f</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Wrist</name>
+          <color>#1ace5a</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Wrist</name>
+          <color>#d9590c</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hand</name>
+          <color>#aef261</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hand</name>
+          <color>#401c61</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hip</name>
+          <color>#560b00</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hip</name>
+          <color>#8bb8ce</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Knee</name>
+          <color>#c38b48</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Knee</name>
+          <color>#ca6947</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ankle</name>
+          <color>#5d791b</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ankle</name>
+          <color>#ec8fa0</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2025-10-30 11:22:47.305713+00:00</dumped>
+  </meta>
+  <image id="495" name="9__87Cj4lDKSkNh2myfm2lFw.jpg" width="4032" height="3016">
+    <polyline label="Solid White Line" source="manual" occluded="0" points="3914.12,2224.76;3419.58,2090.28;2846.96,1926.05;2470.17,1820.70;2296.03,1769.26;2208.03,1740.76;2187.58,1732.08;2168.36,1722.78;2154.73,1716.59;2151.63,1710.39;2154.11,1707.29;2164.03,1702.33;2188.81,1697.38;2197.49,1695.52" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="0.00,2376.21;426.43,2244.24;1395.57,1922.09;1784.66,1798.04;1909.59,1756.99;1964.92,1735.57;1995.26,1720.40;2012.22,1707.91;2027.39,1700.77;2052.38,1695.42;2059.52,1694.52" z_order="0">
+    </polyline>
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="2266.28,1947.64;2149.05,1803.55;2108.25,1749.84;2098.44,1737.45" z_order="0">
+    </polyline>
+    <polyline label="Solid Yellow Line" source="manual" occluded="0" points="2090.50,1722.84;2086.35,1715.58;2086.15,1708.52;2090.30,1705.20;2103.37,1698.77;2136.79,1694.41;2169.16,1690.46;2201.75,1686.73" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="1759.78,1711.14;1835.33,1696.25;1907.51,1684.72;1957.96,1679.43;2003.60,1675.83" z_order="0">
+    </polyline>
+  </image>
+  <image id="496" name="9__AxSX9iJIzv7vQYpL0PEaQ.jpg" width="5248" height="3936">
+    <polyline label="Solid White Line" source="manual" occluded="0" points="-0.00,3703.43;303.84,3632.57;1051.95,3450.60;1882.95,3257.17;2181.52,3195.84;2238.13,3188.42" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="1400.78,3936.00;1881.95,3562.35;2262.31,3284.63;2370.98,3216.21" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="1663.27,3839.23;2093.71,3467.49;2374.61,3227.11" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="3928.34,3936.00;3525.14,3686.24;3027.26,3401.88;2764.25,3242.72" z_order="0">
+    </polyline>
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="2745.35,3232.53;2704.01,3201.72;2691.53,3181.44" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="2696.26,3173.50;2722.26,3155.08;2754.49,3137.75;2783.75,3129.35;2795.66,3119.60;2807.85,3102.54" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="2689.22,3131.25;2729.30,3115.81" z_order="0">
+    </polyline>
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="3996.61,3875.59;3810.27,3777.57" z_order="0">
+    </polyline>
+  </image>
+  <image id="497" name="9__BAYpg0_oNSWiacb98C4OA.jpg" width="4608" height="3456">
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="3695.37,2239.34;3702.44,2140.38;3748.38,2094.44;3935.69,2046.73;4234.32,1988.42" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="4211.63,3001.28;3946.79,2664.13;3728.17,2320.62" z_order="0">
+    </polyline>
+  </image>
+  <image id="498" name="9___xaqDe9h8QfOyxTt0224Q.jpg" width="4608" height="3456">
+    <polyline label="Solid White Line" source="manual" occluded="0" points="2694.73,3456.00;2189.62,2959.08" z_order="0">
+    </polyline>
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="2158.49,2932.53;2010.78,2799.03" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="2008.12,2795.54;1936.30,2730.38;1905.85,2707.31" z_order="0">
+    </polyline>
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="844.89,3131.23;1143.14,2999.14;1473.78,2843.20;1608.42,2779.29;1666.37,2752.87;1707.27,2736.68;1775.44,2709.41" z_order="0">
+    </polyline>
+    <polyline label="Solid Yellow Line" source="manual" occluded="0" points="0.00,2911.35;269.54,2877.14;796.46,2803.29;1125.25,2759.97" z_order="0">
+    </polyline>
+    <polyline label="Solid Yellow Line" source="manual" occluded="0" points="-0.00,3047.31;705.30,2896.71;1220.69,2792.41" z_order="0">
+    </polyline>
+  </image>
+  <image id="499" name="9__hwyPEWNrP0eHsrMt63Wkw.jpg" width="4160" height="3120">
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="1921.30,1681.78;1942.23,1646.17;1944.45,1627.02;1942.23,1619.01;1935.55,1607.43;1922.64,1597.64;1911.06,1592.30;1891.03,1585.62;1859.42,1579.39" z_order="0">
+    </polyline>
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="1707.68,1632.11;1770.59,1608.27;1786.26,1600.76;1794.20,1594.96;1798.07,1586.59;1795.49,1581.87;1783.47,1578.43;1762.21,1573.28;1733.66,1567.91" z_order="0">
+    </polyline>
+    <polyline label="Dotted White Line" source="manual" occluded="0" points="2719.56,1706.42;2657.11,1692.20;2534.37,1667.15;2422.45,1646.13;2320.43,1626.65;2257.36,1615.52;2201.70,1607.17;2146.36,1599.45;2101.84,1592.95" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="1571.00,1677.11;1698.63,1634.81" z_order="0">
+    </polyline>
+    <polyline label="Solid White Line" source="manual" occluded="0" points="3110.66,1722.24;2914.34,1692.61;2809.48,1677.66" z_order="0">
+    </polyline>
+  </image>
+</annotations>

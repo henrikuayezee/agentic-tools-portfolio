@@ -1,0 +1,72 @@
+{
+    "purchaseOrderNumber": "OC03461419",
+    "purchaseOrderDate": "2025-10-06 00:00:00",
+    "totalValue": {
+        "amount": "141520.00",
+        "currency": "MXN"
+    },
+    "seller": {
+        "name": "HENKEL CAPITAL, S.A. DE C.V.",
+        "address": {
+            "street": "BLVD MAGNOCENTRO 8, P-2HUIXQUILUCAN DE DEGOLLADO CENTRO",
+            "city": "HUIXQUILUCAN",
+            "country": "MX",
+            "state": "MEXICO",
+            "postalCode": "52760",
+            "rawAddress": "BLVD MAGNOCENTRO 8, P-2HUIXQUILUCAN DE DEGOLLADO CENTRO HUIXQUILUCAN, MEXICO 52760 MEXICO"
+        },
+        "taxId": "str",
+        "contact": {
+            "name": "GABRIELA MILAN",
+            "email": "str"
+        }
+    },
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO, S.A.B. DE C.V.",
+        "address": {
+            "street": "Jaime Balmes 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Del. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8, Col. LOS MORALES POLANCO, Del. MIGUEL HIDALGO, Ciudad de México C.P. 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "BRIGIDO CASTRO AARON",
+            "email": "str"
+        }
+    },
+    "items": [
+        {
+            "description": "AQUENCE SEAL L0210",
+            "individualQuantity": "5000.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "122000.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "24.40",
+                "currency": "MXN"
+            },
+            "po_number": "2105239",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        }
+    ],
+    "paymentTerms": "90 DIAS NETOS PRESENTACION FACTURA",
+    "incoterm": "ENTREGA EN PLANTA KCM"
+}

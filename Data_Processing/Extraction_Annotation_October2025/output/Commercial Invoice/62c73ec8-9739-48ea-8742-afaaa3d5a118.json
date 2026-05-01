@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": "160237",
+    "invoiceDate": "2025-10-06 00:00:00",
+    "purchaseOrderNumbers": ["F000015906"],
+
+    "seller": {
+        "name": "Konnect LLC",
+        "address": {
+            "street": "9950 SW 107th Ave, Ste 100",
+            "city": "Miami",
+            "country": "USA",
+            "state": "FL",
+            "postalCode": "33176",
+            "rawAddress": "9950 SW 107th Ave, Ste 100 Miami, FL 33176, USA"
+        },
+        "taxId": "45-0901481",
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***"
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "AV JAIME BALMES, #8 PISO 9, INT 901-904",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MEXICO",
+            "state": "MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "KIMBERLY-CLARK DE MEXICO SAB DE CV AV JAIME BALMES, #8 PISO 9, INT 901-904 COL. LOS MORALES POLANCO DEL MIGUEL HIDALGO CIUDAD DE MEXICO 11510 MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "SORTED OFFICE WASTE DESPERDICIO DE PAPEL EN PACAS EQUIPMENT NO. 1801",
+            "individualQuantity": "19.218",
+            "packagedQuantity": str,
+            "packageType": "Bales",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": "1801",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": "6,630.21",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "345.00",
+                "currency": "USD"
+            },
+            "poNumber": "F000015906",
+            "invoice_number": "160237",
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "totalValue": {
+        "amount": "6,630.21",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": "TRUCK",
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str]
+    }
+}

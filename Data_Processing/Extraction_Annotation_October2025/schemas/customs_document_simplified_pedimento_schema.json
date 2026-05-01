@@ -1,0 +1,452 @@
+{
+  "$defs": {
+    "MaritimeTransport": {
+      "properties": {
+        "idNumbers": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "B/Waybill Number",
+            "is_id": true
+          },
+          "title": "Idnumbers"
+        },
+        "sealNumbers": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Seal Number",
+            "is_id": true
+          },
+          "title": "Sealnumbers"
+        },
+        "containerNumbers": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Container Number",
+            "is_id": true
+          },
+          "title": "Containernumbers"
+        }
+      },
+      "title": "MaritimeTransport",
+      "type": "object"
+    },
+    "PedimentoCustomsSection": {
+      "enum": [
+        "010",
+        "012",
+        "020",
+        "050",
+        "051",
+        "060",
+        "063",
+        "070",
+        "071",
+        "072",
+        "073",
+        "074",
+        "080",
+        "110",
+        "120",
+        "140",
+        "142",
+        "144",
+        "147",
+        "14",
+        "160",
+        "161",
+        "170",
+        "171",
+        "172",
+        "17",
+        "180",
+        "183",
+        "190",
+        "192",
+        "193",
+        "200",
+        "202",
+        "220",
+        "230",
+        "231",
+        "232",
+        "233",
+        "234",
+        "240",
+        "24",
+        "250",
+        "260",
+        "270",
+        "271",
+        "27",
+        "280",
+        "282",
+        "300",
+        "302",
+        "304",
+        "305",
+        "306",
+        "307",
+        "310",
+        "313",
+        "330",
+        "340",
+        "342",
+        "370",
+        "372",
+        "376",
+        "37",
+        "373",
+        "374",
+        "377",
+        "378",
+        "380",
+        "390",
+        "391",
+        "392",
+        "400",
+        "402",
+        "40",
+        "420",
+        "421",
+        "430",
+        "432",
+        "440",
+        "460",
+        "462",
+        "463",
+        "461",
+        "470",
+        "471",
+        "472",
+        "480",
+        "481",
+        "484",
+        "500",
+        "501",
+        "510",
+        "511",
+        "520",
+        "521",
+        "523",
+        "524",
+        "525",
+        "530",
+        "532",
+        "533",
+        "640",
+        "647",
+        "650",
+        "651",
+        "670",
+        "672",
+        "730",
+        "731",
+        "733",
+        "732",
+        "734",
+        "735",
+        "750",
+        "751",
+        "754",
+        "800",
+        "810",
+        "820",
+        "830",
+        "840",
+        "841",
+        "842",
+        "850"
+      ],
+      "title": "PedimentoCustomsSection",
+      "type": "string"
+    },
+    "PedimentoDestinationOrigin": {
+      "enum": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": "PedimentoDestinationOrigin",
+      "type": "integer"
+    },
+    "PedimentoKeys": {
+      "description": "R\u00c9GIMEN DEFINITIVO (Definite Regime)",
+      "enum": [
+        "A1",
+        "A3",
+        "C1",
+        "D1",
+        "GC",
+        "K1",
+        "L1",
+        "P1",
+        "S2",
+        "T1",
+        "VF",
+        "VU",
+        "G9",
+        "V1",
+        "V2",
+        "V5",
+        "V6",
+        "V7",
+        "V9",
+        "VD",
+        "AD",
+        "AJ",
+        "BA",
+        "BB",
+        "BC",
+        "BD",
+        "BE",
+        "BF",
+        "BH",
+        "BI",
+        "BM",
+        "BO",
+        "BP",
+        "BR",
+        "H1",
+        "H8",
+        "I1",
+        "F4",
+        "F5",
+        "IN",
+        "AF",
+        "RT",
+        "A4",
+        "E1",
+        "E2",
+        "G1",
+        "C3",
+        "K2",
+        "A5",
+        "E3",
+        "E4",
+        "G2",
+        "K3",
+        "F2",
+        "F3",
+        "V3",
+        "V4",
+        "F8",
+        "F9",
+        "G6",
+        "G7",
+        "V8",
+        "M1",
+        "M2",
+        "J3",
+        "G8",
+        "M3",
+        "M4",
+        "M5",
+        "J4",
+        "T3",
+        "T6",
+        "T7",
+        "T9",
+        "R1",
+        "CT"
+      ],
+      "title": "PedimentoKeys",
+      "type": "string"
+    },
+    "PedimentoModeOfTransport": {
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        98,
+        99
+      ],
+      "title": "PedimentoModeOfTransport",
+      "type": "integer"
+    },
+    "PedimentoOperationType": {
+      "enum": [
+        "IMP",
+        "EXP",
+        "TRA"
+      ],
+      "title": "PedimentoOperationType",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "reference": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "is_id": true
+      },
+      "title": "Reference"
+    },
+    "pedimentoNumber": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "field_type": "Pedimento Number",
+        "is_id": true
+      },
+      "title": "Pedimentonumber"
+    },
+    "operationType": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoOperationType"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "pedimentoKey": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoKeys"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "originDestination": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoDestinationOrigin"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "grossWeight": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Grossweight"
+    },
+    "customsSection": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoCustomsSection"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "acceptanceCodeNumber": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "is_id": true
+      },
+      "title": "Acceptancecodenumber"
+    },
+    "modeOfTransport": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoModeOfTransport"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "oceanTransport": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MaritimeTransport"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "title": "SimplifiedMexicanPedimentoSchema",
+  "type": "object"
+}

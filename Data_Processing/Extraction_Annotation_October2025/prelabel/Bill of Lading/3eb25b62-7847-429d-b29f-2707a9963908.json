@@ -1,0 +1,121 @@
+{
+    "folioFiscal": "a58464ae-6f9f-4c96-8ede-97971a13c559",
+    "cartaPorteId": "CCCcdef1-9e24-4f59-84ac-392d68afebfb",
+    "dateOfIssue": "2025-10-07 12:00:56",
+
+    "sender": {
+        "name": "FEMA",
+        "address": {
+            "street": "CARR AEROP- PIEDRAS NEGRA KM .44 SN",
+            "city": "Nuevo Laredo",
+            "country": "MX",
+            "state": "TAM",
+            "postalCode": "88298",
+            "rawAddress": "Calle CARR AEROP- PIEDRAS NEGRA KM .44 SN Nuevo Laredo, TAM, MEX"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrier": {
+        "name": "TRANSPORTES DE CARGA FEMA",
+        "address": {
+            "street": "Carr. a Piedras Negras Km 0.440",
+            "city": "LA CONCORDIA",
+            "country": "MX",
+            "state": "Tamps",
+            "postalCode": "88298",
+            "rawAddress": "Carr. a Piedras Negras Km 0.440, LA CONCORDIA 88298, Tamps"
+        },
+        "taxId": "TCF000810DZ0",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierAddress": {
+        "street": "Carr. a Piedras Negras Km 0.440",
+        "city": "LA CONCORDIA",
+        "country": "MX",
+        "state": "Tamps",
+        "postalCode": "88298",
+        "rawAddress": "Carr. a Piedras Negras Km 0.440, LA CONCORDIA 88298, Tamps"
+    },
+
+    "originAddress": {
+        "street": "CARR AEROP- PIEDRAS NEGRA KM .44 SN",
+        "city": "Nuevo Laredo",
+        "country": "MX",
+        "state": "TAM",
+        "postalCode": "88298",
+        "rawAddress": "Calle CARR AEROP- PIEDRAS NEGRA KM .44 SN No. S/N NA Col. 0946 C.P. 88298 Mun.027, TAM, MEX"
+    },
+
+    "receiver": {
+        "name": "HERNANDEZ WODUL",
+        "address": {
+            "street": "Calle X EL 59",
+            "city": "Laredo",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "78045",
+            "rawAddress": "Calle X EL 59 Laredo, Web County, TX, USA"
+        },
+        "taxId": "XEXX010101000",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "destinationAddress": {
+        "street": "Calle X EL 59",
+        "city": "Laredo",
+        "country": "US",
+        "state": "TX",
+        "postalCode": "78045",
+        "rawAddress": "Calle X EL 59 No. S/N NA C.P. 78045 Mun.Web County, TX, USA"
+    },
+
+    "vehicleLicensePlate": "54AS7L",
+    "trailerLicensePlates": ["61UY9L"],
+    "trailerNumbers": ["FEMA 52650"],
+    "dateOfExit": "2025-10-07 12:00:56",
+    "dateOfArrival": "2025-10-07 16:56:00",
+    "mexicanPedimentoNumber": str,
+    "containerNumbers": list[str],
+    "purchaseOrderNumber": str,
+    "otherReferences": ["T936098", "CFDI No. 5701", "Tractor: 1433", "Operador: JOSE DE JESUS ZEBADUA PEREZ", "Licencia: TAMP220770"],
+
+    "items": [
+        {
+            "description": "Toneladas métricas",
+            "individualQuantity": str,
+            "packagedQuantity": "1",
+            "packageType": "XBX",
+            "unitKey": "XBX",
+            "unitType": "Caja",
+            "weight": "14295.00",
+            "weightUnitOfMeasure": "KGM",
+            "customsKey": "11162400",
+            "isHazardousMaterial": bool,
+            "mexicanPedimentoNumber": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "totalValue": {
+                "amount": "0.00",
+                "currency": "XXX"
+            }
+        }
+    ],
+
+    "totalLogisticsValue": {
+        "amount": "0.00",
+        "currency": "XXX"
+    }
+}

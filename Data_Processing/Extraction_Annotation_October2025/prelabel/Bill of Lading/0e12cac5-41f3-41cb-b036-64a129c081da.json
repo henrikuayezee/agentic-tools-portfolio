@@ -1,0 +1,101 @@
+{
+    "billOfLadingNumber": "3297874",
+    "billOfLadingDate": "2025-09-23 00:00:00",
+
+    "origin": {
+        "name": "In care of International Paper",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "In care of International Paper"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "receiver": {
+        "name": "Curbside Recycling",
+        "address": {
+            "street": "4900 Dahlia St.",
+            "city": "Denver",
+            "country": "US",
+            "state": "CO",
+            "postalCode": "80216",
+            "rawAddress": "Curbside Recycling, 4900 Dahlia St., Denver, CO 80216"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "Leslie Miller",
+            "email": "303-343-7096"
+        }
+    },
+
+    "carrierName": "Logistik Xpress",
+    "scac": str,
+    "proNumber": str,
+    "freightChargesTerms": str,
+    "truckNumber": "LX-125",
+    "trailerNumber": "X0990",
+    "loadId": "F000015858R-CR--002",
+    "sealNumber": "5510433",
+
+    "customerOrderInformation": [
+        {
+            "customerOrderNumber": "International Paper",
+            "numberOfPkgs": "30",
+            "weight": "42947",
+            "weightUnitOfMeasure": "lb",
+            "cube": str,
+            "palletOrSlip": str,
+            "additionalShipperInfo": str
+        }
+    ],
+
+    "customerOrderInformationTotal": {
+        "numberOfPkgs": "30",
+        "weight": "42947",
+        "weightUnitOfMeasure": "lb",
+        "cube": str
+    },
+
+    "carrierInformation": [
+        {
+            "handlingUnitQuantity": "30",
+            "handlingUnitType": "bales",
+            "packageQuantity": str,
+            "packageType": str,
+            "weight": "42947",
+            "weightUnitOfMeasure": "lb",
+            "hazardousMaterial": str,
+            "commodityDescription": "CBS bales",
+            "nmfcNumber": str,
+            "freightClass": "ppd"
+        }
+    ],
+
+    "carrierInformationTotal": {
+        "handlingUnitQuantity": "30",
+        "handlingUnitType": "bales",
+        "packageQuantity": str,
+        "packageType": str,
+        "weight": "42947",
+        "weightUnitOfMeasure": "lb",
+        "hazardousMaterial": str
+    },
+
+    "shipperDate": "2025-09-23 00:00:00",
+    "trailerLoaded": str,
+    "freightCounted": str,
+    "pickupDate": str,
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

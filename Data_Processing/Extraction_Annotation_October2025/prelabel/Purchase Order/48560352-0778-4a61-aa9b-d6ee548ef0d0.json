@@ -1,0 +1,77 @@
+{
+    "purchaseOrderNumber": "I2032024001",
+    "purchaseOrderDate": "12/03/2024",
+
+    "totalValue": {
+        "amount": "219660.00",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": "Paola Barrientos",
+            "email": "***REDACTED_EMAIL***"
+        }
+    },
+
+    "buyer": {
+        "name": "ELEKTRA DE GUATEMALA",
+        "address": {
+            "street": "DIAGONAL 29 00-22 ZONA 17 CALZADA LA PAZ",
+            "city": "GUATEMALA",
+            "country": "GUATEMALA",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "DIAGONAL 29 00-22 ZONA 17 CALZADA LA PAZ, GUATEMALA, GUATEMALA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "INFINIX COMBO H50 PRO BLACK XW3E",
+            "individualQuantity": "1000",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "219660.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "219.66",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": "CIP"
+}

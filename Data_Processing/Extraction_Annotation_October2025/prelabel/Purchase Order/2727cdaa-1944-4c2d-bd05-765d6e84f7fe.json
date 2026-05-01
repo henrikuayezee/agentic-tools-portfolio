@@ -1,0 +1,43 @@
+{
+  "purchaseOrderNumber": null,
+  "purchaseOrderDate": null,
+  "totalValue": {
+    "amount": "4500.0",
+    "currency": null
+  },
+  "seller": {
+    "name": null,
+    "address": {
+      "street": null,
+      "city": null,
+      "country": null,
+      "state": null,
+      "postalCode": null,
+      "rawAddress": null
+    },
+    "taxId": null,
+    "contact": {
+      "name": null,
+      "email": null
+    }
+  },
+  "buyer": {
+    "name": null,
+    "address": {
+      "street": null,
+      "city": null,
+      "country": null,
+      "state": null,
+      "postalCode": null,
+      "rawAddress": null
+    },
+    "taxId": null,
+    "contact": {
+      "name": null,
+      "email": null
+    }
+  },
+  "items": [],
+  "paymentTerms": null,
+  "incoterm": null
+}

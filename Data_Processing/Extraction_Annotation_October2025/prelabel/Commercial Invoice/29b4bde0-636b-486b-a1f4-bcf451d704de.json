@@ -1,0 +1,96 @@
+{
+    "invoiceNumber": "2103368",
+    "invoiceDate": "2025-10-07 11:19:33",
+    "purchaseOrderNumbers": ["X179217"],
+
+    "seller": {
+        "name": "Central National Gottesman Inc.",
+        "address": {
+            "street": "Three Manhattanville Road",
+            "city": "Purchase",
+            "country": "US",
+            "state": "New York",
+            "postalCode": "10577-2123",
+            "rawAddress": "Three Manhattanville Road, Purchase, New York 10577-2123"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str,
+            "phone": "914 696-9000",
+            "fax": "914 696-9009"
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY CLARK DE MEXICO S.A.B. DE C.V.",
+        "address": {
+            "street": str,
+            "city": "ECATEPEC",
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "KIMBERLY CLARK DE MEXICO S.A.B. DE C.V. - ECATEPEC"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "WESTROCK SOFTWOOD KRAFT PULP FSC CONTROLLED WOOD",
+            "individualQuantity": str,
+            "packagedQuantity": "285",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "69.194",
+            "packagedNetWeight": "65.8266",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MT",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X179217",
+            "invoice_number": "2103368",
+            "identificationNumbers": {
+                "cngOrder": "1606236 SD",
+                "adPercent": "95.1334"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "totalGrossWeight": "69.194",
+    "totalNetWeight": "65.8266",
+    "weightUnitOfMeasure": "MT",
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": "AGR Railroad",
+        "billOfLadingNumber": "GS037692",
+        "containerNumbers": ["COER171637"],
+        "vehicleNumber": "AGR RailroadCOER171637"
+    }
+}

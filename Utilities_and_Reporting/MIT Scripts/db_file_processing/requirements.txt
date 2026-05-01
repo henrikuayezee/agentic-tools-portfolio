@@ -1,0 +1,27 @@
+# Google API and Authentication
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+
+# Computer Vision and Image Processing
+opencv-python
+Pillow>=10.3.0
+numpy
+
+# Data Processing and Analysis
+pandas
+openpyxl
+
+# Web Framework (for Streamlit app)
+streamlit
+
+# File System Monitoring
+watchdog
+
+# Progress Bars and User Interface
+tqdm
+
+# Additional dependencies that may be needed
+requests
+urllib3

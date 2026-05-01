@@ -1,0 +1,2 @@
+Total rows in CSV: 652
+Unique workers: 192

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sqlite3:*)",
+      "Bash(python:*)",
+      "Read(//c/Users/Henry/Desktop/**)",
+      "Bash(.compile.bat)",
+      "Bash(compile.bat)",
+      "Bash(javac:*)",
+      "Bash(java:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

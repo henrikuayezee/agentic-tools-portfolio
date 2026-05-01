@@ -1,0 +1,110 @@
+{
+    "billOfLadingNumber": "TCS7XP93231",
+
+    "shipper": {
+        "name": "FAR EASTERN NEW CENTURY CORPORATION",
+        "address": {
+            "street": "33RD FLOOR, 207 TUN HWA SOUTH ROAD SEC.2",
+            "city": "TAIPEI",
+            "country": "TW",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "33RD FLOOR, 207 TUN HWA SOUTH ROAD SEC.2 TAIPEI TAIWAN"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "containerNumbers": ["MSKU5476320"],
+    "sealNumbers": ["TW0285321"],
+    "oceanOperator": "TOPOCEAN CONSOLIDATION SERVICE (LOS ANGELES) INC.",
+    "vesselName": "NEW MINGZHOU 12",
+    "voyageNumber": "V.539N",
+    "portOfLoading": "KEELUNG,TAIWAN",
+    "portOfDischarge": "MANZANILLO, MX",
+    "dateOfIssue": "2025-09-18 00:00:00",
+
+    "shipTo": {
+        "name": "KIMBERLY CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "JAIME BALMES 8, COL. LOS MORALES POLANCO",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MX",
+            "state": "DEL. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "JAIME BALMES 8, COL. LOS MORALES POLANCO, DEL. MIGUEL HIDALGO, CIUDAD DE MEXICO C.P. 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "PE/PET BICOMPONENT BONDING FIBER SP-2635ETN1 6.0DEN X 38MM X SD",
+            "individualQuantity": str,
+            "packagedQuantity": "33",
+            "packageType": "BALE(S)",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "7285.80",
+            "packagedNetWeight": str,
+            "container_number": "MSKU5476320",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X173692",
+            "invoiceNumber": str,
+            "identificationNumbers": {"OrderNumber": "OC86943", "BaleNumbers": "1A-2A", "Origin": "TAIWAN"}
+        },
+        {
+            "description": "PE/PP BICOMCOMPNENT STAPLE FIBER SP-2537EP 1.5DEN X 38MM X SD",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": "BALE(S)",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": "MSKU5476320",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X173692",
+            "invoiceNumber": str,
+            "identificationNumbers": {"BaleNumbers": "1-31"}
+        }
+    ],
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "reference": "EXXIM2502372",
+    "pedimentoNumber": "25 47 3426 5002372",
+    "operationType": "EXP",
+    "pedimentoKey": "A1",
+    "originDestination": 9,
+    "grossWeight": "480.000",
+    "customsSection": "470",
+    "acceptanceCodeNumber": "P7EN1K1G",
+    "modeOfTransport": "",
+
+    "oceanTransport": {
+        "idNumbers": ["621-02394206", "YMX00102115"],
+        "sealNumbers": [],
+        "containerNumbers": []
+    }
+}

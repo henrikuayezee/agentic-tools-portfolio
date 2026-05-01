@@ -1,0 +1,96 @@
+{
+    "packingListNumber": "PYD-RE-ALM-23",
+    "packingListDate": "2025-10-06 00:00:00",
+
+    "seller": {
+        "name": "Polímeros y derivados",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY CLARK",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "NAUT1322 POLIKLIN 53-25 R5P5 BD BLANCO (0.19)",
+            "individualQuantity": str,
+            "packagedQuantity": "15",
+            "packageType": "Metro Cuadrado",
+            "packageLength": "7500",
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "1425",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "Kg",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "NAUT1322",
+            "invoiceNumber": str,
+            "identificationNumbers": {"ItemNumber": "LB11011M2010630", "PartNumber": "X25G20-1", "Bodega": "25"}
+        }
+    ],
+
+    "totalGrossWeight": "1425",
+    "totalNetWeight": str,
+    "weightUnitOfMeasure": "Kg",
+    "sealNumbers": list[str],
+    "billOfLadingNumber": str,
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": str
+}

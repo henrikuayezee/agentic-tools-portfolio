@@ -1,0 +1,88 @@
+{
+    "invoiceNumber": "B-1198",
+    "invoiceDate": "2025-10-07 09:22:48",
+    "purchaseOrderNumbers": ["OC03452076"],
+
+    "seller": {
+        "name": "RECICLADORA DE FIBRAS Y METALES DE TEPEJI",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": "42854",
+            "rawAddress": str
+        },
+        "taxId": "RFM080314AT2",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": str
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "F.S. NAL SBS CON TMP O CAPLE POLI REC-MET (REM 550 CLAVE 0989928 OC OC03452076)",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "19.24",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": false,
+            "categoryDescription": "11141604",
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "TNE",
+            "totalValue": {
+                "amount": "57720",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "3000",
+                "currency": "MXN"
+            },
+            "poNumber": "OC03452076",
+            "invoice_number": "B-1198",
+            "identificationNumbers": {
+                "claveProducto": "11141604"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "57720",
+        "currency": "MXN"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": []
+    }
+}

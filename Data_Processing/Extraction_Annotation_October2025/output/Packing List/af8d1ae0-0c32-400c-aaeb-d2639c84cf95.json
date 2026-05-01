@@ -1,0 +1,96 @@
+{
+    "packingListNumber": "8339204",
+    "packingListDate": "2025-10-06 00:00:00",
+
+    "seller": {
+        "name": "BONLAM SA DE CV",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "SM20120UN0150;WHITE;675",
+            "individualQuantity": "430",
+            "packagedQuantity": "",
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "15023",
+            "packagedNetWeight": "14593",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "N176639",
+            "invoiceNumber": str,
+            "identificationNumbers": {"Orden de Venta": "9762635", "Carga": "8339204", "Número OC Cliente": "N176639",  "Articulo": "1556107"}
+        }
+    ],
+
+    "totalGrossWeight": "15023",
+    "totalNetWeight": "14593",
+    "weightUnitOfMeasure": "KGS",
+    "sealNumbers": list[str],
+    "billOfLadingNumber": "08930905",
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": str
+}

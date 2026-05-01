@@ -1,0 +1,92 @@
+================================================================================
+DOCUMENT EXTRACTOR SKILL - FILE MANIFEST
+================================================================================
+
+SKILL DEFINITION
+----------------
+.claude/skills/document-extractor.md     Skill prompt definition for Claude Code
+
+PYTHON LIBRARY (lib/)
+---------------------
+lib/__init__.py                          Package initialization, exports
+lib/document_extractor.py                Main orchestrator (269 lines)
+lib/template_manager.py                  Template loading & management (131 lines)
+lib/file_reader.py                       PDF & Excel reader (97 lines)
+lib/progress_tracker.py                  Progress tracking (167 lines)
+
+DOCUMENTATION
+-------------
+README.md                                Project overview & getting started
+SKILL_USAGE_GUIDE.md                     Complete usage guide (500+ lines)
+QUICK_REFERENCE.md                       Quick reference card
+SKILL_CREATION_SUMMARY.md                This skill creation summary
+
+CONFIGURATION
+-------------
+config.example.json                      Example configuration
+requirements.txt                         Python dependencies
+.env                                     API key (existing)
+
+TESTING
+-------
+test_skill.py                            Automated test suite (6 tests)
+
+EXISTING PROJECT FILES
+----------------------
+files/original/                          Source documents (126 PDFs, 19 Excel)
+template/                                JSON schema templates (7 types)
+output/                                  Extracted JSON files (organized by type)
+  ├── Bill of Lading/                    25 files
+  ├── Commercial Invoice/                25 files
+  ├── Customs Document/                  25 files
+  ├── Packing List/                      25 files
+  └── Purchase Order/                    50 files
+filetType to fileID - October 2025.xlsx  File mapping (150 files)
+
+LEGACY SCRIPTS (preserved)
+--------------------------
+process_single_file.py                   Original single file processor
+batch_extractor.py                       Original batch extractor
+ai_bulk_processor.py                     Original bulk processor
+organize_json_by_filetype.py             File organizer script
+[... other legacy scripts ...]
+
+================================================================================
+STATISTICS
+================================================================================
+
+NEW FILES CREATED:        13 files
+  - Skill Definition:     1
+  - Python Library:       5 (including __init__)
+  - Documentation:        4
+  - Configuration:        2
+  - Testing:              1
+
+LIBRARY CODE:             ~664 lines (excluding tests/docs)
+DOCUMENTATION:            ~2000+ lines
+TEST COVERAGE:            6 test cases, 100% passing
+
+PROJECT STATUS:
+  - Total Documents:      150
+  - Completed:            86 (57.3%)
+  - Remaining:            64 (42.7%)
+  - Document Types:       5 main types
+
+================================================================================
+USAGE
+================================================================================
+
+NATURAL LANGUAGE (via Claude Code):
+  "Show extraction status"
+  "Process next 10 documents"
+  "Extract all Purchase Orders"
+
+PYTHON API:
+  from lib import DocumentExtractor
+  extractor = DocumentExtractor("filetType to fileID - October 2025.xlsx")
+  extractor.process_batch(10)
+
+TESTING:
+  python test_skill.py
+
+================================================================================

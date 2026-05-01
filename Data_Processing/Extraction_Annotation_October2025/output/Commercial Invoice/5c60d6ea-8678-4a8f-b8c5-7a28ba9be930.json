@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": "108774",
+    "invoiceDate": "2025-10-07 10:43:00",
+    "purchaseOrderNumbers": "179468",
+
+    "seller": {
+        "name": "VELCRO DE MEXICO",
+        "address": {
+            "street": "BLVD. Industria Automotriz 202 A San José de Cementos",
+            "city": "León",
+            "country": str,     # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": "37555",
+            "rawAddress": "BLVD. Industria Automotriz 202 A San José de Cementos León"
+        },
+        "taxId": "VME950210761",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO, S.A. B DE C.V.",
+        "address": {
+            "street": "CARR. CD. INDUSTRIAL XICOTENCATL KM. 3.5",
+            "city": "TLAXCO",
+            "country": "MX",
+            "state": "TLAXCALA",
+            "postalCode": "90430",
+            "rawAddress": "CARR. CD. INDUSTRIAL XICOTENCATL KM. 3.5 TLAXCO TLAXCALA 90430 MX"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "121531 HOOK HTH-877 2 X 25 MM VELCRO NACIONAL 2403237\nPED:25191-12A\nPED:2519 9-12A\nPED:25192-12A\nPED:25188-1 2A\nPED:25190-12A\nPED:25197-12A\ nPED:25198-12A\nPED:25187-12A\nP ED:\nPED:25204-12A\nPED:25184-12 A\nPED:25203-12A\nPED:25189-12A\n PED:25196-12A\nPED:25205-12A,
+            "individualQuantity": "70513.39",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MTK",
+            "totalValue": {
+                "amount": "1,108,329.46",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "13.55",
+                "currency": "MXN"
+            },
+            "poNumber": "179468",
+            "invoice_number": "108774",
+            "identificationNumbers": "121531"
+        }
+    ],
+
+    "totalValue": {
+        "amount": "$1,108,329.46",
+        "currency": "MXN"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str]
+    }
+}

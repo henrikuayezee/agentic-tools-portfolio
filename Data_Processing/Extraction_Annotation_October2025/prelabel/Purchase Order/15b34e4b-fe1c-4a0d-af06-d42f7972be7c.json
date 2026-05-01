@@ -1,0 +1,77 @@
+{
+    "purchaseOrderNumber": "1198811",
+    "purchaseOrderDate": "02/05/2025",
+
+    "totalValue": {
+        "amount": "1614.12",
+        "currency": "GTQ"
+    },
+
+    "seller": {
+        "name": "EMPRESA PORTUARIA QUETZAL",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "CONSOLIDADOS OCHOCIENTOS SIETE, S.A.",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": "YOSELIN CELESTE RAMIREZ RIVERA",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "AJENO - Movimiento interno de contenedor",
+            "individualQuantity": "1",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "1614.12",
+                "currency": "GTQ"
+            },
+            "unitValue": {
+                "amount": "1614.12",
+                "currency": "GTQ"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": str
+}

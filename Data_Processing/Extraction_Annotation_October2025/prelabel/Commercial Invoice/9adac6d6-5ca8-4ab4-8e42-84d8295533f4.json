@@ -1,0 +1,91 @@
+{
+    "invoiceNumber": "XZ10000761-04",
+    "invoiceDate": "2025-10-07 00:00:00",
+    "purchaseOrderNumbers": ["X178139"],
+
+    "seller": {
+        "name": "CellMark Inc.",
+        "address": {
+            "street": "80 Washington Street",
+            "city": "Norwalk",
+            "country": "US",
+            "state": "CT",
+            "postalCode": "06854",
+            "rawAddress": "80 Washington Street, Norwalk CT 06854, UNITED STATES"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***"
+        }
+    },
+
+    "consignee": {
+        "name": "Kimberly-Clark De Mexico S.A.B. De C.V.",
+        "address": {
+            "street": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 904, Col. Los Morales Polanco Miguel Hidalgo",
+            "city": "Ciudad de Mexico",
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 904, Col. Los Morales Polanco Miguel Hidalgo, Ciudad de Mexico, 11510, MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "FSC/CONTROLLED WOOD NIPPON PRIME SOFTWOOD PULP- FSC #SAI-CW-002386 / CELLMARK DNV-CW-001902",
+            "individualQuantity": str,
+            "packagedQuantity": "480",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "86.570",
+            "packagedNetWeight": "85.673",
+            "containerNumber": "UP701353",
+            "isHazardousMaterial": false,
+            "categoryDescription": str,
+            "htsCode": "47032100",
+            "hsCode": "47032100",
+            "weightUnitOfMeasure": "GMT",
+            "totalValue": {
+                "amount": "66053.88",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "771.00",
+                "currency": "USD"
+            },
+            "poNumber": "X178139",
+            "invoice_number": "XZ10000761-04",
+            "identificationNumbers": {
+                "orderNumber": "XZ10000761",
+                "vehicle": "UP701353",
+                "refNo": "LP056038",
+                "adPercentage": "98.96384"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "66053.88",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": ["UP701353"]
+    }
+}

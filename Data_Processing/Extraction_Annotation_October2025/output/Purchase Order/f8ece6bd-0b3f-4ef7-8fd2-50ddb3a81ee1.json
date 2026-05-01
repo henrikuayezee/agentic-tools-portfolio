@@ -1,0 +1,147 @@
+{
+    "purchaseOrderNumber": str,
+    "purchaseOrderDate": "18-09-2025  00:00:00",
+
+    "totalValue": {
+        "amount": "7,184.14",
+        "currency": "USD",
+    },
+
+     "seller": {
+        "name": "Kimberly-Clark de México, S.A.B. de C.V",
+        "address": {
+            "street": str,
+            "city":  str,
+            "country":  str,
+            "state":  str,
+            "postalCode":  str,
+            "rawAddress":  str,
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+        
+        
+    
+    },
+
+    "buyer": {
+        "name": "KIMBERLY-CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": str,
+            "city":  str,
+            "country":  str,
+            "state": str,
+            "postalCode":  str,
+            "rawAddress":  str,
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "Nonwoven, Composition Woodpulp + viscose flushable fabric Pattern: Diamond, Basis weight: 60gsm, Width: 168mm, Diameter: 45', 'Color: White 10 rolls",
+            "individualQuantity":"5,006",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "m2",
+            "totalValue": {
+                "amount": "3,373.04",
+                "currency": "USD",
+            },
+            "unitValue": {
+                "amount": "0.6738",
+                "currency":"USD",
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": str,
+        }
+    ],
+
+    
+
+
+     "items": [
+        {
+            "description": Nonwove, Composition: Woodpulp + viscose flushable fabric Pattern: Diamond Basis weight: 60 gsm Width: 200mm Diameter: 45' 'Color: White 7 rolls",
+            "individualQuantity":"4,172",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "m2",
+            "totalValue": {
+                "amount": "2,811.09",
+                "currency": "USD",
+            },
+            "unitValue": {
+                "amount": "0.6738",
+                "currency": "USD",
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": str,
+        }
+    ],
+
+
+
+
+     "items": [
+        {
+            "description": "Gastos aduanales y entrega en planta (Customs expenses and delivery to plant)",
+            "individualQuantity":"1",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "1,000.00",
+                "currency": "USD",
+            },
+            "unitValue": {
+                "amount": "1,000.00",
+                "currency": "USD",
+            },
+            "po_number":str,
+            "invoice_number": str,
+            "identificationNumbers": str,
+        }
+    ],
+
+
+    "paymentTerms": str,
+    "incoterm": str,

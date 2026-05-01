@@ -1,0 +1,43 @@
+{
+  "purchaseOrderNumber": "Pago",
+  "purchaseOrderDate": null,
+  "totalValue": {
+    "amount": "0.00",
+    "currency": "USD"
+  },
+  "seller": {
+    "name": null,
+    "address": {
+      "street": null,
+      "city": null,
+      "country": null,
+      "state": null,
+      "postalCode": null,
+      "rawAddress": null
+    },
+    "taxId": null,
+    "contact": {
+      "name": null,
+      "email": null
+    }
+  },
+  "buyer": {
+    "name": null,
+    "address": {
+      "street": null,
+      "city": null,
+      "country": null,
+      "state": null,
+      "postalCode": null,
+      "rawAddress": null
+    },
+    "taxId": null,
+    "contact": {
+      "name": null,
+      "email": null
+    }
+  },
+  "items": [],
+  "paymentTerms": null,
+  "incoterm": null
+}

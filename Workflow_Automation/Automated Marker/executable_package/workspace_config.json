@@ -1,0 +1,20 @@
+{
+  "workspace_root": "C:\\Users\\Henry\\Desktop\\New folder",
+  "created_folders": [
+    "Segmentation/Benchmark",
+    "Segmentation/Submissions",
+    "Segmentation/output",
+    "Bounding Box/Benchmark",
+    "Bounding Box/Submissions",
+    "Bounding Box/output",
+    "Polygon/Benchmark",
+    "Polygon/Submissions",
+    "Polygon/output",
+    "Keypoint/Benchmark",
+    "Keypoint/Submissions",
+    "Keypoint/output",
+    "Polyline/Benchmark",
+    "Polyline/Submissions",
+    "Polyline/output"
+  ]
+}

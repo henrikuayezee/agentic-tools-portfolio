@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(mkdir:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(pip install:*)",
+      "Bash(move \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\files\\original\\252d7248-4794-4686-8d95-0c4435647120.pdf\" \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\output\\completed\"\" && move \"C:UsersHenryDesktopExtraction_Annotation_October2025filesoriginal3945cc55-a5bd-4965-9726-2a0a2d567301.pdf\" \"C:UsersHenryDesktopExtraction_Annotation_October2025outputcompleted\"\")",
+      "Bash(move \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\files\\original\\46c13404-1628-4c7f-847e-9f293a887236.pdf\" \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\output\\completed\"\" && move \"C:UsersHenryDesktopExtraction_Annotation_October2025filesoriginalc8931a54-6b16-4027-9a2b-459d4ab6bfa9.xlsx\" \"C:UsersHenryDesktopExtraction_Annotation_October2025outputcompleted\"\")",
+      "Bash(move \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\files\\original\\a32b8799-cf7a-4a24-8211-b0f0e3fa9950.xlsx\" \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\output\\completed\"\" && move \"C:UsersHenryDesktopExtraction_Annotation_October2025filesoriginal35173c7a-7961-4e22-8c72-82ec96abeed9.pdf\" \"C:UsersHenryDesktopExtraction_Annotation_October2025outputcompleted\"\")",
+      "Bash(move \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\files\\original\\af8d1ae0-0c32-400c-aaeb-d2639c84cf95.pdf\" \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\output\\completed\"\" && move \"C:UsersHenryDesktopExtraction_Annotation_October2025filesoriginala60f3348-7175-4809-9bfa-52d6ac3b921c.pdf\" \"C:UsersHenryDesktopExtraction_Annotation_October2025outputcompleted\"\")",
+      "Bash(move \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\files\\original\\88185d0d-fcb0-49e1-9e75-7b015dc42001.pdf\" \"C:\\Users\\Henry\\Desktop\\Extraction_Annotation_October2025\\output\\completed\"\" && move \"C:UsersHenryDesktopExtraction_Annotation_October2025filesoriginal6a322ea3-0884-45c7-bd4c-7adbce7f222a.pdf\" \"C:UsersHenryDesktopExtraction_Annotation_October2025outputcompleted\"\")",
+      "Bash(for file in \"3945cc55-a5bd-4965-9726-2a0a2d567301.pdf\" \"35173c7a-7961-4e22-8c72-82ec96abeed9.pdf\" \"6a322ea3-0884-45c7-bd4c-7adbce7f222a.pdf\" \"a60f3348-7175-4809-9bfa-52d6ac3b921c.pdf\" \"c8931a54-6b16-4027-9a2b-459d4ab6bfa9.xlsx\")",
+      "Bash(do cp \"C:/Users/Henry/Desktop/Extraction_Annotation_October2025/files/original/$file\" \"C:/Users/Henry/Desktop/Extraction_Annotation_October2025/output/completed/\")",
+      "Bash(done)",
+      "Read(//c/**)",
+      "Bash(move:*)",
+      "Bash(mv:*)",
+      "Bash(for:*)",
+      "Bash(head:*)",
+      "Bash(awk:*)",
+      "Bash(zip -r:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

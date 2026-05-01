@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing\\New folder\\test\")",
+      "Bash(dir \"C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing\\New folder\\test\\db files\")",
+      "Bash(dir /s \"C:\\Users\\Henry\\Desktop\\MIT Scripts\\Google video processing\\New folder\\test\")",
+      "Bash(wmic:*)",
+      "Bash(python:*)",
+      "Bash(timeout:*)",
+      "Bash(dir)",
+      "Bash(pip install:*)",
+      "Bash(if exist token.json del token.json)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

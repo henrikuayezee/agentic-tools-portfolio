@@ -1,0 +1,96 @@
+{
+    "packingListNumber": "38549-30",
+    "packingListDate": "2025-10-06 00:00:00",
+
+    "seller": {
+        "name": "REXtac LLC",
+        "address": {
+            "street": "2525 E PEARL STREET, P.O. BOX 4148",
+            "city": "ODESSA",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "79761",
+            "rawAddress": "2525 E PEARL STREET, P.O. BOX 4148, ODESSA, TX 79761"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO S.A.B. DE C.V.",
+        "address": {
+            "street": "JAIME BALMES #8 PISO 9 INT 901-904, COL. LOS MORALES POLANCO",
+            "city": "MEXICO DF",
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "JAIME BALMES #8 PISO 9 INT 901-904, COL. LOS MORALES POLANCO, MEXICO DF 11510, MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": "PLANTA 366-TLAXCALA",
+        "address": {
+            "street": "KM 3.5 CARR MENA CD. INDUSTRIAL",
+            "city": "XICOHTEN CATL",
+            "country": "MX",
+            "state": "TLAXCALA",
+            "postalCode": "90430",
+            "rawAddress": "KM 3.5 CARR MENA CD. INDUSTRIAL, XICOHTEN CATL TLAXCALA 90430"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "RT 2215 COEX BAG",
+            "individualQuantity": "935",
+            "packagedQuantity": "935",
+            "packageType": "BAGS",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "19159.00",
+            "packagedNetWeight": "18700.00",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X175249",
+            "invoiceNumber": str,
+            "identificationNumbers": {"Tracking": "0010482", "Trailer": "710", "LotNumber": "2508G0267", "NMFC": "156600"}
+        }
+    ],
+
+    "totalGrossWeight": "19159.00",
+    "totalNetWeight": "18700.00",
+    "weightUnitOfMeasure": "KG",
+    "sealNumbers": list[str],
+    "billOfLadingNumber": str,
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": "TRUCKING - CNP TRANSPORTATION",
+    "oceanOperator": str
+}

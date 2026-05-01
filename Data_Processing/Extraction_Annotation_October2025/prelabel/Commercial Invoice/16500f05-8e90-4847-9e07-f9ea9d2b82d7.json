@@ -1,0 +1,146 @@
+{
+    "invoiceNumber": "01444273",
+    "invoiceDate": "2025-10-07 09:30:12",
+    "purchaseOrderNumbers": list[str],
+
+    "seller": {
+        "name": "TRANSPORTADORA EGOBA",
+        "address": {
+            "street": "AVENIDA 5 DE FEBRERO 1730 ZONA INDUSTRIAL BENITO JUAREZ",
+            "city": "QUERETARO",
+            "country": "MX",
+            "state": "Querétaro",
+            "postalCode": "76120",
+            "rawAddress": "AVENIDA 5 DE FEBRERO 1730 ZONA INDUSTRIAL BENITO JUAREZ, QUERETARO Querétaro México 76120"
+        },
+        "taxId": "TEG9404229N3",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "AUTO EXPRESS FRONTERA NORTE",
+        "address": {
+            "street": "A NOBEL L 2 3 4 ZONA INDUSTRIAL",
+            "city": "TOLUCA",
+            "country": "MX",
+            "state": "Estado de México",
+            "postalCode": "50071",
+            "rawAddress": "A NOBEL L 2 3 4 ZONA INDUSTRIAL TOLUCA Estado de México, México 50071"
+        },
+        "taxId": "AEF740819566",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "CRUCE LAREDO",
+            "individualQuantity": str,
+            "packagedQuantity": "1.00",
+            "packageType": "SER",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "150.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "150.00",
+                "currency": "USD"
+            },
+            "poNumber": str,
+            "invoice_number": "01444273",
+            "identificationNumbers": {
+                "productServiceCode": "78101800",
+                "identificationNumber": "000000000003000278"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "168.00",
+        "currency": "USD"
+    },
+
+    "subtotal": {
+        "amount": "150.00",
+        "currency": "USD"
+    },
+
+    "taxes": {
+        "iva": "24.00",
+        "ivaRetenido": "6.00"
+    },
+
+    "totalLogisticsValue": {
+        "amount": "168.00",
+        "currency": "USD"
+    },
+
+    "originAddress": {
+        "name": "AUTO EXPRESS FRONTERA NORTE",
+        "taxId": "AEF740819566",
+        "address": {
+            "street": "AUTO EXPRESS FRONTERA NORTE (NLT)",
+            "city": str,
+            "country": "MX",
+            "state": "TAM",
+            "postalCode": "88280",
+            "rawAddress": "AUTO EXPRESS FRONTERA NORTE (NLT), TAM, MEX 88280"
+        },
+        "dateOfExit": "2025-10-07 09:10:08"
+    },
+
+    "destinationAddress": {
+        "name": "MALLORY ALEXANDER (METROPOLITAN)",
+        "taxId": "XEXX010101000",
+        "numRegIdTrib": "462998240",
+        "address": {
+            "street": "MALLORY ALEXANDER (METROPOLITAN)",
+            "city": str,
+            "country": "US",
+            "state": "TX",
+            "postalCode": "78045",
+            "rawAddress": "MALLORY ALEXANDER (METROPOLITAN), TX, USA 78045"
+        },
+        "dateOfArrival": "2025-10-07 09:10:08"
+    },
+
+    "shippingInformation": {
+        "carrier": "TRANSPORTADORA EGOBA",
+        "billOfLadingNumber": "CCCc2489-bbe5-4662-acb5-ae2097f7486a",
+        "containerNumbers": list[str],
+        "truckPlate": "14EN4W",
+        "trailerPlate": "26138W",
+        "vehicleModelYear": "2014",
+        "vehicleConfiguration": "C_3_R_2",
+        "sctPermit": "2212TEG9404229N3",
+        "operatorLicense": "TAMP218811",
+        "insuranceCompany": "Quálitas Compañía de Seguros, S.A. de C.V.",
+        "insurancePolicyNumber": "0830433203",
+        "totalDistanceKm": "100.00",
+        "totalWeight": "18654.000",
+        "weightUnitOfMeasure": "kg"
+    },
+
+    "paymentTerms": "PPD - Pago en parcialidades o diferido",
+    "paymentMethod": "Por definir",
+    "creditDays": "30",
+    "folioFiscal": "0f72aad7-ca6a-48a2-8ada-96db8d568615",
+    "cartaPorteId": "CCCc2489-bbe5-4662-acb5-ae2097f7486a",
+    "cartaPorteReference": "0501552N"
+}

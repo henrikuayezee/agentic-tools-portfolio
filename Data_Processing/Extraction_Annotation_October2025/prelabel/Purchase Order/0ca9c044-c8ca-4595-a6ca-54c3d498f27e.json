@@ -1,0 +1,124 @@
+{
+    "purchaseOrderNumber": "N179660",
+    "purchaseOrderDate": "2025-10-07 00:00:00",
+    "deliveryDate": "2025-11-01 00:00:00",
+
+    "totalValue": {
+        "amount": "4619816.00",
+        "currency": "MXN"
+    },
+
+    "seller": {
+        "name": "BONLAM, S.A. DE C.V.",
+        "address": {
+            "street": "EJE. 128, MZ3 2DA ZONA INDUSTRIAL",
+            "city": "SAN LUIS POTOSI",
+            "country": "MX",
+            "state": "SAN LUIS POTOSI",
+            "postalCode": "78395",
+            "rawAddress": "EJE. 128, MZ3 2DA ZONA INDUSTRIAL, SAN LUIS POTOSI, SAN LUIS POTOSI, 78395 MEXICO"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "OSBALDO MANUEL RODRGUEZ GONZALEZ",
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO, S.A.B. DE C.V.",
+        "address": {
+            "street": "Jaime Balmes 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Del. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8, Col. LOS MORALES POLANCO, Del. MIGUEL HIDALGO, Ciudad de México C.P. 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "SALINAS PEREZ KARLA MARIA",
+            "email": str
+        }
+    },
+
+    "deliveryAddress": {
+        "name": "368-PROSEDE",
+        "address": {
+            "street": "KM 1.5 CARR CUAUTITLAN TEOLOYUCAN",
+            "city": "CUAUTITLAN",
+            "country": "MX",
+            "state": "CUAUTITLAN CENTRO",
+            "postalCode": str,
+            "rawAddress": "KM 1.5 CARR CUAUTITLAN TEOLOYUCAN, CUAUTITLAN CENTRO, CUAUTITLAN, MEXICO"
+        }
+    },
+
+    "items": [
+        {
+            "description": "POLY 18 GSM 185 MM UNIKA OPT V2",
+            "individualQuantity": str,
+            "packagedQuantity": "4000.00",
+            "packageType": "KGS",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": "329600.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "82.40",
+                "currency": "MXN"
+            },
+            "po_number": "N179660",
+            "invoice_number": str,
+            "identificationNumbers": {
+                "articleCode": "2108474",
+                "warehouse": "368003"
+            }
+        },
+        {
+            "description": "POLY 18 GSM 185 MM MAXI OPT QW BERRY",
+            "individualQuantity": str,
+            "packagedQuantity": "50000.00",
+            "packageType": "KGS",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": "3653000.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "73.06",
+                "currency": "MXN"
+            },
+            "po_number": "N179660",
+            "invoice_number": str,
+            "identificationNumbers": {
+                "articleCode": "2108475",
+                "warehouse": "368003"
+            }
+        }
+    ],
+
+    "paymentTerms": "120 DIAS NETOS PRESENTACION FACTURA",
+    "incoterm": "ENTREGA EN PLANTA KCM"
+}

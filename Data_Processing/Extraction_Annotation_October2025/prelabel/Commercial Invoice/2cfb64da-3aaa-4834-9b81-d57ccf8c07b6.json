@@ -1,0 +1,115 @@
+{
+    "invoiceNumber": "XZ10000761-05",
+    "invoiceDate": "2025-10-07 00:00:00",
+    "dueDate": "2026-02-04 00:00:00",
+    "purchaseOrderNumbers": ["X178139"],
+
+    "seller": {
+        "name": "CellMark Inc.",
+        "address": {
+            "street": "80 Washington Street",
+            "city": "Norwalk",
+            "country": "US",
+            "state": "CT",
+            "postalCode": "06854",
+            "rawAddress": "80 Washington Street, Norwalk CT 06854, UNITED STATES"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***",
+            "phone": "203 299 5000",
+            "fax": "203-363-7825"
+        }
+    },
+
+    "consignee": {
+        "name": "Kimberly-Clark De Mexico S.A.B. De C.V.",
+        "address": {
+            "street": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 904",
+            "city": "Ciudad de Mexico",
+            "country": "MX",
+            "state": "Col. Los Morales Polanco Miguel Hidalgo",
+            "postalCode": "11510",
+            "rawAddress": "Av. Jaime Balmes #8 Piso 9 Int. 901 A 904, Col. Los Morales Polanco Miguel Hidalgo, Ciudad de Mexico, 11510, MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "manufacturer": {
+        "name": "NIPPON DYNAWAVE PACKAGING CO",
+        "address": {
+            "street": "3401 INDUSTRIAL WAY",
+            "city": "LONGVIEW",
+            "country": "US",
+            "state": "WA",
+            "postalCode": "98632",
+            "rawAddress": "3401 INDUSTRIAL WAY, LONGVIEW WA 98632, UNITED STATES"
+        }
+    },
+
+    "items": [
+        {
+            "description": "FSC/CONTROLLED WOOD NIPPON PRIME SOFTWOOD PULP- FSC #SAI-CW-002386 / CELLMARK DNV-CW-001902",
+            "individualQuantity": str,
+            "packagedQuantity": "480",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "90.056",
+            "packagedNetWeight": "88.507",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "47032100",
+            "hsCode": "47032100",
+            "weightUnitOfMeasure": "GMT",
+            "totalValue": {
+                "amount": "68238.90",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "771.00",
+                "currency": "USD"
+            },
+            "poNumber": "X178139",
+            "invoice_number": "XZ10000761-05",
+            "identificationNumbers": {
+                "orderNo": "XZ10000761",
+                "vehicleRef": "COER172108",
+                "packingListNo": "LP056039",
+                "adPercent": "98.27996",
+                "receiptDate": "2025-10-07"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "68238.90",
+        "currency": "USD"
+    },
+
+    "totalGrossWeight": "90.056",
+    "totalNetWeight": "88.507",
+    "weightUnitOfMeasure": "GMT",
+
+    "totalLogisticsValue": {
+        "amount": "68238.90",
+        "currency": "USD"
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": ["COER172108"]
+    },
+
+    "paymentTerms": "NET 120 DAYS",
+    "incoterm": "DAP EAGLE PASS, TX",
+    "remarks": "OCTOBER 2025 - BAJIO"
+}

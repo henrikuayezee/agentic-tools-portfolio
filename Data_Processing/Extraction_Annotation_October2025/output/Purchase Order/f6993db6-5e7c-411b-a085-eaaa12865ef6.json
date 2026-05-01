@@ -1,0 +1,409 @@
+{
+    "purchaseOrderNumber": str,
+    "purchaseOrderDate": str,
+
+    "totalValue": {
+        "amount": "3,067.80",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": "Juegos de Video Latinoamérica GmbH",
+        "address": {
+            "street": " DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17",
+            "city": str,
+            "country": "GUATEMALA",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17 GUATEMALA GUATEMALA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Elektra de Guatemala S.A.",
+        "address": {
+            "street": " DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17",
+            "city": str,
+            "country": "GUATEMALA",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "DIAGONAL 29 CALZADA LA PAZ 00 22 ZONA 17 GUATEMALA GUATEMALA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "ACC SWITCH JOY CON L R PG",
+            "individualQuantity": "5",
+            "packagedQuantity": "5",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "239.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "47.80",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-A-JAHAA"
+        }
+    ],
+
+
+      "items": [
+        {
+            "description": "SW SWITCH SUPER MARIO ODYSSEY",
+            "individualQuantity": "10",
+            "packagedQuantity": "10",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "352.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency": "USD",
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-AAACA"
+        }
+    ],
+
+
+    
+      "items": [
+        {
+            "description": "JUEGO SWITCH SSB ULTIMATE",
+            "individualQuantity": "15",
+            "packagedQuantity": "15",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "528.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency": "USD,"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-AAABA"
+        }
+    ],
+     
+    
+      "items": [
+        {
+            "description": "SW SWITCH SUPER MARIO MAKER 2",
+            "individualQuantity": "10",
+            "packagedQuantity": "10",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "352.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "42.56",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-BAAQA"
+        }
+    ],
+     
+
+    
+      "items": [
+        {
+            "description": "SW SWITCH LEGEND OF ZELDA TOTK",
+            "individualQuantity": "5",
+            "packagedQuantity": "5",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "212.80",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-AXN7A"
+        }
+    ],
+
+
+    
+      "items": [
+        {
+            "description": "SW SWITCH MARIO PARTY",
+            "individualQuantity": "5",
+            "packagedQuantity": "5",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "176.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-AZ82A"
+        }
+    ],
+
+
+    
+      "items": [
+        {
+            "description": "SW SWITCH POKEMON SCARLET",
+            "individualQuantity": "5",
+            "packagedQuantity": "5",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "176.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-ALZXA"
+        }
+    ],
+
+
+    
+      "items": [
+        {
+            "description": "SW SWITCH SUPER MARIO WONDER",
+            "individualQuantity": "10",
+            "packagedQuantity": "10",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "352.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-AQMXA"
+        }
+    ],
+
+
+    
+      "items": [
+        {
+            "description": "SW SWITCH MARIO VS DONKEY",
+            "individualQuantity": "5",
+            "packagedQuantity": "5",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "152.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "30.40",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-A97PA"
+        }
+    ],
+
+
+    
+      "items": [
+        {
+            "description": "SW SWITCH PRINCESS PEACH",
+            "individualQuantity": "5",
+            "packagedQuantity": "5",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "176.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-AMJJA"
+        }
+    ],
+
+
+    
+      "items": [
+        {
+            "description": "SW SWITCH SM 3D WORLD",
+            "individualQuantity": "10",
+            "packagedQuantity": "10",
+            "packageType": "EA",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "352.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "35.20",
+                "currency":"USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers":"HAC-P-AUZPA"
+        }
+    ],
+
+
+    
+      
+
+    "paymentTerms": "060",
+    "incoterm": str
+}

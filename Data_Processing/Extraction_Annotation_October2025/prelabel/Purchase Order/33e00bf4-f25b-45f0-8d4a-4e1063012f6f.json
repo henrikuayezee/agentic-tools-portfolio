@@ -1,0 +1,28 @@
+{
+  "documentType": "Purchase Order",
+  "supplier": {
+    "name": ". MUEBLES DIVERSOS, S.A. DE 340-ORLANDO RODRIGUEZ ENTREGA:",
+    "address": "C.V., ALFARO 06/11/2024 .",
+    "taxId": "str",
+    "contacts": "list[dict[str, str]]"
+  },
+  "buyer": {
+    "name": "EKT de Guatemala, SA PROVEEDOR: 0000006316 COMPRADOR: FECHA INICIO",
+    "address": ". MUEBLES DIVERSOS, S.A. DE 340-ORLANDO RODRIGUEZ ENTREGA: C.V., ALFARO 06/11/2024 . AV JOSE MATIAS DELGADO DEPTO: FECHA MÁXIMA DE",
+    "taxId": "str",
+    "contacts": "list[dict[str, str]]"
+  },
+  "purchaseOrderNumber": "COMPRA",
+  "orderDate": "str",
+  "deliveryDate": "str",
+  "paymentTerms": "06/11/2024",
+  "currency": "USD",
+  "items": [],
+  "subtotal": "str",
+  "tax": "0.00",
+  "total": ",",
+  "shippingAddress": "str",
+  "billingAddress": "str",
+  "specialInstructions": "str",
+  "approvals": "list[dict[str, str]]"
+}

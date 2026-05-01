@@ -1,0 +1,36 @@
+{
+  "extraction": {
+    "mapping_file": "filetType to fileID - October 2025.xlsx",
+    "template_dir": "template",
+    "input_dir": "files/original",
+    "output_dir": "output"
+  },
+  "api": {
+    "model": "claude-sonnet-4-20250514",
+    "max_tokens": 8000,
+    "temperature": 0
+  },
+  "processing": {
+    "batch_size": 10,
+    "max_pages_pdf": 5,
+    "max_rows_excel": 100,
+    "auto_organize": true,
+    "move_to_completed": true
+  },
+  "document_types": [
+    "Bill of Lading",
+    "Commercial Invoice",
+    "Customs Document",
+    "Packing List",
+    "Purchase Order",
+    "Proforma Invoice",
+    "Carta Porte"
+  ],
+  "extraction_rules": {
+    "date_format": "YYYY-MM-DD HH:MM:SS",
+    "country_code_standard": "ISO 3166-1 Alpha-2",
+    "weight_priority": "kilograms",
+    "preserve_type_annotations": true,
+    "extract_all_line_items": true
+  }
+}

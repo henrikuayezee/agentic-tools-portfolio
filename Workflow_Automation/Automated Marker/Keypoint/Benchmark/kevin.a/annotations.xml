@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>19607</id>
+      <size>5</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2025-10-10 08:16:26.564532+00:00</created>
+      <updated>2025-10-29 10:13:39.029166+00:00</updated>
+      <subset>default</subset>
+      <start_frame>495</start_frame>
+      <stop_frame>499</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>19608</id>
+          <start>495</start>
+          <stop>499</stop>
+          <url>https://cvat.ayadata.ai/api/jobs/19607</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>kevin.a</username>
+        <email>kevin.a@ayadata.ai</email>
+      </owner>
+      <assignee>
+        <username>kevin.a</username>
+        <email>kevin.a@ayadata.ai</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>Person</name>
+          <color>#c06060</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Car</name>
+          <color>#2080c0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bicycle</name>
+          <color>#004040</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Motorcycle</name>
+          <color>#80a0a0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Other</name>
+          <color>#51b90a</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bird</name>
+          <color>#ff355e</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>4 Wheeled Vehicle</name>
+          <color>#cfc146</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>2 Wheeled Vehicle</name>
+          <color>#06e8a7</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bottle</name>
+          <color>#a00000</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Boat</name>
+          <color>#4040c0</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sky</name>
+          <color>#33ddff</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sea</name>
+          <color>#fafa37</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Vegetation</name>
+          <color>#24b353</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Land</name>
+          <color>#cc9933</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Others</name>
+          <color>#ff355e</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid Yellow Line</name>
+          <color>#5e2915</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Stop Line</name>
+          <color>#86d67b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid White Line</name>
+          <color>#ed741b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Dotted White Line</name>
+          <color>#1edaa3</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Zebra Crossing</name>
+          <color>#bc4309</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Eye</name>
+          <color>#fe4df2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Eye</name>
+          <color>#17b183</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ear</name>
+          <color>#8c55f2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ear</name>
+          <color>#2c4706</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Nose</name>
+          <color>#4dc8fc</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Shoulder</name>
+          <color>#0d15c4</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Shoulder</name>
+          <color>#4dc2a6</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Elbow</name>
+          <color>#a452cd</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Elbow</name>
+          <color>#623b3f</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Wrist</name>
+          <color>#1ace5a</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Wrist</name>
+          <color>#d9590c</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hand</name>
+          <color>#aef261</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hand</name>
+          <color>#401c61</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hip</name>
+          <color>#560b00</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hip</name>
+          <color>#8bb8ce</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Knee</name>
+          <color>#c38b48</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Knee</name>
+          <color>#ca6947</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ankle</name>
+          <color>#5d791b</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ankle</name>
+          <color>#ec8fa0</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2025-10-29 16:15:50.379932+00:00</dumped>
+  </meta>
+  <image id="495" name="9_pexels-cliff-booth-4056723.jpg" width="6000" height="4004">
+    <points label="Right Elbow" source="manual" occluded="0" points="3257.39,2195.02" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="4849.53,3069.82" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="3721.97,2031.77" z_order="0">
+    </points>
+    <points label="Left Hand" source="manual" occluded="0" points="5037.75,3058.13" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="3906.66,2080.37" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="4702.22,2643.03" z_order="0">
+    </points>
+    <points label="Right Hip" source="manual" occluded="0" points="3939.56,2645.27" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="3437.09,2815.30" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="2714.36,3076.13" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="255.43,2819.34" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="838.20,2637.64" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="1116.53,2100.90" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="1839.96,2553.17" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="864.10,2241.60" z_order="0">
+    </points>
+    <points label="Left Hand" source="manual" occluded="0" points="2217.50,2761.80" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="2173.31,2657.83" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="2120.60,2477.00" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="1934.93,1746.94" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="1252.54,1732.98" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="1832.41,1474.98" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="1585.95,1434.85" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="1778.25,1417.48" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="4619.70,1150.40" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="4334.15,1115.58" z_order="0">
+    </points>
+    <points label="Left Eye" source="manual" occluded="0" points="4710.90,1154.10" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="4723.71,1247.23" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="4766.45,1469.25" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="3907.31,1483.63" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="4846.90,2353.66" z_order="0">
+    </points>
+  </image>
+  <image id="496" name="9_pexels-mark-milbert-67886347-8492213.jpg" width="6000" height="4000">
+    <points label="Left Eye" source="manual" occluded="0" points="3938.50,894.90" z_order="0">
+    </points>
+    <points label="Left Eye" source="manual" occluded="0" points="927.03,379.33" z_order="0">
+    </points>
+    <points label="Left Ear" source="manual" occluded="0" points="985.05,381.43" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="842.33,386.50" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="902.04,411.81" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="1067.79,500.38" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="764.96,500.38" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="1112.65,698.90" z_order="0">
+    </points>
+    <points label="Right Elbow" source="manual" occluded="0" points="730.19,726.94" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="1113.96,883.41" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="774.14,893.46" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="781.92,945.64" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="1061.54,828.81" z_order="0">
+    </points>
+    <points label="Right Hip" source="manual" occluded="0" points="829.44,839.72" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="1026.35,1163.23" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="866.20,1180.73" z_order="0">
+    </points>
+    <points label="Left Ankle" source="manual" occluded="0" points="1040.70,1494.80" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="933.00,1513.00" z_order="0">
+    </points>
+    <points label="Left Eye" source="manual" occluded="0" points="5322.17,326.52" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="5251.37,338.59" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="5287.97,361.96" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="5488.92,461.66" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="5110.39,512.28" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="5556.97,750.38" z_order="0">
+    </points>
+    <points label="Right Elbow" source="manual" occluded="0" points="5061.23,773.93" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="5595.55,997.12" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="5015.68,998.53" z_order="0">
+    </points>
+    <points label="Left Hand" source="manual" occluded="0" points="5594.38,1077.97" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="5019.58,1075.63" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="5448.06,953.95" z_order="0">
+    </points>
+    <points label="Right Hip" source="manual" occluded="0" points="5128.23,937.93" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="5513.30,1356.57" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="5112.96,1326.97" z_order="0">
+    </points>
+    <points label="Left Ankle" source="manual" occluded="0" points="5490.79,1706.80" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="5055.28,1697.07" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="872.77,384.68" z_order="0">
+    </points>
+    <points label="Left Eye" source="manual" occluded="0" points="2826.83,760.23" z_order="0">
+    </points>
+    <points label="Left Ear" source="manual" occluded="0" points="2988.86,766.38" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="2757.25,826.79" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="2968.86,970.47" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="3122.65,1419.27" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="2874.45,1313.48" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="3197.08,1560.71" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="2722.43,1761.47" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="3171.72,2359.10" z_order="0">
+    </points>
+    <points label="Left Ankle" source="manual" occluded="0" points="2924.82,2348.46" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="3370.17,2984.17" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="3894.10,937.30" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="3611.10,2256.80" z_order="0">
+    </points>
+    <points label="Left Ankle" source="manual" occluded="0" points="4364.40,2240.90" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="3719.50,1824.50" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="4223.90,1803.50" z_order="0">
+    </points>
+    <points label="Right Hip" source="manual" occluded="0" points="3819.60,1374.40" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="4184.80,1377.60" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="3812.80,1606.10" z_order="0">
+    </points>
+    <points label="Left Hand" source="manual" occluded="0" points="4183.30,1603.40" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="3777.40,1531.70" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="4225.10,1541.60" z_order="0">
+    </points>
+    <points label="Right Elbow" source="manual" occluded="0" points="3738.10,1310.00" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="4286.90,1287.80" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="3723.30,1005.10" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="4130.30,989.00" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="3826.10,897.60" z_order="0">
+    </points>
+    <points label="Left Ear" source="manual" occluded="0" points="4019.60,912.90" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="3862.96,886.40" z_order="0">
+    </points>
+  </image>
+  <image id="497" name="9_pexels-pixabay-163209.jpg" width="1939" height="2907">
+    <points label="Right Hip" source="manual" occluded="0" points="901.73,1336.01" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="1046.10,2040.49" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="906.80,1900.77" z_order="0">
+    </points>
+    <points label="Left Ankle" source="manual" occluded="0" points="918.16,2127.12" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="653.48,2380.06" z_order="0">
+    </points>
+    <points label="Left Eye" source="manual" occluded="0" points="1177.82,570.46" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="1111.37,625.37" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="1469.04,843.86" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="957.97,732.19" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="1606.79,1180.49" z_order="0">
+    </points>
+    <points label="Right Elbow" source="manual" occluded="0" points="896.84,666.00" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="1067.78,564.80" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="1435.98,982.52" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="598.71,866.13" z_order="0">
+    </points>
+    <points label="Left Hand" source="manual" occluded="0" points="1374.36,872.97" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="521.24,961.39" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="1260.70,1488.60" z_order="0">
+    </points>
+  </image>
+  <image id="498" name="9_pexels-pixabay-163401.jpg" width="2007" height="1338">
+    <points label="Left Shoulder" source="manual" occluded="0" points="1584.24,787.94" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="1661.26,562.81" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="1693.93,978.23" z_order="0">
+    </points>
+    <points label="Right Elbow" source="manual" occluded="0" points="1683.50,386.80" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="1640.26,1141.08" z_order="0">
+    </points>
+    <points label="Left Hand" source="manual" occluded="0" points="1612.38,1167.06" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="1622.82,342.26" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="1540.37,1064.27" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="1215.28,1133.28" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="1235.94,1038.22" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="1670.20,357.50" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="858.79,523.46" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="781.83,518.59" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="891.47,550.89" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="891.72,669.54" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="643.56,532.62" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="937.00,835.09" z_order="0">
+    </points>
+    <points label="Right Elbow" source="manual" occluded="0" points="429.78,625.82" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="1113.85,1073.66" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="217.27,667.83" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="155.49,667.64" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="763.26,880.89" z_order="0">
+    </points>
+    <points label="Right Hip" source="manual" occluded="0" points="526.89,819.27" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="797.99,1132.94" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="367.82,1009.71" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="262.98,1147.34" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="1461.01,586.72" z_order="0">
+    </points>
+  </image>
+  <image id="499" name="9_pexels-tima-miroshnichenko-5184728.jpg" width="2491" height="3736">
+    <points label="Left Eye" source="manual" occluded="0" points="1409.60,439.10" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="1280.07,463.71" z_order="0">
+    </points>
+    <points label="Left Ear" source="manual" occluded="0" points="1473.04,460.54" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="1179.17,530.01" z_order="0">
+    </points>
+    <points label="Nose" source="manual" occluded="0" points="1374.07,503.54" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="1601.40,807.86" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="960.63,730.75" z_order="0">
+    </points>
+    <points label="Left Elbow" source="manual" occluded="0" points="1696.18,1365.16" z_order="0">
+    </points>
+    <points label="Right Elbow" source="manual" occluded="0" points="754.02,1352.38" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="1848.13,1812.36" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="1050.11,1274.89" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="1094.80,1238.28" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="1532.76,1604.00" z_order="0">
+    </points>
+    <points label="Right Hip" source="manual" occluded="0" points="1008.95,1610.82" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="1417.74,2432.94" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="1062.65,2490.86" z_order="0">
+    </points>
+    <points label="Left Ankle" source="manual" occluded="0" points="1235.22,3078.56" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="1013.78,3320.06" z_order="0">
+    </points>
+  </image>
+</annotations>

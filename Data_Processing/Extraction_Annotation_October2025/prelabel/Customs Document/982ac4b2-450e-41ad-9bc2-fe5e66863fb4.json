@@ -1,0 +1,15 @@
+{
+    "integrationNumber": "135289073",
+    "patente": "3191",
+    "dateOfEmission": "2025-09-30 17:42:47",
+    "customsSection": "370",
+    "originalChain": "||370|3191|1|5004196-COVE257RDG6Y3|135289073|C859BMD|MTF158|2025-09-30 17:42:24||",
+    "fiscalFolioCFDI": str,
+
+    "cargoUnits": [
+        {
+            "cargoUnitIdentifier": "MTF158",
+            "lockNumbers": str
+        }
+    ]
+}

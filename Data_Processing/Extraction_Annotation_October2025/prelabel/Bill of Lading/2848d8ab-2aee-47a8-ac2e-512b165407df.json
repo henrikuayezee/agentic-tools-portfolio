@@ -1,0 +1,107 @@
+{
+    "billOfLadingNumber": "260043405",
+    "billOfLadingDate": "2025-10-07 00:00:00",
+    "scac": "MAEU",
+
+    "shipper": {
+        "name": "FUTURE FIBRES INC C/O OMNISPHERE CORPORATION",
+        "address": {
+            "street": "9950 SW 107 AVE, SUITE 100",
+            "city": "MIAMI",
+            "country": "US",
+            "state": "FLORIDA",
+            "postalCode": "33176",
+            "rawAddress": "9950 SW 107 AVE, SUITE 100, MIAMI, FLORIDA, 33176, UNITED STATES"
+        },
+        "taxId": "59-1472128",
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***",
+            "phone": "305-388-4075"
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "AV. JAIME BALMES 8 PISO 9 INT. 901 A 904 COLONIA LOS MORALES POLANCO",
+            "city": "CIUDAD DE MEXICO",
+            "country": "MX",
+            "state": "ALCALDIA MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "AV. JAIME BALMES No.8 PISO 9 INT. 901 A 904 COLONIA LOS MORALES POLANCO ALCALDIA MIGUEL HIDALGO, C.P. 11510 CIUDAD DE MEXICO, MEXICO"
+        },
+        "taxId": "KCM810226DE",
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***"
+        }
+    },
+
+    "notifyParty": {
+        "name": "CORPORATIVO ENCISO SC",
+        "address": {
+            "street": "A.A. MANUEL ALEXIS ENCISO HERNANDEZ PATENTE 1805, AV. 5 DE MAYO NO. 967, COL. CENTRO",
+            "city": "VERACRUZ",
+            "country": "MX",
+            "state": "VER",
+            "postalCode": "91700",
+            "rawAddress": "A.A. MANUEL ALEXIS ENCISO HERNANDEZ PATENTE 1805, AV. 5 DE MAYO NO. 967, COL. CENTRO C.P. 91700 VERACRUZ, VER."
+        },
+        "taxId": "CEN9812024W6",
+        "contact": {
+            "name": "Gabriela Gonzalez / Jessica Hernandez",
+            "email": "***REDACTED_EMAIL***",
+            "phone": "01 229 923 2600 Ext. 190 ATN"
+        }
+    },
+
+    "vessel": "POLAR COSTA RICA",
+    "voyageNumber": "541S",
+    "placeOfReceipt": "Philadelphia",
+    "portOfLoading": "Philadelphia",
+    "portOfDischarge": "Veracruz",
+    "placeOfDelivery": "Veracruz",
+    "serviceContract": "299312540",
+
+    "items": [
+        {
+            "description": "WASTE PAPER (DESPERDICIO DE PAPEL)/ PRINTER MIX/",
+            "packagedQuantity": "22",
+            "packageType": "BALES",
+            "containerNumber": "MRKU4903575",
+            "weight": "24685.000",
+            "weightUnitOfMeasure": "kg",
+            "hsCode": "470720",
+            "isHazardousMaterial": false,
+            "identificationNumbers": {
+                "shipperSeal": "UL6089862",
+                "aesITN": "X20250930274154"
+            }
+        }
+    ],
+
+    "containerDetails": [
+        {
+            "containerNumber": "MRKU4903575",
+            "containerSize": "40",
+            "containerType": "DRY",
+            "sealNumber": "UL6089862",
+            "numberOfPackages": "22",
+            "packageType": "BALES",
+            "weight": "24685.000",
+            "weightUnitOfMeasure": "kg"
+        }
+    ],
+
+    "carrierReceipt": "1 container",
+    "shippedOnBoard": "2025-10-07",
+    "invoiceNumber": "FF23747",
+    "freightTerms": "FREIGHT PREPAID",
+    "numberOfContainers": "1",
+    "totalWeight": "24685.000",
+    "weightUnitOfMeasure": "kg",
+
+    "placeOfIssue": "Charlotte",
+    "dateOfIssue": "2025-10-07 00:00:00"
+}

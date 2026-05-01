@@ -1,0 +1,330 @@
+"""
+Tool: Fi Stats
+Category: Data Processing
+Description: A component of the Fi Stats tool.
+"""
+
+import pandas as pd
+import gspread
+from google.oauth2.service_account import Credentials
+from datetime import datetime, timedelta
+import schedule
+import time
+import logging
+from typing import Optional, Dict, Any
+import json
+
+# Configure logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+logger = logging.getLogger(__name__)
+
+class GoogleSheetsKPIProcessor:
+    def __init__(self, service_account_file: str, input_sheet_url: str, output_sheet_url: str):
+        """
+        Initialize the processor with Google Sheets credentials and sheet URLs
+        
+        Args:
+            service_account_file: Path to Google service account JSON file
+            input_sheet_url: URL of the input Google Sheet (view access needed)
+            output_sheet_url: URL of the output Google Sheet (edit access needed)
+        """
+        self.service_account_file = service_account_file
+        self.input_sheet_url = input_sheet_url
+        self.output_sheet_url = output_sheet_url
+        self.gc = None
+        self._authenticate()
+    
+    def _authenticate(self):
+        """Authenticate with Google Sheets API"""
+        try:
+            # Define the scope
+            scope = [
+                'https://spreadsheets.google.com/feeds',
+                'https://www.googleapis.com/auth/drive'
+            ]
+            
+            # Authenticate using service account
+            creds = Credentials.from_service_account_file(self.service_account_file, scopes=scope)
+            self.gc = gspread.authorize(creds)
+            logger.info("Successfully authenticated with Google Sheets API")
+        except Exception as e:
+            logger.error(f"Authentication failed: {str(e)}")
+            raise
+    
+    def _extract_sheet_id(self, url: str) -> str:
+        """Extract sheet ID from Google Sheets URL"""
+        if '/spreadsheets/d/' in url:
+            return url.split('/spreadsheets/d/')[1].split('/')[0]
+        else:
+            raise ValueError("Invalid Google Sheets URL format")
+    
+    def _unmerge_and_process_data(self, df: pd.DataFrame) -> pd.DataFrame:
+        """
+        Process the dataframe to handle merged cells by forward filling
+        """
+        # Forward fill to handle merged cells (using new pandas method)
+        df = df.ffill()
+        return df
+    
+    def read_input_sheet(self, sheet_name: str = 'session') -> pd.DataFrame:
+        """Read data from the input Google Sheet"""
+        try:
+            sheet_id = self._extract_sheet_id(self.input_sheet_url)
+            spreadsheet = self.gc.open_by_key(sheet_id)
+            worksheet = spreadsheet.worksheet(sheet_name)
+            
+            # Get all records
+            data = worksheet.get_all_records()
+            df = pd.DataFrame(data)
+            
+            # Process merged cells
+            df = self._unmerge_and_process_data(df)
+            
+            logger.info(f"Successfully read {len(df)} rows from input sheet")
+            return df
+            
+        except Exception as e:
+            logger.error(f"Error reading input sheet: {str(e)}")
+            raise
+    
+    def process_all_kpi_data(self, df: pd.DataFrame) -> pd.DataFrame:
+        """Process KPI data for all dates present in the dataset"""
+        try:
+            # Make a copy to avoid warnings
+            df = df.copy()
+            
+            # Convert Start Date column
+            df['Start Date'] = pd.to_datetime(df['Start Date'], errors='coerce')
+            df['Step'] = df['Step'].astype(str)
+            
+            # Drop incomplete rows
+            df = df.dropna(subset=['Start Date', 'Step'])
+            
+            if df.empty:
+                logger.warning("No valid data found after cleaning")
+                return pd.DataFrame()
+            
+            # Convert to date for processing
+            df['Start Date'] = df['Start Date'].dt.date
+            
+            # Rename column
+            df.rename(columns={'Start Date': 'Date'}, inplace=True)
+            
+            # Calculate hours
+            df['Hours'] = (
+                df['CountDistinct of Item Id'] * df['Avg Duration Mins per Item']
+            ) / 60
+            
+            # Select final columns
+            result = df[[
+                'Email', 'Date', 'Step', 'CountDistinct of Item Id',
+                'Avg Duration Mins per Item', 'Avg Action Count per Item', 'Hours'
+            ]].copy()
+            
+            # Convert date objects to strings for Google Sheets compatibility
+            result['Date'] = result['Date'].astype(str)
+            
+            # Sort by date FIRST (chronological), then by Step, then by Email
+            # This ensures all data for each date appears together
+            result = result.sort_values(['Date', 'Step', 'Email'])
+            
+            # Reset index to have clean sequential numbering
+            result = result.reset_index(drop=True)
+            
+            # Get unique dates for logging
+            unique_dates = sorted(result['Date'].unique())
+            logger.info(f"Processed {len(result)} records across {len(unique_dates)} dates")
+            logger.info(f"Date range: {min(unique_dates)} to {max(unique_dates)}")
+            
+            return result
+            
+        except Exception as e:
+            logger.error(f"Error processing KPI data: {str(e)}")
+            raise
+    
+    def create_formatted_output(self, df: pd.DataFrame) -> list:
+        """
+        Create formatted output with date groupings (no separators for pivot table compatibility)
+        """
+        if df.empty:
+            return []
+        
+        # Headers
+        headers = df.columns.tolist()
+        formatted_data = [headers]
+        
+        # Group by date and add data in chronological order
+        unique_dates = sorted(df['Date'].unique())
+        
+        for date in unique_dates:
+            # Add all data for this date (no separators)
+            date_data = df[df['Date'] == date]
+            for _, row in date_data.iterrows():
+                formatted_data.append(row.tolist())
+        
+        return formatted_data
+    
+    def write_to_output_sheet(self, df: pd.DataFrame, sheet_name: str = 'Sheet1', append: bool = True):
+        """Write processed data to output Google Sheet with date grouping"""
+        try:
+            if df.empty:
+                logger.info("No data to write to output sheet")
+                return
+            
+            # Make a copy to avoid modifying original data
+            df_to_write = df.copy()
+            
+            sheet_id = self._extract_sheet_id(self.output_sheet_url)
+            spreadsheet = self.gc.open_by_key(sheet_id)
+            
+            try:
+                worksheet = spreadsheet.worksheet(sheet_name)
+            except gspread.WorksheetNotFound:
+                worksheet = spreadsheet.add_worksheet(title=sheet_name, rows=2000, cols=20)
+                logger.info(f"Created new worksheet: {sheet_name}")
+            
+            # Add timestamp column
+            df_to_write['Last Updated'] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            
+            # Convert all data to strings to ensure Google Sheets compatibility
+            for col in df_to_write.columns:
+                df_to_write[col] = df_to_write[col].astype(str)
+            
+            # Clear the sheet and write new data
+            worksheet.clear()
+            
+            # Create formatted output with date groupings
+            formatted_data = self.create_formatted_output(df_to_write)
+            
+            # Write all data at once for better performance
+            worksheet.update('A1', formatted_data)
+            
+            logger.info(f"Successfully wrote {len(df_to_write)} rows to output sheet with date grouping (no separators)")
+            
+        except Exception as e:
+            logger.error(f"Error writing to output sheet: {str(e)}")
+            raise
+    
+    def process_date_range(self, start_date: str, end_date: str):
+        """Process KPI data for a date range"""
+        try:
+            # Read input data once
+            input_df = self.read_input_sheet()
+            
+            # Process each date in range
+            start_date_obj = datetime.strptime(start_date, "%Y-%m-%d")
+            end_date_obj = datetime.strptime(end_date, "%Y-%m-%d")
+            
+            all_results = []
+            current_date = start_date_obj
+            
+            while current_date <= end_date_obj:
+                date_str = current_date.strftime("%Y-%m-%d")
+                result_df = self.process_kpi_data(input_df, date_str)
+                
+                if not result_df.empty:
+                    all_results.append(result_df)
+                
+                current_date += timedelta(days=1)
+            
+            if all_results:
+                combined_df = pd.concat(all_results, ignore_index=True)
+                self.write_to_output_sheet(combined_df, append=False)
+                logger.info(f"Processed date range {start_date} to {end_date}")
+            else:
+                logger.warning(f"No data found for date range {start_date} to {end_date}")
+                
+        except Exception as e:
+            logger.error(f"Error processing date range: {str(e)}")
+            raise
+    
+    def process_all_dates(self):
+        """Process KPI data for all dates present in the input sheet"""
+        try:
+            input_df = self.read_input_sheet()
+            result_df = self.process_all_kpi_data(input_df)
+            
+            if not result_df.empty:
+                self.write_to_output_sheet(result_df, append=False)  # Replace all data
+                logger.info("Completed processing for all dates")
+                return result_df
+            else:
+                logger.warning("No data to process")
+                return pd.DataFrame()
+            
+        except Exception as e:
+            logger.error(f"Error processing all dates: {str(e)}")
+            raise
+
+
+class ScheduledProcessor:
+    def __init__(self, processor: GoogleSheetsKPIProcessor):
+        self.processor = processor
+    
+    def run_daily_job(self):
+        """Run daily processing job - processes all dates"""
+        logger.info("Starting daily KPI processing job")
+        try:
+            self.processor.process_all_dates()  # Process all dates
+            logger.info("Daily job completed successfully")
+        except Exception as e:
+            logger.error(f"Daily job failed: {str(e)}")
+    
+    def start_scheduler(self, daily_time: str = "08:00"):
+        """
+        Start the scheduler
+        
+        Args:
+            daily_time: Time to run daily job (HH:MM format)
+        """
+        # Schedule daily job
+        schedule.every().day.at(daily_time).do(self.run_daily_job)
+        logger.info(f"Scheduled daily job at {daily_time}")
+        
+        logger.info("Scheduler started. Press Ctrl+C to stop.")
+        
+        try:
+            while True:
+                schedule.run_pending()
+                time.sleep(60)  # Check every minute
+        except KeyboardInterrupt:
+            logger.info("Scheduler stopped by user")
+
+
+def manual_process():
+    """Manual processing function - processes all dates"""
+    
+    # Configuration - Update these values
+    CONFIG = {
+        "service_account_file": "C:/Users/Henry/Desktop/Fi Stats/credentials.json",
+        "input_sheet_url": "https://docs.google.com/spreadsheets/d/1O-H-fygQGuWVoxL4l3pb-A2Pno8dJrH7GbtuE-3KtSQ/edit?gid=1099049137#gid=1099049137",
+        "output_sheet_url": "https://docs.google.com/spreadsheets/d/1Quqn1YMHkEwkSZ3dfz4Lv97T5Vjgyuy-GTGpAyFG7mw/edit?gid=930168503#gid=930168503"
+    }
+    
+    try:
+        print("\n" + "="*60)
+        print("           🔄 MANUAL PROCESSING STARTED")
+        print("="*60)
+        
+        # Initialize processor
+        print("🔐 Authenticating with Google Sheets...")
+        processor = GoogleSheetsKPIProcessor(
+            service_account_file=CONFIG["service_account_file"],
+            input_sheet_url=CONFIG["input_sheet_url"],
+            output_sheet_url=CONFIG["output_sheet_url"]
+        )
+        
+        print("📖 Reading data from input sheet...")
+        # Process all dates
+        result_df = processor.process_all_dates()
+        
+        if not result_df.empty:
+            print("\n" + "="*60)
+            print("           ✅ PROCESSING COMPLETED!")
+            print("="*60)
+            print(f"📊 Total records processed: {len(result_df)}")
+            
+            # Show date range summary
+            unique_dates = sorted(result_df['Date'].unique())
+            print(f"📅 Date range: {unique_dates[0]} to {unique_dates[-1]}")
+            print

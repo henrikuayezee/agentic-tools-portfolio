@@ -1,0 +1,106 @@
+{
+    "billOfLadingNumber": "PIO25-116",
+    "billOfLadingDate": "2025-10-07 00:00:00",
+
+    "origin": {
+        "name": "RRD-CONSOLIDATED GRAPHICS",
+        "address": {
+            "street": "C/O PIONEER INDUSTRIES INTL, COLONIA DEL NORTE",
+            "city": "REYNOSA",
+            "country": "MX",
+            "state": "TAMPS",
+            "postalCode": "88730",
+            "rawAddress": "C/O PIONEER INDUSTRIES INTL, COLONIA DEL NORTE, REYNOSA, TAMPS MX 88730"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "Rafael Juarez/Veronica Amador",
+            "email": str
+        }
+    },
+
+    "receiver": {
+        "name": "KIMBERLY-CLARK DE MEXICO, S.A.B DE C.V",
+        "address": {
+            "street": "Km 21.4 Carr Monterrey- Saltillo",
+            "city": "Ramos Arizpe",
+            "country": "MX",
+            "state": "Coahuila",
+            "postalCode": "25900",
+            "rawAddress": "Km 21.4 Carr Monterrey- Saltillo, Ramos Arizpe, Coahuila CP 25900"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierName": "Rama Express",
+    "scac": str,
+    "proNumber": str,
+    "freightChargesTerms": "Third party (must be prepaid)",
+
+    "customerOrderInformation": [
+        {
+            "customerOrderNumber": str,
+            "numberOfPkgs": "20",
+            "weight": "35325",
+            "weightUnitOfMeasure": "lbs",
+            "cube": str,
+            "palletOrSlip": str,
+            "additionalShipperInfo": "CBS"
+        },
+        {
+            "customerOrderNumber": str,
+            "numberOfPkgs": "2",
+            "weight": "3310",
+            "weightUnitOfMeasure": "lbs",
+            "cube": str,
+            "palletOrSlip": str,
+            "additionalShipperInfo": "SBS"
+        }
+    ],
+
+    "customerOrderInformationTotal": {
+        "numberOfPkgs": "22",
+        "weight": "38635",
+        "weightUnitOfMeasure": "lbs",
+        "cube": str
+    },
+
+    "carrierInformation": [
+        {
+            "handlingUnitQuantity": str,
+            "handlingUnitType": str,
+            "packageQuantity": "22",
+            "packageType": "BALES",
+            "weight": "38635",
+            "weightUnitOfMeasure": "lbs",
+            "hazardousMaterial": str,
+            "commodityDescription": "CBS, SBS",
+            "nmfcNumber": str,
+            "freightClass": str
+        }
+    ],
+
+    "carrierInformationTotal": {
+        "handlingUnitQuantity": str,
+        "handlingUnitType": str,
+        "packageQuantity": "22",
+        "packageType": "BALES",
+        "weight": "38635",
+        "weightUnitOfMeasure": "lbs",
+        "hazardousMaterial": str
+    },
+
+    "shipperDate": "2025-10-07 00:00:00",
+    "trailerLoaded": str,
+    "freightCounted": str,
+    "pickupDate": str,
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

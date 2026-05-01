@@ -1,0 +1,137 @@
+{
+    "purchaseOrderNumber": "0003212698",
+    "purchaseOrderDate": str,
+
+    "totalValue": {
+        "amount": "6,815.00.",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": "MUEBLES DIVERSOS, S.A. DE C.V.,",
+        "address": {
+            "street": "AV JOSE MATIAS DELGADO NET ALLE PT",
+            "city": "SALVADOR",
+            "country": "El Salvador",
+            "state": str,
+            "postalCode": "00000",
+            "rawAddress": "AV JOSE MATIAS DELGADO NET ALLE PT SALVADOR 06 CP.: 00000 El Salvador"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "ORLANDO RODRIGUEZ ALFARO",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "LITERA MD COLONIAL MATRI/INDIV",
+            "individualQuantity": "20.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure":"",
+            "totalValue": {
+                "amount": "3,180.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "159.00",
+                "currency": "USD"
+            },
+            "po_number": "0003212698",
+            "invoice_number": str,
+            "identificationNumbers": ["160552"]
+        
+        },
+        {
+            "description": "COMEDOR MD REINA ISABEL 6 PZS",
+            "individualQuantity": "20.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure":"",
+            "totalValue": {
+                "amount": "3,100.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "155.00",
+                "currency": "USD"
+            },
+            "po_number": "0003212698",
+            "invoice_number": str,
+            "identificationNumbers": ["15001051"]
+        
+        },
+        {
+            "description": "LITERA MD BONANZA INDIV/INDIV",
+            "individualQuantity": "5.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure":"",
+            "totalValue": {
+                "amount": "535.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "107.00",
+                "currency": "USD"
+            },
+            "po_number": "0003212698",
+            "invoice_number": str,
+            "identificationNumbers": ["18000201"]
+        
+        }
+
+    ],    
+  
+    "paymentTerms": "60 días a partir ent",
+    "incoterm": str,
+}

@@ -1,0 +1,80 @@
+{
+    "purchaseOrderNumber": "X179699",
+    "purchaseOrderDate": "2025-10-07 00:00:00",
+    "deliveryDate": "2025-11-11 00:00:00",
+
+    "totalValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "seller": {
+        "name": "Kimberly-Clark Global Sales, LLC",
+        "address": {
+            "street": "400 GOODYS LANE",
+            "city": "KNOXVILLE",
+            "country": "US",
+            "state": "TN",
+            "postalCode": "37922",
+            "rawAddress": "400 GOODYS LANE, KNOXVILLE TN 37922, USA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY-CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "AV. DE LAS TORRES #87",
+            "city": "ECATEPEC DE MORELOS",
+            "country": "MX",
+            "state": "JALAPA",
+            "postalCode": str,
+            "rawAddress": "KIMBERLY-CLARK DE MEXICO SAB DE CV, ECATEPEC, AV. DE LAS TORRES #87, JALAPA, ECATEPEC DE MORELOS, MEXICO, CONSUMER-62161486"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "KARLA SALINAS",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "PAP.WADD.FAC.CON ACEITE HUMECTANTE 42 CM",
+            "individualQuantity": str,
+            "packagedQuantity": "12",
+            "packageType": "TON",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": "X179699",
+            "invoice_number": str,
+            "identificationNumbers": {
+                "materialNumber": "70484902"
+            }
+        }
+    ],
+
+    "paymentTerms": "net 60 days",
+    "incoterm": "FCA Laredo, TX"
+}

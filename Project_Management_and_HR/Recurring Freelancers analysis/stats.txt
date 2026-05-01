@@ -1,0 +1,25 @@
+Total rows: 652
+Unique workers: 192
+Serious workers (>=25/month): 0
+
+Top 20 monthly earnings:
+  Abena Lettu: $0.00 in November
+  Abena Lettu: $0.00 in October
+  Agnes: $0.00 in December
+  Albert Mwangi: $0.00 in December
+  Albina Mwachofi: $0.00 in December
+  Albina Mwachofi: $0.00 in October
+  Albina Mwachofi: $0.00 in September
+  Albina Mwanchofi: $0.00 in December
+  Alfred Oluoch: $0.00 in December
+  Alfred Oluoch Akello: $0.00 in December
+  Alfred Oluoch Akello: $0.00 in November
+  Alfred Oluoch Akello: $0.00 in October
+  Alfred Oluoch Akello: $0.00 in September
+  Ali Hussein Ali: $0.00 in December
+  Allan Mwangi: $0.00 in December
+  Ama Asare: $0.00 in October
+  Ama Asare: $0.00 in September
+  Amos Clinton: $0.00 in December
+  Amos Clinton: $0.00 in November
+  Amos Clinton: $0.00 in October

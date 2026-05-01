@@ -1,0 +1,121 @@
+{
+    "folioFiscal": str,
+    "cartaPorteId": str,
+    "dateOfIssue": "2025-10-07 00:00:00",
+
+    "sender": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrier": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierAddress": {
+        "street": str,
+        "city": str,
+        "country": "MX",
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "originAddress": {
+        "street": str,
+        "city": str,
+        "country": "MX",
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "receiver": {
+        "name": "KIMBERLY-CLARK DE MEXICO, S.A.B. DE C. V.",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "destinationAddress": {
+        "street": str,
+        "city": "Nuevo Laredo",
+        "country": "MX",
+        "state": str,
+        "postalCode": str,
+        "rawAddress": str
+    },
+
+    "vehicleLicensePlate": str,
+    "trailerLicensePlates": [],
+    "trailerNumbers": ["341476"],
+    "dateOfExit": str,
+    "dateOfArrival": str,
+    "mexicanPedimentoNumber": "25 24 1715 5011774",
+    "containerNumbers": [],
+    "purchaseOrderNumber": str,
+    "otherReferences": ["2528515000"],
+
+    "items": [
+        {
+            "description": "DESPERDICIO DE PAPEL",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "unitKey": "TNE",
+            "unitType": "TONELADA",
+            "weight": "18183",
+            "weightUnitOfMeasure": "KGM",
+            "customsKey": "11141604",
+            "isHazardousMaterial": false,
+            "mexicanPedimentoNumber": "25 24 1715 5011774",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            }
+        }
+    ],
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

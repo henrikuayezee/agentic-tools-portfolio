@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": "1198",
+    "invoiceDate": "2025-10-07 09:22:48",
+    "purchaseOrderNumbers": list[str],
+
+    "seller": {
+        "name": "RECICLADORA DE FIBRAS Y METALES DE TEPEJI",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,     # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": "42854",
+            "rawAddress": str
+        },
+        "taxId": "RFM080314AT2",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,     # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": str
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "F.S. NAL SBS CON TMP O CAPLE POLI REC-MET (REM 550 CLAVE 0989928 OC OC03452076)",
+            "individualQuantity": "19.24",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "TNE",
+            "totalValue": {
+                "amount": "57,720.00",
+                "currency": "Peso Mexicano"
+            },
+            "unitValue": {
+                "amount": "3,000",
+                "currency": "Peso Mexicano"
+            },
+            "poNumber": str,
+            "invoice_number": "1198",
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "totalValue": {
+        "amount": "57,720.00",
+        "currency": "Peso Mexicano"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str]
+    }
+}

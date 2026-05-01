@@ -1,0 +1,161 @@
+{
+    "purchaseOrderNumber": "OC03286916",
+    "purchaseOrderDate": "6/16/2025",
+
+    "totalValue": {
+        "amount": "2500.46",
+        "currency": "DLS"
+    },
+
+    "seller": {
+        "name": "KIMBERLY CLARK GLOBAL SALES LLC",
+        "address": {
+            "street": "401 NORTH LAKE STREET",
+            "city": "NEENAH",
+            "country": "ESTADOS UNIDOS DE AMERICA",
+            "state": "WI",
+            "postalCode": "54956",
+            "rawAddress": "401 NORTH LAKE STREET NEENAH, WI 54956 ESTADOS UNIDOS DE AMERICA"
+        },
+        "taxId": "28516",
+        "contact": {
+            "name": "Tina Peebles",
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Kimberly-Clark de México, S.A.B. de C.V.",
+        "address": {
+            "street": "Av. Jaime Balmes # 8",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Miguel Hidalgo",
+            "postalCode": str,
+            "rawAddress": "Av. Jaime Balmes # 8 Ciudad de México Miguel Hidalgo, Ciudad de México"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "RODRIGUEZ VAN LIER JESUS RICARDO",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "Milton 60gsm 80/20",
+            "individualQuantity": "18.00",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "HMTA361",
+            "hsCode": str,
+            "weightUnitOfMeasure": "PES",
+            "totalValue": {
+                "amount": "0.18",
+                "currency": "DLS"
+            },
+            "unitValue": {
+                "amount": "0.01",
+                "currency": "DLS"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "Milton 70gsm 80/20",
+            "individualQuantity": "18.00",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "HMTA361",
+            "hsCode": str,
+            "weightUnitOfMeasure": "PES",
+            "totalValue": {
+                "amount": "0.18",
+                "currency": "DLS"
+            },
+            "unitValue": {
+                "amount": "0.01",
+                "currency": "DLS"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "Spuntech 60gsm 70U30V",
+            "individualQuantity": "10.00",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "HMTA361",
+            "hsCode": str,
+            "weightUnitOfMeasure": "PES",
+            "totalValue": {
+                "amount": "0.10",
+                "currency": "DLS"
+            },
+            "unitValue": {
+                "amount": "0.01",
+                "currency": "DLS"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "Correspondiente a gastos aduanales y de envío a: Christiane Elisabeth Schulz 361-08471-78110020000",
+            "individualQuantity": "1.00",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "HMTA361",
+            "hsCode": str,
+            "weightUnitOfMeasure": "PES",
+            "totalValue": {
+                "amount": "2500.00",
+                "currency": "DLS"
+            },
+            "unitValue": {
+                "amount": "2500.00",
+                "currency": "DLS"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": "60 DIAS NETOS FECHA FACTURA",
+    "incoterm": "EXW"
+}

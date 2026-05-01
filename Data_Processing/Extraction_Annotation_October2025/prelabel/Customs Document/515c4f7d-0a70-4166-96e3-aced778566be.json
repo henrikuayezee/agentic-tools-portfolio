@@ -1,0 +1,15 @@
+{
+    "integrationNumber": "134182100",
+    "patente": "3191",
+    "dateOfEmission": "2025-09-04 14:42:02",
+    "customsSection": "370",
+    "originalChain": "||370|3191|1|5003800-COVE257PYVYO3|134182100|C277BQR|MTF035|2025-09-04 14:41:45||",
+    "fiscalFolioCFDI": "",
+
+    "cargoUnits": [
+        {
+            "cargoUnitIdentifier": "MTF035",
+            "lockNumbers": ""
+        }
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "purchaseOrderNumber": "0003263681",
+    "purchaseOrderDate": "18/12/2024",
+
+    "totalValue": {
+        "amount": "7055.00",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": "MUEBLES DIVERSOS, S.A. DE C.V.",
+        "address": {
+            "street": "AV JOSE MATIAS DELGADO NET ALLE PT",
+            "city": "SALVADOR",
+            "country": str,
+            "state": str,
+            "postalCode": "00000",
+            "rawAddress": "AV JOSE MATIAS DELGADO NET ALLE PT SALVADOR 06 CP.: 00000 El Salvador"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "EKT de Guatemala, SA",
+        "address": {
+            "street": "Diagonal 29 Calzada La Paz, 00-22",
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "Diagonal 29 Calzada La Paz, 00-22 Zona 17"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "340-ORLANDO RODRIGUEZ ALFARO",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "LITERA MD COLONIAL MATRI/INDIV",
+            "individualQuantity": "20.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "3180.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "159.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "COMEDOR MD REINA ISABEL 6 PZS",
+            "individualQuantity": "25.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "3875.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "155.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": str
+}

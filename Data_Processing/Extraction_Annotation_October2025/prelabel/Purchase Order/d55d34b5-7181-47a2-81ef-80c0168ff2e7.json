@@ -1,0 +1,28 @@
+{
+  "documentType": "Purchase Order",
+  "supplier": {
+    "name": "Vendor Address Information",
+    "address": "Kimberly-Clark Global Sales, LLC Date 400 GOODYS LANE KNOXVILLE TN 37922",
+    "taxId": "str",
+    "contacts": "list[dict[str, str]]"
+  },
+  "buyer": {
+    "name": "Please Invoice to:",
+    "address": "Please Deliver to: Purchase Order Page 1 Vendor Address Information",
+    "taxId": "str",
+    "contacts": "list[dict[str, str]]"
+  },
+  "purchaseOrderNumber": "str",
+  "orderDate": "str",
+  "deliveryDate": "str",
+  "paymentTerms": "net 60 days Incoterms",
+  "currency": "str",
+  "items": [],
+  "subtotal": "str",
+  "tax": "str",
+  "total": "str",
+  "shippingAddress": "str",
+  "billingAddress": "str",
+  "specialInstructions": "str",
+  "approvals": "list[dict[str, str]]"
+}

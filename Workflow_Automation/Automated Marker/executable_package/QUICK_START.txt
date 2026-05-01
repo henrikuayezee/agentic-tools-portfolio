@@ -1,0 +1,96 @@
+====================================================================
+CVAT BENCHMARK TOOL - QUICK START GUIDE
+====================================================================
+
+OPTION 1: RUN FROM SOURCE (Easiest for Testing)
+====================================================================
+
+1. Open terminal/command prompt in this folder
+
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Run the tool:
+   python unified_benchmark_tool.py
+
+4. First time: Select a workspace folder when prompted
+   - Tool will create all necessary subfolders automatically
+   - This only happens once!
+
+5. Use the tool:
+   - Click tabs for different annotation types
+   - Paths are already set - just add your data and click Run!
+
+
+OPTION 2: BUILD EXECUTABLE (For Sharing with Others)
+====================================================================
+
+1. Make sure PyInstaller is installed:
+   pip install pyinstaller
+
+2. Run the build script:
+   python build_executable.py
+
+3. Find your executable in:
+   dist/CVAT_Benchmark_Tool/
+
+4. To share:
+   - Zip the entire dist/CVAT_Benchmark_Tool/ folder
+   - Share the zip
+   - No Python needed on recipient's computer!
+
+
+WHAT HAPPENS ON FIRST RUN?
+====================================================================
+
+The tool will ask you to select ONE folder (your "workspace").
+
+In that folder, it will create:
+  Segmentation/Benchmark/
+  Segmentation/Submissions/
+  Segmentation/output/
+  Bounding Box/Benchmark/
+  Bounding Box/Submissions/
+  Bounding Box/output/
+  ... (same for Polygon, Keypoint, Polyline)
+
+Then it remembers this location - you never select folders again!
+
+
+HOW TO USE EACH TOOL?
+====================================================================
+
+1. Export your CVAT benchmark (ground truth) data
+2. Place in the Benchmark/ folder for that type
+3. Export annotator submissions
+4. Place each submission in Submissions/2/, Submissions/3/, etc.
+5. Open the tool, click the tab, click "Run Benchmark"
+6. Results appear in output/ folder!
+
+
+TROUBLESHOOTING
+====================================================================
+
+Q: "Module not found" error?
+A: Run: pip install -r requirements.txt
+
+Q: Want to change workspace location?
+A: Settings > Change Workspace in the menu
+
+Q: Want to start fresh?
+A: Delete workspace_config.json and restart
+
+Q: Build executable fails?
+A: Make sure all dependencies are installed first
+
+
+NEED HELP?
+====================================================================
+
+See README.md for detailed documentation
+Check individual tool folders for specific annotation type help
+
+
+====================================================================
+Ready to go! Just run: python unified_benchmark_tool.py
+====================================================================

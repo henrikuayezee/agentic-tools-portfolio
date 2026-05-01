@@ -1,0 +1,77 @@
+{
+    "purchaseOrderNumber": "N177873",
+    "purchaseOrderDate": "9/6/2025",
+
+    "totalValue": {
+        "amount": "56160.000",
+        "currency": "MXN"
+    },
+
+    "seller": {
+        "name": "COLOR TECHNOLOGY INTERNACIONAL, S.A. DE C",
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": "37895",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Kimberly Clark de México, S.A.B de C.V",
+        "address": {
+            "street": "Av. Jaime Balmes 8, Polanco, Polanco I Secc",
+            "city": str,
+            "country": "MX",
+            "state": "Miguel Hidalgo",
+            "postalCode": "11510",
+            "rawAddress": "Av. Jaime Balmes 8, Polanco, Polanco I Secc, Miguel Hidalgo, 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "F099828 - NAVARRETE HERNANDEZ JOSE ANTONIO NA NA",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "TINTA VERDE 91698 STARBUCKS CTG 325 N21",
+            "individualQuantity": "180",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "2100171",
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "56160.0000",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "312.000",
+                "currency": "MXN"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": "DAP"
+}

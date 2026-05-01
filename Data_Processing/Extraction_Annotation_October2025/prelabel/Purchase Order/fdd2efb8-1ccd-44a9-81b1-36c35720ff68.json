@@ -1,0 +1,128 @@
+{
+    "purchaseOrderNumber": "OC03418352",
+    "purchaseOrderDate": "2025-09-26 00:00:00",
+    "totalValue": {
+        "amount": "172626.18",
+        "currency": "EUR"
+    },
+    "seller": {
+        "name": "ALBEA POLAND SP. Z O.O.",
+        "address": {
+            "street": "Manewrowa 6/10 6-10",
+            "city": "LODZ",
+            "country": "PL",
+            "state": "str",
+            "postalCode": "92-517",
+            "rawAddress": "Manewrowa 6/10 6-10, 92-517LODZ, POLONIA (REPUBLICA DE)"
+        },
+        "taxId": "str",
+        "contact": {
+            "name": "str",
+            "email": "str"
+        }
+    },
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO, S.A.B. DE C.V.",
+        "address": {
+            "street": "Jaime Balmes 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Del. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8, Col. LOS MORALES POLANCO, Del. MIGUEL HIDALGO, Ciudad de México C.P. 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "RODRIGUEZ VAN LIER JESUS RICARDO",
+            "email": "str"
+        }
+    },
+    "items": [
+        {
+            "description": "Code 62217481 APPLICATOR BARREL SIZE 2 SHORTER PETALS",
+            "individualQuantity": "1865.60",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "MILL",
+            "totalValue": {
+                "amount": "45632.58",
+                "currency": "EUR"
+            },
+            "unitValue": {
+                "amount": "24.46",
+                "currency": "EUR"
+            },
+            "po_number": "62217481",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        },
+        {
+            "description": "Code 62217482 APPLICATOR BARREL SIZE 3 SHORTER PETALS",
+            "individualQuantity": "2534.40",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "MILL",
+            "totalValue": {
+                "amount": "70963.20",
+                "currency": "EUR"
+            },
+            "unitValue": {
+                "amount": "28.00",
+                "currency": "EUR"
+            },
+            "po_number": "62217482",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        },
+        {
+            "description": "Code 62217483 APPLICATOR PLUNGER NEW",
+            "individualQuantity": "4320.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "MILL",
+            "totalValue": {
+                "amount": "56030.40",
+                "currency": "EUR"
+            },
+            "unitValue": {
+                "amount": "12.97",
+                "currency": "EUR"
+            },
+            "po_number": "62217483",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        }
+    ],
+    "paymentTerms": "120 DIAS NETOS FECHA FACTURA",
+    "incoterm": "EXW"
+}

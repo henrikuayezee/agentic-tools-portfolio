@@ -1,0 +1,17 @@
+{
+    "reference": str,
+    "pedimentoNumber": str,
+    "operationType": str,
+    "pedimentoKey": str,
+    "originDestination": int,
+    "grossWeight": str,
+    "customsSection": str,
+    "acceptanceCodeNumber": str,
+    "modeOfTransport": int,
+
+    "oceanTransport": {
+        "idNumbers": list[str],
+        "sealNumbers": list[str],
+        "containerNumbers": list[str]
+    }
+}

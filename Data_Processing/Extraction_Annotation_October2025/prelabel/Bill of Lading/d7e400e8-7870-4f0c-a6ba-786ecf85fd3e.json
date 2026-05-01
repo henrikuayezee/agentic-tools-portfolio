@@ -1,0 +1,98 @@
+{
+    "airWaybillNumber": str,
+    "houseAirWaybillNumber": str,
+
+    "shipper": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "issuer": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "airCarrier": str,
+    "airportOfDeparture": str,
+    "airportOfFinalDestination": str,
+    "firstFlightDate": str,
+    "issueDate": str,
+    "incoterms": str,
+
+    "items": [
+        {
+            "description": str,
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

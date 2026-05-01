@@ -1,0 +1,15 @@
+{
+    "integrationNumber": "134660079",
+    "patente": "3191",
+    "dateOfEmission": "2025-09-17 14:38:38",
+    "customsSection": "370",
+    "originalChain": "||370|3191|1|5004006-COVE257QMPKS3|134660079|C456BNB|MTF010|2025-09-17 14:37:45||",
+    "fiscalFolioCFDI": "",
+
+    "cargoUnits": [
+        {
+            "cargoUnitIdentifier": "MTF010",
+            "lockNumbers": ""
+        }
+    ]
+}

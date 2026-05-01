@@ -1,0 +1,28 @@
+{
+  "documentType": "Purchase Order",
+  "supplier": {
+    "name": "str",
+    "address": "str",
+    "taxId": "str",
+    "contacts": "list[dict[str, str]]"
+  },
+  "buyer": {
+    "name": "str",
+    "address": "str",
+    "taxId": "str",
+    "contacts": "list[dict[str, str]]"
+  },
+  "purchaseOrderNumber": "str",
+  "orderDate": "str",
+  "deliveryDate": "str",
+  "paymentTerms": "str",
+  "currency": "str",
+  "items": [],
+  "subtotal": "str",
+  "tax": "str",
+  "total": "str",
+  "shippingAddress": "str",
+  "billingAddress": "str",
+  "specialInstructions": "str",
+  "approvals": "list[dict[str, str]]"
+}

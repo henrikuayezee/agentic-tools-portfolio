@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(for i in {1..200})",
+      "Bash(do cp \"907822238040_2025-09-08-14-17-08-411.db\" \"copies/907822238040_2025-09-08-14-17-08-411_copy_$i.db\")",
+      "Bash(done)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>19894</id>
+      <size>5</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2025-10-10 08:19:43.424450+00:00</created>
+      <updated>2025-10-27 16:42:44.752887+00:00</updated>
+      <subset>default</subset>
+      <start_frame>430</start_frame>
+      <stop_frame>434</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>19895</id>
+          <start>430</start>
+          <stop>434</stop>
+          <url>https://cvat.ayadata.ai/api/jobs/19894</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>kevin.a</username>
+        <email>kevin.a@ayadata.ai</email>
+      </owner>
+      <assignee>
+        <username>JoyNjonge</username>
+        <email>njerijoy555@gmail.com</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>Person</name>
+          <color>#c06060</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Car</name>
+          <color>#2080c0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bicycle</name>
+          <color>#004040</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Motorcycle</name>
+          <color>#80a0a0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Other</name>
+          <color>#51b90a</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bird</name>
+          <color>#ff355e</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>4 Wheeled Vehicle</name>
+          <color>#cfc146</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>2 Wheeled Vehicle</name>
+          <color>#06e8a7</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bottle</name>
+          <color>#a00000</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Boat</name>
+          <color>#4040c0</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sky</name>
+          <color>#33ddff</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sea</name>
+          <color>#fafa37</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Vegetation</name>
+          <color>#24b353</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Land</name>
+          <color>#cc9933</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Others</name>
+          <color>#ff355e</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid Yellow Line</name>
+          <color>#5e2915</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Stop Line</name>
+          <color>#86d67b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid White Line</name>
+          <color>#ed741b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Dotted White Line</name>
+          <color>#1edaa3</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Zebra Crossing</name>
+          <color>#bc4309</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Eye</name>
+          <color>#fe4df2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Eye</name>
+          <color>#17b183</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ear</name>
+          <color>#8c55f2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ear</name>
+          <color>#2c4706</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Nose</name>
+          <color>#4dc8fc</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Shoulder</name>
+          <color>#0d15c4</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Shoulder</name>
+          <color>#4dc2a6</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Elbow</name>
+          <color>#a452cd</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Elbow</name>
+          <color>#623b3f</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Wrist</name>
+          <color>#1ace5a</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Wrist</name>
+          <color>#d9590c</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hand</name>
+          <color>#aef261</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hand</name>
+          <color>#401c61</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hip</name>
+          <color>#560b00</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hip</name>
+          <color>#8bb8ce</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Knee</name>
+          <color>#c38b48</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Knee</name>
+          <color>#ca6947</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ankle</name>
+          <color>#5d791b</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ankle</name>
+          <color>#ec8fa0</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2025-10-29 14:45:40.896073+00:00</dumped>
+  </meta>
+  <image id="430" name="88_akshay-chauhan-uMx6jgmnR2s-unsplash.jpg" width="4032" height="3024">
+    <box label="Person" source="manual" occluded="0" xtl="2892.60" ytl="1708.77" xbr="2979.81" ybr="1960.10" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1772.65" ytl="1746.20" xbr="1807.38" ybr="1809.65" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1608.87" ytl="1739.68" xbr="1635.19" ybr="1816.39" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1537.80" ytl="1725.67" xbr="1596.55" ybr="1936.96" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2184.81" ytl="1737.07" xbr="2249.87" ybr="1789.05" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2067.04" ytl="1743.40" xbr="2131.23" ybr="1792.76" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="1597.63" ytl="1759.88" xbr="1794.66" ybr="1868.92" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="1342.70" ytl="1772.25" xbr="1610.79" ybr="1909.49" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="1185.15" ytl="1763.60" xbr="1461.52" ybr="1907.98" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2781.61" ytl="1730.56" xbr="3591.76" ybr="2086.25" z_order="0">
+    </box>
+    <box label="Bicycle" source="manual" occluded="0" xtl="900.60" ytl="1839.80" xbr="1019.76" ybr="1942.70" z_order="0">
+    </box>
+    <box label="Bicycle" source="manual" occluded="0" xtl="925.91" ytl="1754.05" xbr="1001.72" ybr="1943.56" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2125.96" ytl="1723.70" xbr="2190.70" ybr="1942.03" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2284.37" ytl="1720.20" xbr="2344.50" ybr="1879.91" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2320.23" ytl="1714.68" xbr="2399.60" ybr="1972.70" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2509.50" ytl="1719.40" xbr="2596.10" ybr="1977.15" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2690.63" ytl="1662.50" xbr="4032.00" ybr="3024.00" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1025.69" ytl="1758.06" xbr="1073.29" ybr="1883.54" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="924.89" ytl="1756.33" xbr="1021.50" ybr="1944.81" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1523.88" ytl="1599.79" xbr="1529.46" ybr="1630.49" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2410.90" ytl="1732.10" xbr="2480.67" ybr="1947.40" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1792.57" ytl="1732.34" xbr="1862.11" ybr="1915.16" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1411.12" ytl="1750.60" xbr="1460.97" ybr="1936.70" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2404.41" ytl="1731.20" xbr="2420.30" ybr="1775.90" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="0.00" ytl="1709.17" xbr="1239.20" ybr="3024.00" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2611.19" ytl="988.06" xbr="2703.10" ybr="1233.06" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1890.20" ytl="1352.70" xbr="1948.10" ybr="1480.00" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1197.74" ytl="1393.15" xbr="1251.34" ybr="1510.64" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2297.58" ytl="1622.23" xbr="2314.90" ybr="1661.76" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2136.33" ytl="1648.28" xbr="2150.99" ybr="1675.35" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2063.80" ytl="1623.16" xbr="2079.97" ybr="1660.01" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1524.29" ytl="1597.29" xbr="2496.84" ybr="3024.00" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1047.56" ytl="1810.22" xbr="1075.60" ybr="1838.81" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1791.68" ytl="1811.95" xbr="1824.17" ybr="1843.14" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1800.06" ytl="1832.75" xbr="1836.51" ybr="1867.83" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2137.68" ytl="1811.54" xbr="2181.71" ybr="1857.41" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2894.39" ytl="1757.75" xbr="2925.52" ybr="1827.24" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1697.91" ytl="2091.83" xbr="2233.61" ybr="2920.64" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2388.73" ytl="1732.90" xbr="2407.12" ybr="1780.30" z_order="0">
+    </box>
+  </image>
+  <image id="431" name="88_aldin-nasrun-IPwKl2lSyyk-unsplash.jpg" width="6000" height="4000">
+    <box label="Person" source="manual" occluded="0" xtl="2284.94" ytl="1851.99" xbr="3143.18" ybr="3767.70" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1386.86" ytl="1800.70" xbr="2237.43" ybr="4000.00" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="145.50" ytl="1877.29" xbr="1264.25" ybr="4038.33" rotation="359.80" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1146.30" ytl="822.83" xbr="1369.55" ybr="1383.78" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1425.65" ytl="2765.24" xbr="1605.29" ybr="3039.83" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="4668.37" ytl="2525.18" xbr="4967.56" ybr="2847.98" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="4310.99" ytl="2005.63" xbr="4516.29" ybr="2542.41" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="4384.76" ytl="2141.21" xbr="4513.68" ybr="2315.51" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="0.00" ytl="2001.37" xbr="96.84" ybr="2325.62" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="133.97" ytl="1941.96" xbr="286.19" ybr="2336.75" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="40.53" ytl="2060.28" xbr="285.57" ybr="2570.16" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="59.09" ytl="2097.40" xbr="271.96" ybr="2570.16" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2087.44" ytl="2159.50" xbr="2338.73" ybr="2610.04" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2176.07" ytl="1948.80" xbr="2331.28" ybr="2517.90" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2257.37" ytl="1974.67" xbr="2434.75" ybr="2521.59" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2316.50" ytl="1999.90" xbr="2479.09" ybr="2480.94" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1421.03" ytl="2080.97" xbr="1565.77" ybr="2518.30" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2997.75" ytl="1905.40" xbr="3244.11" ybr="2715.36" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3543.16" ytl="2080.20" xbr="4004.30" ybr="3233.18" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="4591.50" ytl="2058.89" xbr="5679.58" ybr="4000.00" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="4484.18" ytl="1806.01" xbr="5242.80" ybr="3897.97" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3549.31" ytl="1913.29" xbr="4806.01" ybr="4000.00" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2966.93" ytl="2035.90" xbr="3625.94" ybr="3790.69" rotation="0.20" z_order="0">
+    </box>
+  </image>
+  <image id="432" name="88_alexandre-debieve-VnnC38meOKo-unsplash.jpg" width="2000" height="3000">
+    <box label="Other" source="manual" occluded="0" xtl="1098.65" ytl="1620.94" xbr="1120.44" ybr="1664.14" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1276.76" ytl="1777.74" xbr="1311.23" ybr="1838.62" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="619.09" ytl="1625.01" xbr="636.79" ybr="1665.38" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1154.11" ytl="1811.76" xbr="1187.23" ybr="1871.74" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1637.00" ytl="1249.12" xbr="1782.56" ybr="1448.94" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="76.31" ytl="1456.98" xbr="90.34" ybr="1502.14" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1299.27" ytl="1640.81" xbr="1334.64" ybr="1748.24" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1277.79" ytl="1615.30" xbr="1315.84" ybr="1747.35" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1240.00" ytl="1615.97" xbr="1282.49" ybr="1744.90" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1094.71" ytl="1599.18" xbr="1157.83" ybr="1740.63" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1276.19" ytl="1642.96" xbr="1476.68" ybr="1999.83" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1510.19" ytl="1696.36" xbr="1536.60" ybr="1730.38" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1222.98" ytl="1434.21" xbr="1260.95" ybr="1479.77" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1494.06" ytl="1617.34" xbr="1569.92" ybr="1742.69" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1766.57" ytl="1606.10" xbr="1805.82" ybr="1725.29" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1176.00" ytl="1697.13" xbr="1336.40" ybr="2060.70" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1093.10" ytl="1652.34" xbr="1232.11" ybr="2041.30" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="980.80" ytl="1648.33" xbr="1111.82" ybr="1985.20" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="535.70" ytl="1604.22" xbr="760.30" ybr="2057.40" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="609.25" ytl="1642.99" xbr="688.10" ybr="2003.90" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="630.21" ytl="1599.27" xbr="669.15" ybr="1734.01" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="0.00" ytl="1588.63" xbr="406.11" ybr="1856.88" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1279.16" ytl="1645.93" xbr="1300.16" ybr="1675.98" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1231.23" ytl="1639.98" xbr="1254.83" ybr="1678.83" z_order="0">
+    </box>
+  </image>
+  <image id="433" name="88_cecelia-chang-hc90-zsemj4-unsplash.jpg" width="3130" height="2075">
+    <box label="Person" source="manual" occluded="0" xtl="454.63" ytl="1444.86" xbr="523.64" ybr="1608.57" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="3066.51" ytl="1430.12" xbr="3094.38" ybr="1455.75" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2983.66" ytl="1448.66" xbr="3044.22" ybr="1502.57" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="3008.18" ytl="1418.23" xbr="3053.51" ybr="1465.78" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="3008.18" ytl="1442.34" xbr="3054.62" ybr="1481.76" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2927.93" ytl="1431.60" xbr="2982.92" ybr="1472.10" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2818.70" ytl="1398.54" xbr="2926.07" ybr="1549.01" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2738.97" ytl="1435.44" xbr="2847.63" ybr="1567.10" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2621.06" ytl="1360.60" xbr="2811.52" ybr="1588.51" z_order="0">
+    </box>
+    <box label="Car" source="manual" occluded="0" xtl="2564.29" ytl="1454.01" xbr="2733.35" ybr="1622.53" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2407.81" ytl="949.82" xbr="2477.14" ybr="1015.95" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2407.68" ytl="1037.33" xbr="2478.94" ybr="1104.74" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2391.31" ytl="1197.19" xbr="2434.96" ybr="1280.01" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2648.72" ytl="1323.68" xbr="2670.65" ybr="1346.13" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2913.96" ytl="1364.30" xbr="2931.83" ybr="1379.13" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2913.77" ytl="1345.38" xbr="2930.11" ybr="1359.78" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2882.57" ytl="1385.80" xbr="2898.08" ybr="1398.30" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2981.11" ytl="1320.87" xbr="2994.01" ybr="1349.51" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1233.48" ytl="1164.79" xbr="1284.84" ybr="1251.46" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="723.09" ytl="807.94" xbr="805.48" ybr="961.49" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1430.04" ytl="1675.93" xbr="1547.53" ybr="1833.22" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1284.82" ytl="1678.10" xbr="1342.00" ybr="1776.27" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1508.36" ytl="1533.24" xbr="1531.37" ybr="1556.25" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1495.06" ytl="1508.99" xbr="1514.05" ybr="1551.72" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1039.55" ytl="1660.24" xbr="1095.77" ybr="1740.05" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1002.55" ytl="1661.09" xbr="1093.10" ybr="1770.36" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="943.97" ytl="1555.07" xbr="982.75" ybr="1629.97" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="879.32" ytl="1714.68" xbr="950.21" ybr="1802.06" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="87.92" ytl="1567.33" xbr="131.66" ybr="1656.94" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2024.98" ytl="1453.41" xbr="2062.22" ybr="1578.60" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1497.19" ytl="1442.50" xbr="1576.22" ybr="1656.28" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1302.59" ytl="1423.51" xbr="1472.33" ybr="1852.80" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="961.68" ytl="1427.73" xbr="1069.29" ybr="1792.71" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="788.84" ytl="1420.41" xbr="939.82" ybr="1905.20" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="689.11" ytl="1421.52" xbr="807.81" ybr="1786.50" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="609.08" ytl="1456.05" xbr="743.20" ybr="1743.41" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="553.60" ytl="1434.16" xbr="616.73" ybr="1621.41" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="112.01" ytl="1449.25" xbr="236.37" ybr="1847.52" z_order="0">
+    </box>
+    <box label="Bicycle" source="manual" occluded="0" xtl="2296.89" ytl="1505.23" xbr="2422.22" ybr="1602.86" z_order="0">
+    </box>
+    <box label="Bicycle" source="manual" occluded="0" xtl="508.02" ytl="1504.08" xbr="632.14" ybr="1633.02" z_order="0">
+    </box>
+    <box label="Bicycle" source="manual" occluded="0" xtl="40.81" ytl="1499.00" xbr="158.51" ybr="1621.52" z_order="0">
+    </box>
+    <box label="Bicycle" source="manual" occluded="0" xtl="4.43" ytl="1494.19" xbr="127.48" ybr="1621.52" z_order="0">
+    </box>
+  </image>
+  <image id="434" name="88_conrad-alexander-edJCx-EOLxY-unsplash.jpg" width="4240" height="2832">
+    <box label="Person" source="manual" occluded="0" xtl="1223.60" ytl="374.12" xbr="1460.40" ybr="797.97" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1593.87" ytl="349.80" xbr="1766.73" ybr="746.00" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1872.95" ytl="624.50" xbr="2001.95" ybr="975.21" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2412.20" ytl="605.90" xbr="2577.50" ybr="993.00" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2547.80" ytl="754.00" xbr="2685.50" ybr="1102.24" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="476.40" ytl="1398.50" xbr="674.47" ybr="1725.16" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="845.10" ytl="1366.00" xbr="1064.69" ybr="1764.71" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1705.33" ytl="396.10" xbr="1768.12" ybr="465.17" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="166.73" ytl="593.44" xbr="245.59" ybr="660.91" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2212.25" ytl="1155.29" xbr="2309.41" ybr="1233.52" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2622.05" ytl="1250.30" xbr="2740.83" ybr="1360.18" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="4104.40" ytl="858.20" xbr="4167.35" ybr="962.85" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="4058.70" ytl="1099.80" xbr="4147.73" ybr="1274.27" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3878.40" ytl="674.27" xbr="3980.67" ybr="775.77" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3895.24" ytl="646.53" xbr="3976.29" ybr="707.13" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3472.87" ytl="783.83" xbr="3544.03" ybr="880.73" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3253.99" ytl="1153.45" xbr="3366.64" ybr="1229.76" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3488.37" ytl="1358.76" xbr="3573.80" ybr="1471.41" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3294.71" ytl="1264.43" xbr="3335.08" ybr="1359.06" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3106.50" ytl="1451.60" xbr="3184.68" ybr="1558.16" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2922.90" ytl="1415.10" xbr="3005.98" ybr="1528.68" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2029.10" ytl="1134.38" xbr="2081.22" ybr="1207.99" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1556.78" ytl="1370.16" xbr="1660.20" ybr="1510.20" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1885.60" ytl="1700.31" xbr="1970.66" ybr="1844.21" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2090.60" ytl="1687.22" xbr="2217.04" ybr="1852.93" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2195.20" ytl="1804.96" xbr="2299.89" ybr="1920.50" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2410.50" ytl="1935.78" xbr="2509.40" ybr="2053.51" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="2601.50" ytl="2022.61" xbr="2717.58" ybr="2150.10" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="3065.24" ytl="2100.27" xbr="3135.30" ybr="2194.90" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="1119.80" ytl="2268.31" xbr="1185.24" ybr="2370.06" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="436.36" ytl="2150.94" xbr="585.60" ybr="2292.80" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="436.22" ytl="1861.70" xbr="549.80" ybr="1947.50" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="431.17" ytl="2231.43" xbr="591.41" ybr="2404.29" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1102.03" ytl="2086.87" xbr="1283.00" ybr="2470.61" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1154.36" ytl="2012.70" xbr="1339.68" ybr="2304.86" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="356.37" ytl="1967.00" xbr="539.51" ybr="2331.07" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="405.50" ytl="1602.20" xbr="660.57" ybr="1962.28" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1957.30" ytl="964.30" xbr="2159.13" ybr="1312.50" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2155.10" ytl="1004.76" xbr="2286.32" ybr="1337.86" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2479.01" ytl="1102.55" xbr="2645.56" ybr="1456.84" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2564.00" ytl="1141.91" xbr="2709.15" ybr="1533.70" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1664.77" ytl="1380.00" xbr="1850.09" ybr="1790.79" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1821.24" ytl="1597.80" xbr="1956.00" ybr="1967.47" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2109.30" ytl="1190.30" xbr="2285.90" ybr="1604.60" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2121.79" ytl="1626.90" xbr="2283.30" ybr="2000.41" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2210.11" ytl="1689.40" xbr="2386.75" ybr="2064.75" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2420.25" ytl="1664.28" xbr="2594.79" ybr="2096.43" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2401.70" ytl="1778.72" xbr="2566.99" ybr="2226.60" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2531.72" ytl="1846.87" xbr="2707.80" ybr="2263.07" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1447.60" ytl="1170.50" xbr="1667.45" ybr="1581.15" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2939.15" ytl="1827.20" xbr="3190.32" ybr="2238.00" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="2949.62" ytl="1311.10" xbr="3143.23" ybr="1670.20" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3127.53" ytl="1316.60" xbr="3326.37" ybr="1682.70" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3189.14" ytl="1176.97" xbr="3327.93" ybr="1497.66" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3295.34" ytl="934.08" xbr="3475.10" ybr="1285.27" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3478.29" ytl="627.06" xbr="3678.07" ybr="1013.99" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3458.30" ytl="1234.50" xbr="3702.25" ybr="1657.17" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3710.40" ytl="981.93" xbr="3877.92" ybr="1338.05" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="4098.74" ytl="1044.26" xbr="4240.00" ybr="1423.66" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="1436.70" ytl="1831.80" xbr="1624.43" ybr="2225.54" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="3896.56" ytl="535.10" xbr="4113.46" ybr="860.92" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="4133.45" ytl="743.56" xbr="4240.00" ybr="1087.38" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="978.47" ytl="1527.32" xbr="1060.61" ybr="1631.37" z_order="0">
+    </box>
+    <box label="Other" source="manual" occluded="0" xtl="550.25" ytl="1647.88" xbr="588.80" ybr="1756.53" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="0.00" ytl="713.42" xbr="99.83" ybr="1089.42" z_order="0">
+    </box>
+    <box label="Person" source="manual" occluded="0" xtl="204.60" ytl="427.50" xbr="418.10" ybr="823.10" z_order="0">
+    </box>
+  </image>
+</annotations>

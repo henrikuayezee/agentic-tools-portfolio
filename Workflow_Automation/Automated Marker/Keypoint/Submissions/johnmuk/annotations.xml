@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>19579</id>
+      <size>5</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2025-10-10 08:16:26.564532+00:00</created>
+      <updated>2025-10-27 16:42:44.752887+00:00</updated>
+      <subset>default</subset>
+      <start_frame>355</start_frame>
+      <stop_frame>359</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>19580</id>
+          <start>355</start>
+          <stop>359</stop>
+          <url>https://cvat.ayadata.ai/api/jobs/19579</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>kevin.a</username>
+        <email>kevin.a@ayadata.ai</email>
+      </owner>
+      <assignee>
+        <username>johnmuk</username>
+        <email>mukhindajohn@gmail.com</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>Person</name>
+          <color>#c06060</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Car</name>
+          <color>#2080c0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bicycle</name>
+          <color>#004040</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Motorcycle</name>
+          <color>#80a0a0</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Other</name>
+          <color>#51b90a</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bird</name>
+          <color>#ff355e</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>4 Wheeled Vehicle</name>
+          <color>#cfc146</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>2 Wheeled Vehicle</name>
+          <color>#06e8a7</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bottle</name>
+          <color>#a00000</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Boat</name>
+          <color>#4040c0</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sky</name>
+          <color>#33ddff</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sea</name>
+          <color>#fafa37</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Vegetation</name>
+          <color>#24b353</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Land</name>
+          <color>#cc9933</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Others</name>
+          <color>#ff355e</color>
+          <type>mask</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid Yellow Line</name>
+          <color>#5e2915</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Stop Line</name>
+          <color>#86d67b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Solid White Line</name>
+          <color>#ed741b</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Dotted White Line</name>
+          <color>#1edaa3</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Zebra Crossing</name>
+          <color>#bc4309</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Eye</name>
+          <color>#fe4df2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Eye</name>
+          <color>#17b183</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ear</name>
+          <color>#8c55f2</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ear</name>
+          <color>#2c4706</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Nose</name>
+          <color>#4dc8fc</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Shoulder</name>
+          <color>#0d15c4</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Shoulder</name>
+          <color>#4dc2a6</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Elbow</name>
+          <color>#a452cd</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Elbow</name>
+          <color>#623b3f</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Wrist</name>
+          <color>#1ace5a</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Wrist</name>
+          <color>#d9590c</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hand</name>
+          <color>#aef261</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hand</name>
+          <color>#401c61</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Hip</name>
+          <color>#560b00</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Hip</name>
+          <color>#8bb8ce</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Knee</name>
+          <color>#c38b48</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Knee</name>
+          <color>#ca6947</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Left Ankle</name>
+          <color>#5d791b</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Right Ankle</name>
+          <color>#ec8fa0</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2025-10-29 16:16:22.498824+00:00</dumped>
+  </meta>
+  <image id="355" name="74_pexels-cliff-booth-4056723.jpg" width="6000" height="4004">
+    <points label="Nose" source="manual" occluded="0" points="4726.02,1227.88;1834.24,1491.51" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="1249.30,1713.96;3852.72,1491.51" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="2015.49,1738.67;4857.84,1499.75" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="1595.32,1466.80;4338.80,1137.25" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="3646.75,2027.03" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="3218.40,2296.58;3712.22,1819.22;5111.40,1317.16" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="3547.89,2801.46" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="1175.15,2109.42" z_order="0">
+    </points>
+  </image>
+  <image id="356" name="74_pexels-mark-milbert-67886347-8492213.jpg" width="6000" height="4000">
+    <points label="Left Shoulder" source="manual" occluded="0" points="3004.40,955.02;4164.90,1029.09;5539.38,502.35;1111.40,527.04" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="782.18,880.95;3778.07,1522.92;5037.33,971.48" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="3317.16,1572.30" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="1020.86,1152.55;2765.72,1736.91;4230.74,1769.84;5531.15,1325.39" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="4247.20,1547.61;5605.23,1012.63;1127.86,880.95" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="741.03,502.35" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="3703.99,987.94;5111.40,494.12" z_order="0">
+    </points>
+  </image>
+  <image id="357" name="74_pexels-pixabay-163209.jpg" width="1939" height="2907">
+    <points label="Left Eye" source="manual" occluded="0" points="1173.09,577.33" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="897.94,1839.42" z_order="0">
+    </points>
+    <points label="Right Hand" source="manual" occluded="0" points="527.09,924.26" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="1059.44,577.33" z_order="0">
+    </points>
+    <points label="Right Ankle" source="manual" occluded="0" points="551.01,2353.83" z_order="0">
+    </points>
+    <points label="Left Ankle" source="manual" occluded="0" points="915.88,2174.39" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="1268.79,1522.41" z_order="0">
+    </points>
+  </image>
+  <image id="358" name="74_pexels-pixabay-163401.jpg" width="2007" height="1338">
+    <points label="Right Hand" source="manual" occluded="0" points="166.57,658.00" z_order="0">
+    </points>
+    <points label="Left Knee" source="manual" occluded="0" points="802.53,1104.00;1229.26,1126.02" z_order="0">
+    </points>
+    <points label="Right Knee" source="manual" occluded="0" points="384.07,996.63" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="1598.18,787.39;893.39,658.00" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="587.79,542.37" z_order="0">
+    </points>
+    <points label="Right Ear" source="manual" occluded="0" points="775.00,512.08" z_order="0">
+    </points>
+  </image>
+  <image id="359" name="74_pexels-tima-miroshnichenko-5184728.jpg" width="2491" height="3736">
+    <points label="Right Elbow" source="manual" occluded="0" points="769.12,1252.65" z_order="0">
+    </points>
+    <points label="Right Eye" source="manual" occluded="0" points="1299.54,468.55" z_order="0">
+    </points>
+    <points label="Left Eye" source="manual" occluded="0" points="1422.53,430.11" z_order="0">
+    </points>
+    <points label="Left Wrist" source="manual" occluded="0" points="1845.33,1767.69" z_order="0">
+    </points>
+    <points label="Right Wrist" source="manual" occluded="0" points="1038.17,1291.08" z_order="0">
+    </points>
+    <points label="Left Shoulder" source="manual" occluded="0" points="1653.15,829.85" z_order="0">
+    </points>
+    <points label="Right Shoulder" source="manual" occluded="0" points="930.55,722.23" z_order="0">
+    </points>
+    <points label="Left Hip" source="manual" occluded="0" points="1576.28,1583.20" z_order="0">
+    </points>
+  </image>
+</annotations>

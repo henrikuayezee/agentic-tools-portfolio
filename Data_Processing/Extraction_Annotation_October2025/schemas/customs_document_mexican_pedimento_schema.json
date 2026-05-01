@@ -1,0 +1,1215 @@
+{
+  "$defs": {
+    "Address": {
+      "properties": {
+        "street": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Street"
+        },
+        "city": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "City"
+        },
+        "country": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "ISO 3166-1 Alpha-2 code.",
+          "extra": {
+            "field_type": "Country Code"
+          },
+          "title": "Country"
+        },
+        "state": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "State"
+        },
+        "postalCode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Postalcode"
+        },
+        "rawAddress": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rawaddress"
+        }
+      },
+      "title": "Address",
+      "type": "object"
+    },
+    "CommercialConnection": {
+      "enum": [
+        0,
+        1,
+        2
+      ],
+      "title": "CommercialConnection",
+      "type": "integer"
+    },
+    "Currencies": {
+      "enum": [
+        "USD",
+        "MXN",
+        "EUR",
+        "GBP",
+        "CAD"
+      ],
+      "title": "Currencies",
+      "type": "string"
+    },
+    "EvaluationMethod": {
+      "enum": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": "EvaluationMethod",
+      "type": "integer"
+    },
+    "ImporterOrExporter": {
+      "properties": {
+        "rfc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rfc"
+        },
+        "curp": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Curp"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "address": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Address"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "ImporterOrExporter",
+      "type": "object"
+    },
+    "MaritimeTransport": {
+      "properties": {
+        "idNumbers": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "B/Waybill Number",
+            "is_id": true
+          },
+          "title": "Idnumbers"
+        },
+        "sealNumbers": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Seal Number",
+            "is_id": true
+          },
+          "title": "Sealnumbers"
+        },
+        "containerNumbers": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Container Number",
+            "is_id": true
+          },
+          "title": "Containernumbers"
+        }
+      },
+      "title": "MaritimeTransport",
+      "type": "object"
+    },
+    "ModeOfTransport": {
+      "properties": {
+        "entryOrExit": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PedimentoModeOfTransport"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "customsArrival": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PedimentoModeOfTransport"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "customsExit": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PedimentoModeOfTransport"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "ModeOfTransport",
+      "type": "object"
+    },
+    "PartidaArancelaria": {
+      "properties": {
+        "section": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section"
+        },
+        "tariffFraction": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Fracci\u00f3n Arancelaria (spanish)",
+          "title": "Tarifffraction"
+        },
+        "subnumber": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Subnumber"
+        },
+        "connections": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CommercialConnection"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "evaluationMethodMode": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EvaluationMethod"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "unitOfMeasure": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UnitOfMeasure"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantity"
+        },
+        "price": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price"
+        },
+        "producerCountryCode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Producercountrycode"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "valueForCustoms": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valueforcustoms"
+        },
+        "commercialValue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Commercialvalue"
+        },
+        "unitPrice": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unitprice"
+        },
+        "otherObservations": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "OBSERVACIONES A NIVEL PARTIDA",
+          "title": "Otherobservations"
+        }
+      },
+      "title": "PartidaArancelaria",
+      "type": "object"
+    },
+    "PedimentoCustomsRegime": {
+      "enum": [
+        "IMD",
+        "EXD",
+        "ITR",
+        "ITE",
+        "ETR",
+        "ETE",
+        "DFI",
+        "RFE",
+        "TRA",
+        "RFS"
+      ],
+      "title": "PedimentoCustomsRegime",
+      "type": "string"
+    },
+    "PedimentoCustomsSection": {
+      "enum": [
+        "010",
+        "012",
+        "020",
+        "050",
+        "051",
+        "060",
+        "063",
+        "070",
+        "071",
+        "072",
+        "073",
+        "074",
+        "080",
+        "110",
+        "120",
+        "140",
+        "142",
+        "144",
+        "147",
+        "14",
+        "160",
+        "161",
+        "170",
+        "171",
+        "172",
+        "17",
+        "180",
+        "183",
+        "190",
+        "192",
+        "193",
+        "200",
+        "202",
+        "220",
+        "230",
+        "231",
+        "232",
+        "233",
+        "234",
+        "240",
+        "24",
+        "250",
+        "260",
+        "270",
+        "271",
+        "27",
+        "280",
+        "282",
+        "300",
+        "302",
+        "304",
+        "305",
+        "306",
+        "307",
+        "310",
+        "313",
+        "330",
+        "340",
+        "342",
+        "370",
+        "372",
+        "376",
+        "37",
+        "373",
+        "374",
+        "377",
+        "378",
+        "380",
+        "390",
+        "391",
+        "392",
+        "400",
+        "402",
+        "40",
+        "420",
+        "421",
+        "430",
+        "432",
+        "440",
+        "460",
+        "462",
+        "463",
+        "461",
+        "470",
+        "471",
+        "472",
+        "480",
+        "481",
+        "484",
+        "500",
+        "501",
+        "510",
+        "511",
+        "520",
+        "521",
+        "523",
+        "524",
+        "525",
+        "530",
+        "532",
+        "533",
+        "640",
+        "647",
+        "650",
+        "651",
+        "670",
+        "672",
+        "730",
+        "731",
+        "733",
+        "732",
+        "734",
+        "735",
+        "750",
+        "751",
+        "754",
+        "800",
+        "810",
+        "820",
+        "830",
+        "840",
+        "841",
+        "842",
+        "850"
+      ],
+      "title": "PedimentoCustomsSection",
+      "type": "string"
+    },
+    "PedimentoDestinationOrigin": {
+      "enum": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": "PedimentoDestinationOrigin",
+      "type": "integer"
+    },
+    "PedimentoIncoterm": {
+      "enum": [
+        "CFR",
+        "CIF",
+        "CPT",
+        "CIP",
+        "DAP",
+        "DDP",
+        "DPU",
+        "EXW",
+        "FCA",
+        "FAS",
+        "FOB"
+      ],
+      "title": "PedimentoIncoterm",
+      "type": "string"
+    },
+    "PedimentoInvoice": {
+      "properties": {
+        "invoiceId": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Invoice Number",
+            "is_id": true
+          },
+          "title": "Invoiceid"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "incoterm": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PedimentoIncoterm"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Currencies"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Currency"
+        },
+        "valueOfInvoice": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valueofinvoice"
+        },
+        "exchangeRate": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Exchangerate"
+        },
+        "valueInUsd": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valueinusd"
+        }
+      },
+      "title": "PedimentoInvoice",
+      "type": "object"
+    },
+    "PedimentoKeys": {
+      "description": "R\u00c9GIMEN DEFINITIVO (Definite Regime)",
+      "enum": [
+        "A1",
+        "A3",
+        "C1",
+        "D1",
+        "GC",
+        "K1",
+        "L1",
+        "P1",
+        "S2",
+        "T1",
+        "VF",
+        "VU",
+        "G9",
+        "V1",
+        "V2",
+        "V5",
+        "V6",
+        "V7",
+        "V9",
+        "VD",
+        "AD",
+        "AJ",
+        "BA",
+        "BB",
+        "BC",
+        "BD",
+        "BE",
+        "BF",
+        "BH",
+        "BI",
+        "BM",
+        "BO",
+        "BP",
+        "BR",
+        "H1",
+        "H8",
+        "I1",
+        "F4",
+        "F5",
+        "IN",
+        "AF",
+        "RT",
+        "A4",
+        "E1",
+        "E2",
+        "G1",
+        "C3",
+        "K2",
+        "A5",
+        "E3",
+        "E4",
+        "G2",
+        "K3",
+        "F2",
+        "F3",
+        "V3",
+        "V4",
+        "F8",
+        "F9",
+        "G6",
+        "G7",
+        "V8",
+        "M1",
+        "M2",
+        "J3",
+        "G8",
+        "M3",
+        "M4",
+        "M5",
+        "J4",
+        "T3",
+        "T6",
+        "T7",
+        "T9",
+        "R1",
+        "CT"
+      ],
+      "title": "PedimentoKeys",
+      "type": "string"
+    },
+    "PedimentoModeOfTransport": {
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        98,
+        99
+      ],
+      "title": "PedimentoModeOfTransport",
+      "type": "integer"
+    },
+    "PedimentoOperationType": {
+      "enum": [
+        "IMP",
+        "EXP",
+        "TRA"
+      ],
+      "title": "PedimentoOperationType",
+      "type": "string"
+    },
+    "RoadTransport": {
+      "properties": {
+        "identificationNumber": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "B/Waybill Number",
+            "is_id": true
+          },
+          "title": "Identificationnumber"
+        },
+        "country": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Country"
+        },
+        "sealNumber": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "extra": {
+            "field_type": "Seal Number",
+            "is_id": true
+          },
+          "title": "Sealnumber"
+        }
+      },
+      "title": "RoadTransport",
+      "type": "object"
+    },
+    "SupplierOrBuyer": {
+      "properties": {
+        "fiscalId": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fiscalid"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "address": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Address"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "vinculation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Vinculation"
+        },
+        "invoices": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/PedimentoInvoice"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Invoices"
+        }
+      },
+      "title": "SupplierOrBuyer",
+      "type": "object"
+    },
+    "UnitOfMeasure": {
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": "UnitOfMeasure",
+      "type": "integer"
+    }
+  },
+  "properties": {
+    "reference": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "is_id": true
+      },
+      "title": "Reference"
+    },
+    "pedimentoNumber": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "field_type": "Pedimento Number",
+        "is_id": true
+      },
+      "title": "Pedimentonumber"
+    },
+    "operationType": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoOperationType"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "pedimentoKey": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoKeys"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "regime": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoCustomsRegime"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "originDestination": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoDestinationOrigin"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "exchangeRate": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Exchangerate"
+    },
+    "grossWeight": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Grossweight"
+    },
+    "customsSection": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PedimentoCustomsSection"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "modeOfTransport": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ModeOfTransport"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "valueInDollars": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Valueindollars"
+    },
+    "valueForCustoms": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Valueforcustoms"
+    },
+    "pricePaid": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pricepaid"
+    },
+    "importerOrExporter": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ImporterOrExporter"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "acceptanceCodeNumber": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "extra": {
+        "is_id": true
+      },
+      "title": "Acceptancecodenumber"
+    },
+    "supplierOrBuyer": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/SupplierOrBuyer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "oceanTransport": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MaritimeTransport"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "roadTransport": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/RoadTransport"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "items": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/PartidaArancelaria"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Partida Arancelaria",
+      "title": "Items"
+    }
+  },
+  "title": "MexicanPedimentoSchema",
+  "type": "object"
+}

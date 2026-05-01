@@ -1,0 +1,132 @@
+{
+    "folioFiscal": "051ce63f-4547-4356-84d6-5241088fe621",
+    "cartaPorteId": "CCC3fdd1-1427-428b-812b-2e618fc6c78f",
+    "dateOfIssue": "2025-10-06 06:05:37",
+
+    "sender": {
+        "name": "FEMA",
+        "address": {
+            "street": "CARR AEROP- PIEDRAS NEGRA KM .44 SN",
+            "city": "Nuevo Laredo",
+            "country": "MX",
+            "state": "TAM",
+            "postalCode": "88298",
+            "rawAddress": "Calle CARR AEROP- PIEDRAS NEGRA KM .44 SN Nuevo Laredo, TAM, MEX"
+        },
+        "taxId": "TCF000810DZ0",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrier": {
+        "name": "TRANSPORTES DE CARGA FEMA",
+        "address": {
+            "street": "Carr. a Piedras Negras Km 0.440",
+            "city": "LA CONCORDIA",
+            "country": "MX",
+            "state": "Tamps",
+            "postalCode": "88298",
+            "rawAddress": "Carr. a Piedras Negras Km 0.440, LA CONCORDIA 88298, Tamps."
+        },
+        "taxId": "TCF000810DZ0",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierAddress": {
+        "street": "Carr. a Piedras Negras Km 0.440",
+        "city": "LA CONCORDIA",
+        "country": "MX",
+        "state": "Tamps",
+        "postalCode": "88298",
+        "rawAddress": "Carr. a Piedras Negras Km 0.440, LA CONCORDIA 88298, Tamps."
+    },
+
+    "originAddress": {
+        "street": "CARR AEROP- PIEDRAS NEGRA KM .44 SN",
+        "city": "Nuevo Laredo",
+        "country": "MX",
+        "state": "TAM",
+        "postalCode": "88298",
+        "rawAddress": "Calle CARR AEROP- PIEDRAS NEGRA KM .44 SN Nuevo Laredo, TAM, MEX"
+    },
+
+    "receiver": {
+        "name": "HERNANDEZ WODUL",
+        "address": {
+            "street": "Calle X EL 59",
+            "city": "Laredo",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "78045",
+            "rawAddress": "Calle X EL 59 Laredo, Web County, TX, USA"
+        },
+        "taxId": "XEXX010101000",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "destinationAddress": {
+        "street": "Calle X EL 59",
+        "city": "Laredo",
+        "country": "US",
+        "state": "TX",
+        "postalCode": "78045",
+        "rawAddress": "Calle X EL 59 Laredo, Web County, TX, USA"
+    },
+
+    "vehicleLicensePlate": "55EM3K",
+    "trailerLicensePlates": ["70UK6J"],
+    "trailerNumbers": ["FEMA 51673"],
+    "dateOfExit": "2025-10-06 06:05:37",
+    "dateOfArrival": "2025-10-06 10:37:00",
+    "mexicanPedimentoNumber": str,
+    "containerNumbers": list[str],
+    "purchaseOrderNumber": str,
+    "otherReferences": ["123321654"],
+    "vehicleConfiguration": "T3S2",
+    "vehicleModelYear": "2009",
+    "sctPermitNumber": "TPAF11 2858TCF11092012133901541",
+    "operatorName": "JORGE ALBERTO DIAZ CHACON",
+    "operatorLicense": "TAMP217586",
+    "insuranceCompany": "AXA",
+    "insurancePolicyNumber": "150296414500",
+    "totalDistanceKm": "50",
+
+    "items": [
+        {
+            "description": "HIGIENICO ESTANDAR F",
+            "individualQuantity": str,
+            "packagedQuantity": "18.00",
+            "packageType": "Pallet",
+            "unitKey": "XPX",
+            "unitType": str,
+            "weight": "19236.000",
+            "weightUnitOfMeasure": "kg",
+            "customsKey": "14111704",
+            "isHazardousMaterial": bool,
+            "mexicanPedimentoNumber": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            }
+        }
+    ],
+
+    "totalWeight": "19236.000",
+    "weightUnitOfMeasure": "kg",
+
+    "totalLogisticsValue": {
+        "amount": "0.00",
+        "currency": "XXX"
+    }
+}

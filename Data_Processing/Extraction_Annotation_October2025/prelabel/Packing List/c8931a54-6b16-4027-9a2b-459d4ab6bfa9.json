@@ -1,0 +1,96 @@
+{
+    "packingListNumber": str,
+    "packingListDate": str,
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": "Cuautitlan, Edo. Mex.",
+        "address": {
+            "street": str,
+            "city": "Cuautitlan",
+            "country": "MX",
+            "state": "Edo. Mex.",
+            "postalCode": str,
+            "rawAddress": "Cuautitlan, Edo. Mex."
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "ADHESIVO",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "30040",
+            "packagedNetWeight": str,
+            "containerNumber": "GAOU7481866",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": {"BL": "245812740", "Origen": "Manzanillo", "Operador": "RUDY ALBERTO TIRADO", "Placas": "22AX9X"}
+        }
+    ],
+
+    "totalGrossWeight": str,
+    "totalNetWeight": str,
+    "weightUnitOfMeasure": "KG",
+    "sealNumbers": list[str],
+    "billOfLadingNumber": "245812740",
+    "portOfLoading": "Manzanillo",
+    "portOfDischarge": "Cuautitlan, Edo. Mex.",
+    "vesselName": str,
+    "oceanOperator": str
+}

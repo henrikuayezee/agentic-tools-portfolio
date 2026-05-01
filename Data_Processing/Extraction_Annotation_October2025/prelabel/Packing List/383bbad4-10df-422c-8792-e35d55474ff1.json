@@ -1,0 +1,96 @@
+{
+    "packingListNumber": "55661737",
+    "packingListDate": "2025-10-07 00:00:00",
+
+    "seller": {
+        "name": "Kimberly-Clark Global Sales LLC",
+        "address": {
+            "street": "2300 Winchester Road",
+            "city": "Neenah",
+            "country": "US",
+            "state": "WI",
+            "postalCode": "54956",
+            "rawAddress": "2300 Winchester Road, Neenah, WI 54956 USA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY-CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "CARR MTY SALTILLO KM 21.4",
+            "city": "RAMOS ARIZPE",
+            "country": "MX",
+            "state": str,
+            "postalCode": "25900",
+            "rawAddress": "RAMOS ARIZPE MILL, CARR MTY SALTILLO KM 21.4, RAMOS ARIZPE 25900, Mexico"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": "RAMOS ARIZPE MILL",
+        "address": {
+            "street": "CARR MTY SALTILLO KM 21.4",
+            "city": "RAMOS ARIZPE",
+            "country": "MX",
+            "state": str,
+            "postalCode": "25900",
+            "rawAddress": "RAMOS ARIZPE MILL, CARR MTY SALTILLO KM 21.4, RAMOS ARIZPE 25900, Mexico"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "WDD,NIRVANA,EXTERNAL,AIRLAID,FC 6 ROLLS",
+            "individualQuantity": "156.000",
+            "packagedQuantity": "156.000",
+            "packageType": "MSY",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "9362.467",
+            "packagedNetWeight": "9269.770",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X174859-5",
+            "invoiceNumber": str,
+            "identificationNumbers": {"DeliveryNumber": "837115451", "OrderNumber": "4300238606", "KCStockNumber": "0070437373"}
+        }
+    ],
+
+    "totalGrossWeight": "9362.467",
+    "totalNetWeight": "9269.770",
+    "weightUnitOfMeasure": "KG",
+    "sealNumbers": ["8892451"],
+    "billOfLadingNumber": str,
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": "HMKD 802813",
+    "oceanOperator": str
+}

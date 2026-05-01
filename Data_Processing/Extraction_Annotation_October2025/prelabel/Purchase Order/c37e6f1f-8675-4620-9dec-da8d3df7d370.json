@@ -1,0 +1,72 @@
+{
+    "purchaseOrderNumber": "N179560",
+    "purchaseOrderDate": "2025-10-03 00:00:00",
+    "totalValue": {
+        "amount": "182688.31",
+        "currency": "DLS"
+    },
+    "seller": {
+        "name": "NOVA TRADING AND FORWARDING GROUP S.A. DE C.V.",
+        "address": {
+            "street": "CAMINO REAL DE CALACOAYA 152, 1ER PISO-OFICINA 4CALACOAYA",
+            "city": "ATIZAPAN DE ZARAGOZA",
+            "country": "MX",
+            "state": "MEXICO",
+            "postalCode": "str",
+            "rawAddress": "CAMINO REAL DE CALACOAYA 152, 1ER PISO-OFICINA 4CALACOAYA ATIZAPAN DE ZARAGOZA, MEXICO"
+        },
+        "taxId": "str",
+        "contact": {
+            "name": "str",
+            "email": "str"
+        }
+    },
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO, S.A.B. DE C.V.",
+        "address": {
+            "street": "Jaime Balmes 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Del. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8, Col. LOS MORALES POLANCO, Del. MIGUEL HIDALGO, Ciudad de México C.P. 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "SALINAS PEREZ KARLA MARIA",
+            "email": "str"
+        }
+    },
+    "items": [
+        {
+            "description": "ELASTANO HUAFON 800 DTEX NACIONAL",
+            "individualQuantity": "18144.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "157489.92",
+                "currency": "DLS"
+            },
+            "unitValue": {
+                "amount": "8.68",
+                "currency": "DLS"
+            },
+            "po_number": "3401116",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        }
+    ],
+    "paymentTerms": "60 DIAS NETOS PRESENTACION FACTURA",
+    "incoterm": "ENTREGA EN PLANTA KCM"
+}

@@ -1,0 +1,135 @@
+{
+    "purchaseOrderNumber": "179591",
+    "purchaseOrderDate": "2025-06-10 00:00:00",
+
+    "totalValue": {
+        "amount": "801,502.00",
+        "currency": "MXN"
+    },
+
+    "seller": {
+        "name": "Kimberly-Clark de México, S.A.B. de C.V.",
+        "address": {
+            "street": "Jaime Balmes 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de México",
+            "country": "MEXICO",
+            "state": "Del. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8, Col. LOS MORALES POLANCO, Del. MIGUEL HIDALGO, Ciudad de México C.P. 11510 MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+        
+        
+    
+    },
+
+    "buyer": {
+        "name": "POLIGOF MEXICO SA DE CV",
+        "address": {
+            "street": "AV. ASIA 101-A, LOGISTIK VILLA DE REYES",
+            "city": "SAN LUIS P",
+            "country": "MEXICO",
+            "state": "",
+            "postalCode": "79526",
+            "rawAddress": "AV. ASIA 101-A, LOGISTIK VILLA DE REYES, SAN LUIS P 79526 MEXICO"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "POLY 21 GSM 100 MM PANTY MAXI RESP-1 T",
+            "individualQuantity":"5,000.00 ",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "352,800.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "70.56",
+                "currency": "MXN"
+            },
+            "po_number": "179591",
+            "invoice_number": str,
+            "identificationNumbers": ["2108404"]
+        },
+        {
+            "description": "POLY IMP 190MM 18GSM MAXI UNIKA CONFORT",
+            "individualQuantity":"2,500.00",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "166,300.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "66.52",
+                "currency": "MXN"
+            },
+            "po_number": "179591",
+            "invoice_number": str,
+            "identificationNumbers":["2108450"]
+        },
+        {
+            "description": "POLY BLANCO 21 GSM 85MM RESP PANTY LARGO",
+            "individualQuantity":"2,500.00",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGS",
+            "totalValue": {
+                "amount": "171,850.00",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "68.74",
+                "currency": "MXN"
+            },
+            "po_number": "179591",
+            "invoice_number": str,
+            "identificationNumbers": ["2411684"]
+        }
+    ],
+    "paymentTerms": "60 DIAS NETOS PRESENTACION FACTURA",
+    "incoterm": "Condiciones: ENTREGA EN PLANTA KCM"
+}

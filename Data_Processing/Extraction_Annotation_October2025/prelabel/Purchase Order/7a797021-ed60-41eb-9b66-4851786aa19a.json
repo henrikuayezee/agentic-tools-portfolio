@@ -1,0 +1,77 @@
+{
+    "purchaseOrderNumber": "X179684",
+    "purchaseOrderDate": "10/07/2025",
+
+    "totalValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "seller": {
+        "name": "Kimberly-Clark Global Sales, LLC",
+        "address": {
+            "street": "400 GOODYS LANE",
+            "city": "KNOXVILLE",
+            "country": "USA",
+            "state": "TN",
+            "postalCode": "37922",
+            "rawAddress": "400 GOODYS LANE KNOXVILLE TN 37922 USA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "KIMBERLY-CLARK DE MEXICO SAB DE CV",
+        "address": {
+            "street": "RAMOS ARIZPE MILL CARR MTY SALTILLO KM 21.4",
+            "city": "COAHUILA",
+            "country": "MX",
+            "state": str,
+            "postalCode": "25900",
+            "rawAddress": "RAMOS ARIZPE MILL CARR MTY SALTILLO KM 21.4 RAMOS ARIZPE COAHUILA, MX 25900 CONSUMER:82161486"
+        },
+        "taxId": "CONSUMER:82161486",
+        "contact": {
+            "name": "KARLA SALINAS",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "70634903 16 GSM, SPUNBOND, 714 (Platinum),",
+            "individualQuantity": "900",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "MM2",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": "net 60 days",
+    "incoterm": "FCA Laredo, TX"
+}

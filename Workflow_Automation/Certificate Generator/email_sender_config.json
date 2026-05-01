@@ -1,0 +1,11 @@
+{
+  "subject": "Your Aya Data Certified Data Annotator Certificate",
+  "email_body_template": "Congratulations again on completing the Aya Data remote annotation training. \n\nYour official Aya Data Certified Data Annotator certificate is ready.\n\nKindly find the certificate attached. \n\nThis certificate is more than recognition \u2014 it means you\u2019ll be prioritized for upcoming project opportunities with Aya Data.\n\nWe\u2019re excited to see you apply your skills to future projects.\n\nBest Regards,\n\nHenry\nOperations Manager\nAya Data",
+  "delay_between_emails": 5,
+  "csv_file_path": "C:/Users/Henry/Downloads/Aya Data Certified Annotator \u2013 Name Confirmation (Responses) - Form responses 1.csv",
+  "pdf_directory": "C:/Users/Henry/Downloads/Certs",
+  "test_mode": false,
+  "test_email": "",
+  "gmail_credentials_path": "credentials.json",
+  "last_window_geometry": "1200x800+522+159"
+}

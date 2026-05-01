@@ -1,0 +1,72 @@
+{
+    "purchaseOrderNumber": "X178072",
+    "purchaseOrderDate": "2025-06-10 00:00:00",
+    "totalValue": {
+        "amount": "136000.00",
+        "currency": "DLS"
+    },
+    "seller": {
+        "name": "DRYDEN FIBRE NORTH AMERICA, LLC",
+        "address": {
+            "street": "CUTTERMILL ROAD 80",
+            "city": "GREAT NECK",
+            "country": "US",
+            "state": "NY",
+            "postalCode": "11021",
+            "rawAddress": "CUTTERMILL ROAD 80, GREAT NECK, NY 11021, ESTADOS UNIDOS DE AMERICA"
+        },
+        "taxId": "str",
+        "contact": {
+            "name": "str",
+            "email": "str"
+        }
+    },
+    "buyer": {
+        "name": "KIMBERLY CLARK DE MEXICO, S.A.B. DE C.V.",
+        "address": {
+            "street": "Jaime Balmes 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Del. MIGUEL HIDALGO",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8, Col. LOS MORALES POLANCO, Del. MIGUEL HIDALGO, Ciudad de México C.P. 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": "RENDON GONZALEZ LESLIE FABIOLA",
+            "email": "str"
+        }
+    },
+    "items": [
+        {
+            "description": "CEL SOFT NORTENA DRYDEN FSC CW",
+            "individualQuantity": "160.00",
+            "packagedQuantity": "str",
+            "packageType": "str",
+            "packageLength": "str",
+            "packageWidth": "str",
+            "packageHeight": "str",
+            "packagedGrossWeight": "str",
+            "packagedNetWeight": "str",
+            "container_number": "str",
+            "isHazardousMaterial": "bool",
+            "categoryDescription": "str",
+            "htsCode": "str",
+            "hsCode": "str",
+            "weightUnitOfMeasure": "TON",
+            "totalValue": {
+                "amount": "136000.00",
+                "currency": "DLS"
+            },
+            "unitValue": {
+                "amount": "850.00",
+                "currency": "DLS"
+            },
+            "po_number": "0120219",
+            "invoice_number": "str",
+            "identificationNumbers": "dict[str, str | list]"
+        }
+    ],
+    "paymentTerms": "60 DIAS NETOS FECHA FACTURA",
+    "incoterm": "DAP LAREDO, TX"
+}

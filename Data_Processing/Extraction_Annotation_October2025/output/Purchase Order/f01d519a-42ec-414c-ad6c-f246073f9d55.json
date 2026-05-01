@@ -1,0 +1,149 @@
+{
+    "purchaseOrderNumber": str,
+    "purchaseOrderDate": str,
+
+    "totalValue": {
+        "amount": "2,104.60",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str, 
+            "city":  str,
+            "country":  str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str,
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "Gabriela Bautista",
+        "address": {"Puente de San Francisco, No. 6 Bis, Coyoacán, Ciudad de México",
+            "street": str,
+            "city": "Ciudad de México",
+            "country": "Mexico",
+            "state": str,
+            "postalCode": "04320",
+            "rawAddress": "Puente de San Francisco, No. 6 Bis, Coyoacán, 04320 Ciudad de México",
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "POISE PADS ULTRA THIN WITH WINGS 4 DROPS",
+            "individualQuantity": "160",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "pcs",
+            "totalValue": {
+                "amount": "315.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.50",
+                "currency": "USD"
+            },
+            "po_number": "",
+            "invoice_number": str,
+            "identificationNumbers":""
+        }
+    ],
+
+
+
+
+      "items": [
+        {
+            "description": "POISE PADS ULTRA THIN WITH WINGS 5 DROPS",
+            "individualQuantity": "616",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "pcs",
+            "totalValue": {
+                "amount": "369.60",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.60",
+                "currency": "USD"
+            },
+            "po_number": "",
+            "invoice_number": str,
+            "identificationNumbers":""
+        }
+    ],
+
+     
+      "items": [
+        {
+            "description": "POISE PADS ULTRA THIN WITH WINGS 8 DROPS",
+            "individualQuantity": "600",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "pcs",
+            "totalValue": {
+                "amount": "420.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "0.70",
+                "currency": "USD"
+            },
+            "po_number": "",
+            "invoice_number": str,
+            "identificationNumbers":""
+        }
+
+    "paymentTerms": str,
+    "incoterm": str,
+
+}
+
+
+ 
+
+
+

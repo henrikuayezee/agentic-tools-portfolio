@@ -1,0 +1,133 @@
+{
+    "purchaseOrderNumber": "0003212697",
+    "purchaseOrderDate": "2024-11-26 00:00:00",
+
+    "totalValue": {
+        "amount": "6815.00",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": "MUEBLES DIVERSOS, S.A. DE C.V.",
+        "address": {
+            "street": "AV JOSE MATIAS DELGADO NET ALLE PT",
+            "city": "SALVADOR",
+            "country": "SV",
+            "state": str,
+            "postalCode": "00000",
+            "rawAddress": "AV JOSE MATIAS DELGADO NET ALLE PT SALVADOR 06 CP.: 00000 El Salvador"
+        },
+        "taxId": "0000006316",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "EKT de Guatemala, SA",
+        "address": {
+            "street": "Diagonal 29 Calzada La Paz, 00-22",
+            "city": "Guatemala",
+            "country": "GT",
+            "state": "Zona 17",
+            "postalCode": "00000",
+            "rawAddress": "Diagonal 29 Calzada La Paz, 00-22 Zona 17 DELEG.:, 07, 00000"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "340-ORLANDO RODRIGUEZ ALFARO",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "LITERA MD COLONIAL MATRI/INDIV",
+            "individualQuantity": "20.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "160552",
+            "hsCode": str,
+            "weightUnitOfMeasure": "ST",
+            "totalValue": {
+                "amount": "3180.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "159.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "COMEDOR MD REINA ISABEL 6 PZS",
+            "individualQuantity": "20.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "15001051",
+            "hsCode": str,
+            "weightUnitOfMeasure": "ST",
+            "totalValue": {
+                "amount": "3100.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "155.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "LITERA MD BONANZA INDIV/INDIV",
+            "individualQuantity": "5.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "18000201",
+            "hsCode": str,
+            "weightUnitOfMeasure": "ST",
+            "totalValue": {
+                "amount": "535.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "107.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": "60 días a partir ent",
+    "incoterm": str
+}

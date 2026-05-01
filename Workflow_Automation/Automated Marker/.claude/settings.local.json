@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(rm:*)",
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "Bash(cat:*)",
+      "Bash(move \"c:\\Users\\Henry\\Desktop\\Automated Marker\\cvat_bbox_benchmark.py\" \"c:\\Users\\Henry\\Desktop\\Automated Marker\\Bounding Box\\cvat_bbox_benchmark.py\")",
+      "Bash(mv:*)",
+      "Bash(pip install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,104 @@
+{
+    "invoiceNumber": "4382558",
+    "invoiceDate": "2025-09-30 00:00:00",
+    "purchaseOrderNumbers": ["F000015947-RAMOS"],
+
+    "seller": {
+        "name": "Balcones Recycling, Inc.",
+        "address": {
+            "street": "13921 Senlac Drive, Suite 200",
+            "city": "Farmers Branch",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "75234",
+            "rawAddress": "13921 Senlac Drive, Suite 200, Farmers Branch, TX 75234, USA"
+        },
+        "taxId": "74-2693730",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "Kimberly-Clark De Mexico, S.A.B., de C.V.",
+        "address": {
+            "street": "Av. Jaime Balmes # 8 Piso 9 Int. 901-904",
+            "city": "Ciudad de Mexico",
+            "country": "MX",
+            "state": "Deleg. Miguel Hidalgo",
+            "postalCode": "11510",
+            "rawAddress": "Av. Jaime Balmes # 8 Piso 9 Int. 901-904, Col. Los Morales Polanco, Deleg. Miguel Hidalgo, Ciudad de Mexico, MX 11510, Mexico"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": "***REDACTED_EMAIL***"
+        }
+    },
+
+    "shipTo": {
+        "name": "Kimberly Clark De Mexico, S.A.B., de C.V.",
+        "address": {
+            "street": "CARR MTY SALTILLO KM 21.400",
+            "city": "RAMOS ARIZPE",
+            "country": "MX",
+            "state": str,
+            "postalCode": "25900",
+            "rawAddress": "CARR MTY SALTILLO KM 21.400, RAMOS ARIZPE, 25900, Mexico"
+        }
+    },
+
+    "items": [
+        {
+            "description": "CBS - COATED BOOK STOCK 43",
+            "individualQuantity": str,
+            "packagedQuantity": "26",
+            "packageType": "Bale",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "18625",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": "3762.25",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "202.00",
+                "currency": "USD"
+            },
+            "poNumber": "F000015947-RAMOS",
+            "invoice_number": "4382558",
+            "identificationNumbers": {
+                "equipmentNumber": "X0922",
+                "sealNumber": "30590015"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "3762.25",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": "LOGISTIK EXPRESS",
+        "billOfLadingNumber": str,
+        "containerNumbers": ["X0922"]
+    },
+
+    "paymentTerms": "Net 60",
+    "incoterm": "FCA Farmers Branch, TX"
+}

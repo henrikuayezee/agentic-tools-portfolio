@@ -1,0 +1,98 @@
+{
+    "airWaybillNumber": "3600GS037691",
+    "houseAirWaybillNumber": str,
+
+    "shipper": {
+        "name": "WESTROCK MILL CO LLC",
+        "address": {
+            "street": "28270 HIGHWAY 80 WEST",
+            "city": "DEMOPOLIS",
+            "country": "US",
+            "state": "AL",
+            "postalCode": "36732",
+            "rawAddress": "28270 HIGHWAY 80 WEST, DEMOPOLIS, AL 36732, UNITED STATES"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO BAJIO PLANT",
+        "address": {
+            "street": "AV CENTRAL DR RAFAEL AYALA ECHAVARRIA KM 0.5",
+            "city": "SAN JUAN DEL RIO",
+            "country": "MX",
+            "state": "QA",
+            "postalCode": "76800",
+            "rawAddress": "AV CENTRAL DR RAFAEL AYALA ECHAVARRIA KM 0.5, SAN JUAN DEL RIO, QA 76800, MEXICO"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "issuer": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "airCarrier": "AGR MOBIL CSXT NEWOR UP EAGPA FXE CELAY KCSM",
+    "airportOfDeparture": "DEMOPOLIS",
+    "airportOfFinalDestination": "SAN JUAN DEL RIO",
+    "firstFlightDate": "2025-10-07 08:46:00",
+    "issueDate": "2025-10-07 08:46:00",
+    "incoterms": str,
+
+    "items": [
+        {
+            "description": "WOODPULP",
+            "individualQuantity": str,
+            "packagedQuantity": "285",
+            "packageType": "BAL",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": "152471",
+            "container_number": "100372",
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "L",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": str,
+            "invoiceNumber": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

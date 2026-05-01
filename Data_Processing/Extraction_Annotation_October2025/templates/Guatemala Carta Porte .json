@@ -1,0 +1,69 @@
+{
+    "cartaPorteId": str,
+    "dateOfIssue": str,
+
+    "exporter": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "vehicleLicensePlate": str,          
+    "trailerLicensePlates": list[str],   
+    "entryCustoms": str,
+    "destinationCustoms": str,
+    "exportInvoiceNumbers": list[str],
+
+    "items": [
+        {
+            "numberOfPackages": str,             
+            "description": str,                 
+            "grossWeight": str,                  
+            "grossWeightUnitOfMeasure": str,     
+            "netWeight": str,                    
+            "netWeightUnitOfMeasure": str,       
+            "volume": str,                       
+            "volumeUnitOfMeasure": str           
+        }
+    ],
+
+    "totalGrossWeight": str,                    
+    "totalGrossWeightUnitOfMeasure": str,       
+    "totalNetWeight": str,                      
+    "totalNetWeightUnitOfMeasure": str,         
+    "totalVolume": str,                        
+    "totalVolumeUnitOfMeasure": str,            
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

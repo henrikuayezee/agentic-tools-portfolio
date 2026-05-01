@@ -1,0 +1,86 @@
+{
+    "invoiceNumber": "FA 3865",
+    "invoiceDate": "2025-10-07 11:46:21",
+    "purchaseOrderNumbers": [""],
+
+    "seller": {
+        "name": "ERIKVON",
+        "address": {
+            "street": "CALLE AGUJAS No. 88, COL. EL VERGEL",
+            "city": "CIUDAD DE MÉXICO",
+            "country": "MÉXICO",
+            "state": "IZTAPALAPA",
+            "postalCode": "09880",
+            "rawAddress": "CALLE AGUJAS No. 88, COL. EL VERGEL, C.P. 09880, IZTAPALAPA CIUDAD DE MÉXICO, MÉXICO"
+        },
+        "taxId": "BER901116V18",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO",
+        "address": {
+            "street": "AV JAIME BALMES No. 8, Col. LOS MORALES POLANCO",
+            "city": "Ciudad de Mexico",
+            "country": str,     # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "AV JAIME BALMES No. 8, Col. LOS MORALES POLANCO, CP: 11510,"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "0989912",
+            "individualQuantity": str,
+            "packagedQuantity": "16,540.00",
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGM",
+            "totalValue": {
+                "amount": "52,928.00",
+                "currency": "PESOS"
+            },
+            "unitValue": {
+                "amount": "3.200000",
+                "currency": "PESOS"
+            },
+            "poNumber": "",
+            "invoice_number": "FA 3865",
+            "identificationNumbers": {"ClaveSAT": "11141604", "Remision": "10426"}
+        }
+    ],
+
+    "totalValue": {
+        "amount": "52,928.00",
+        "currency": "PESOS"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": list[str]
+    }
+}

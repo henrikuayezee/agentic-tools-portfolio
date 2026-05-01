@@ -1,0 +1,89 @@
+{
+    "invoiceNumber": "A-13647",
+    "invoiceDate": "2025-10-07 09:39:17",
+    "purchaseOrderNumbers": [],
+
+    "seller": {
+        "name": "JOSE LUIS HERNANDEZ VAZQUEZ",
+        "address": {
+            "street": "Fundadores Piso 10 PH01-955 Zona Valle Oriente Sur",
+            "city": "San Pedro Garza García",
+            "country": "MX",
+            "state": "Nuevo León",
+            "postalCode": "66278",
+            "rawAddress": "Fundadores Piso 10 PH01-955 Zona Valle Oriente Sur San Pedro Garza García Nuevo León México 66278"
+        },
+        "taxId": "HEVL700713CIA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY-CLARK DE MEXICO",
+        "address": {
+            "street": "Jaime Balmes 8-9 Los Morales Polanco",
+            "city": "Ciudad de México",
+            "country": "MX",
+            "state": "Miguel Hidalgo",
+            "postalCode": "11510",
+            "rawAddress": "Jaime Balmes 8-9 Los Morales Polanco Miguel Hidalgo Ciudad de México México 11510"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "ARCHIVO F.S.LEDGER BCO. IMPRESO DEST. (09989913) REM 1418",
+            "individualQuantity": str,
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "28435",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": false,
+            "categoryDescription": "11141604",
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KGM",
+            "totalValue": {
+                "amount": "218949.50",
+                "currency": "MXN"
+            },
+            "unitValue": {
+                "amount": "7.70",
+                "currency": "MXN"
+            },
+            "poNumber": str,
+            "invoice_number": "A-13647",
+            "identificationNumbers": {
+                "claveProducto": "11141604",
+                "remNumber": "1418"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "218949.50",
+        "currency": "MXN"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": str,
+        "billOfLadingNumber": str,
+        "containerNumbers": []
+    }
+}

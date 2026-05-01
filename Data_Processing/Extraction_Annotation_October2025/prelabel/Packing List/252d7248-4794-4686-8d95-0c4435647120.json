@@ -1,0 +1,152 @@
+{
+    "packingListNumber": "LP056038",
+    "packingListDate": "2025-10-06 00:00:00",
+
+    "seller": {
+        "name": "NIPPON DYNAWAVE PACKAGING",
+        "address": {
+            "street": "3401 Industrial Way",
+            "city": "Longview",
+            "country": "US",
+            "state": "WA",
+            "postalCode": "98632",
+            "rawAddress": "3401 Industrial Way, Longview, WA 98632 USA"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "CELLMARK PAPER",
+        "address": {
+            "street": "80 WASHINGTON STREET",
+            "city": "NORWALK",
+            "country": "US",
+            "state": "CT",
+            "postalCode": "06854",
+            "rawAddress": "80 WASHINGTON STREET, NORWALK, CT 06854, UNITED STATES"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": "KIMBERLY CLARK DE MEXICO SAB CV - BAJIO",
+        "address": {
+            "street": "AV. CENTRAL DR. RAFAEL AYALA ECHEVERRIA KM 0.5 7800 SPUR 03-710-94",
+            "city": "SAN JUAN DEL RIO",
+            "country": "MX",
+            "state": "QA",
+            "postalCode": str,
+            "rawAddress": "AV. CENTRAL DR. RAFAEL AYALA ECHEVERRIA KM 0.5 7800 SPUR 03-710-94, SAN JUAN DEL RIO, QA, MEXICO"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "DYNAKRAFT™ SOFTWOOD - Grade: DRYSWD - - DRY PULP SOFTWOOD",
+            "individualQuantity": "480",
+            "packagedQuantity": "80",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "1113",
+            "packagedNetWeight": "1093",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X178139",
+            "invoiceNumber": str,
+            "identificationNumbers": {"PackageID": "P5K0401591", "OrderItem": "007602-01", "CustomerOrderNo": "502189", "SalesCode": "DRYSWD"}
+        },
+        {
+            "description": "DYNAKRAFT™ SOFTWOOD - Grade: DRYSWD - - DRY PULP SOFTWOOD",
+            "individualQuantity": "480",
+            "packagedQuantity": "80",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "1088",
+            "packagedNetWeight": "1076",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X178139",
+            "invoiceNumber": str,
+            "identificationNumbers": {"PackageID": "P5K0401597", "OrderItem": "007602-01", "CustomerOrderNo": "502189", "SalesCode": "DRYSWD"}
+        },
+        {
+            "description": "DYNAKRAFT™ SOFTWOOD - Grade: DRYSWD - - DRY PULP SOFTWOOD",
+            "individualQuantity": "480",
+            "packagedQuantity": "80",
+            "packageType": "BALES",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "1075",
+            "packagedNetWeight": "1067",
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "kg",
+            "totalValue": {
+                "amount": str,
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "X178139",
+            "invoiceNumber": str,
+            "identificationNumbers": {"PackageID": "P5K0401603", "OrderItem": "007602-01", "CustomerOrderNo": "502189", "SalesCode": "DRYSWD"}
+        }
+    ],
+
+    "totalGrossWeight": "86570",
+    "totalNetWeight": "85673",
+    "weightUnitOfMeasure": "kg",
+    "sealNumbers": ["00108566", "00108565"],
+    "billOfLadingNumber": str,
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": str
+}

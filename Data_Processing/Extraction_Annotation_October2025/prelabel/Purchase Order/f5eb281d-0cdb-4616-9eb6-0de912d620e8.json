@@ -1,0 +1,189 @@
+{
+    "purchaseOrderNumber": "0003240573",
+    "purchaseOrderDate": "09/12/2024",
+
+    "totalValue": {
+        "amount": "6985.00",
+        "currency": "USD"
+    },
+
+    "seller": {
+        "name": "MUEBLES DIVERSOS, S.A. DE C.V.",
+        "address": {
+            "street": "AV JOSE MATIAS DELGADO NET ALLE PT",
+            "city": "SALVADOR",
+            "country": str,
+            "state": str,
+            "postalCode": "00000",
+            "rawAddress": "AV JOSE MATIAS DELGADO NET ALLE PT SALVADOR 06 CP.: 00000 El Salvador"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": "EKT de Guatemala, SA",
+        "address": {
+            "street": "Diagonal 29 Calzada La Paz, 00-22",
+            "city": str,
+            "country": str,
+            "state": str,
+            "postalCode": str,
+            "rawAddress": "Diagonal 29 Calzada La Paz, 00-22 Zona 17"
+        },
+        "taxId": str,
+        "contact": {
+            "name": "340-ORLANDO RODRIGUEZ ALFARO",
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "COMEDOR MD REINA ISABEL 6 PZS",
+            "individualQuantity": "25.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "3875.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "155.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "LITERA MD BONANZA INDIV/INDIV",
+            "individualQuantity": "5.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "535.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "107.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "LITERA MD PREMIER INDIV",
+            "individualQuantity": "5.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "1075.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "215.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "LITERA MD TRON IND/IND",
+            "individualQuantity": "5.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "1250.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "250.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        },
+        {
+            "description": "ESCRITORIO DSTUDIO MD",
+            "individualQuantity": "5.0",
+            "packagedQuantity": str,
+            "packageType": str,
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": str,
+            "packagedNetWeight": str,
+            "container_number": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": str,
+            "totalValue": {
+                "amount": "250.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "50.00",
+                "currency": "USD"
+            },
+            "po_number": str,
+            "invoice_number": str,
+            "identificationNumbers": dict[str, str | list]
+        }
+    ],
+
+    "paymentTerms": str,
+    "incoterm": str
+}

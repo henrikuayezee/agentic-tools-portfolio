@@ -1,0 +1,97 @@
+{
+    "billOfLadingNumber": str,
+    "billOfLadingDate": str,
+
+    "origin": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "receiver": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": str,   # ISO 3166-1 Alpha-2
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "carrierName": str,
+    "scac": str,
+    "proNumber": str,
+    "freightChargesTerms": str,
+
+    "customerOrderInformation": [
+        {
+            "customerOrderNumber": str,
+            "numberOfPkgs": str,
+            "weight": str,
+            "weightUnitOfMeasure": str,
+            "cube": str,
+            "palletOrSlip": str,
+            "additionalShipperInfo": str
+        }
+    ],
+
+    "customerOrderInformationTotal": {
+        "numberOfPkgs": str,
+        "weight": str,
+        "weightUnitOfMeasure": str,
+        "cube": str
+    },
+
+    "carrierInformation": [
+        {
+            "handlingUnitQuantity": str,
+            "handlingUnitType": str,
+            "packageQuantity": str,
+            "packageType": str,
+            "weight": str,
+            "weightUnitOfMeasure": str,
+            "hazardousMaterial": str,
+            "commodityDescription": str,
+            "nmfcNumber": str,
+            "freightClass": str
+        }
+    ],
+
+    "carrierInformationTotal": {
+        "handlingUnitQuantity": str,
+        "handlingUnitType": str,
+        "packageQuantity": str,
+        "packageType": str,
+        "weight": str,
+        "weightUnitOfMeasure": str,
+        "hazardousMaterial": str
+    },
+
+    "shipperDate": str,
+    "trailerLoaded": str,
+    "freightCounted": str,
+    "pickupDate": str,
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    }
+}

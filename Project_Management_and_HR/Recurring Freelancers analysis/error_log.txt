@@ -1,0 +1,2 @@
+Error: 'charmap' codec can't encode character '\u2265' in position 17: character maps to <undefined>
+

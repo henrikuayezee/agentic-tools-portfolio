@@ -1,0 +1,92 @@
+{
+    "invoiceNumber": "38885-30",
+    "invoiceDate": "2025-10-06 00:00:00",
+    "purchaseOrderNumbers": ["X175249"],
+
+    "seller": {
+        "name": "REXtac, LLC",
+        "address": {
+            "street": "2525 E. Pearl Street, P.O. Box 4148",
+            "city": "ODESSA",
+            "country": "US",
+            "state": "TX",
+            "postalCode": "79766",
+            "rawAddress": "2525 E. Pearl Street, P.O. Box 4148, ODESSA, TX 79766"
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "consignee": {
+        "name": "KIMBERLY CLARK DE MEXICO S.A.B. DE C.V.",
+        "address": {
+            "street": "JAIME BALMES #8 PISO 9 INT 901-904, COL. LOS MORALES POLANCO",
+            "city": "MEXICO DF",
+            "country": "MX",
+            "state": str,
+            "postalCode": "11510",
+            "rawAddress": "JAIME BALMES #8 PISO 9 INT 901-904, COL. LOS MORALES POLANCO, MEXICO DF 11510, MEXICO"
+        },
+        "taxId": "KCM810226DEA",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": "RT 2215 TRUCKING - CNP TRANSPORTATION 17 PLTS 935 BAGS",
+            "individualQuantity": "935",
+            "packagedQuantity": "17",
+            "packageType": "PLTS",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "18700",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": false,
+            "categoryDescription": str,
+            "htsCode": str,
+            "hsCode": str,
+            "weightUnitOfMeasure": "KG",
+            "totalValue": {
+                "amount": "48246.00",
+                "currency": "USD"
+            },
+            "unitValue": {
+                "amount": "2.5800",
+                "currency": "USD"
+            },
+            "poNumber": "X175249",
+            "invoice_number": "38885-30",
+            "identificationNumbers": {
+                "lot": "2508G0267",
+                "bolNumber": "38549-30",
+                "booking": "710",
+                "seal": "0010482",
+                "nmfc": "156600"
+            }
+        }
+    ],
+
+    "totalValue": {
+        "amount": "48246.00",
+        "currency": "USD"
+    },
+
+    "totalLogisticsValue": {
+        "amount": str,
+        "currency": str
+    },
+
+    "shippingInformation": {
+        "carrier": "CNP TRANSPORTATION",
+        "billOfLadingNumber": "38549-30",
+        "containerNumbers": []
+    }
+}

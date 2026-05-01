@@ -1,0 +1,96 @@
+{
+    "packingListNumber": "53216",
+    "packingListDate": "2025-09-29 00:00:00",
+
+    "seller": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "US",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": "45-0901481",
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "buyer": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "shipTo": {
+        "name": str,
+        "address": {
+            "street": str,
+            "city": str,
+            "country": "MX",
+            "state": str,
+            "postalCode": str,
+            "rawAddress": str
+        },
+        "taxId": str,
+        "contact": {
+            "name": str,
+            "email": str
+        }
+    },
+
+    "items": [
+        {
+            "description": str,
+            "individualQuantity": str,
+            "packagedQuantity": "25",
+            "packageType": "Bultos",
+            "packageLength": str,
+            "packageWidth": str,
+            "packageHeight": str,
+            "packagedGrossWeight": "20.412",
+            "packagedNetWeight": str,
+            "containerNumber": str,
+            "isHazardousMaterial": bool,
+            "categoryDescription": str,
+            "htsCode": "4707209100",
+            "hsCode": str,
+            "weightUnitOfMeasure": "TON",
+            "totalValue": {
+                "amount": "7042.14",
+                "currency": str
+            },
+            "unitValue": {
+                "amount": str,
+                "currency": str
+            },
+            "poNumber": "F000015906",
+            "invoiceNumber": "160153",
+            "identificationNumbers": {"Caja": "53216", "ClaveLineaTransporte": "44926", "Observaciones": "252417155011662"}
+        }
+    ],
+
+    "totalGrossWeight": str,
+    "totalNetWeight": str,
+    "weightUnitOfMeasure": "TON",
+    "sealNumbers": list[str],
+    "billOfLadingNumber": str,
+    "portOfLoading": str,
+    "portOfDischarge": str,
+    "vesselName": str,
+    "oceanOperator": str
+}
